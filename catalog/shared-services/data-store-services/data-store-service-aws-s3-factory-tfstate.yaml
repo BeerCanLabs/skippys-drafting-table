@@ -1,0 +1,33 @@
+schemaVersion: '1.0'
+uid: 01M8NH524D-YQVG
+type: data_store_service
+name: Amazon S3 - Agent Factory Terraform State Bucket
+description: >-
+  Versioned S3 bucket used as the Terraform backend for the Agent Factory AWS landing zone.
+  This is infrastructure state, not a product data store, and is not placed in the production SDP.
+catalogStatus: incomplete
+lifecycleStatus: preferred
+owner:
+  team: platform-ai-team
+  contact: platform-ai@example.com
+tags:
+  - aws
+  - s3
+  - terraform
+  - iac
+  - agent-factory
+deliveryModel: paas
+vendor: Amazon Web Services
+productName: Amazon S3
+productVersion: managed
+patchingOwner: aws-managed
+authenticationModel: iam
+capabilities:
+  - 01KT0V5MCV-E9TN
+  - 01KT0V5MCV-VD0Y
+provisioningModel: reference-only
+notes:
+  verification: Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-29 (America/Phoenix).
+  bucket: 'agent-factory-tfstate-566332862296: SSE-S3 (AES256), versioning Enabled, all four Block Public Access settings on.'
+  provisioning: Created by landing-zones/aws/bootstrap/main.tf; the landing zone root uses an S3 backend (landing-zones/aws/main.tf, README backend-config key agent-factory/landing-zone.tfstate).
+  incomplete: State locking (DynamoDB or otherwise), bucket policy, and object inventory were not reviewed. Not modeled as a product DataComponent.

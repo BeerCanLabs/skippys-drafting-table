@@ -30,4 +30,4 @@ sdpManifest:
   path: .draft/sdp.yaml
   branch: main
 notes:
-  deployment: Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J. The repository .draft/sdp.yaml (SDP0000002-AGENTFACTORY) is the cloud-agnostic kernel pattern.
+  deployment: Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J, last re-verified 2026-11-29 (America/Phoenix) against running images tagged 5573403. The repository .draft/sdp.yaml is the cloud-agnostic kernel pattern and should not be copied as the drafting-table SDP. Overworld (01M8NH524D-ZM6Y) exists in the repo but is not a served production head.

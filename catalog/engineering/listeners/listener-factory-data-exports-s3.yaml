@@ -1,0 +1,18 @@
+schemaVersion: '1.0'
+uid: 01M8NH524D-EQ8E
+type: listener
+name: AWS Data Exports S3 prefix
+owner:
+  kind: data_component
+  ref: 01M8NH524D-9QMP
+protocol: S3
+port: 443
+endpoint: /exports
+authenticationModel: iam
+catalogStatus: incomplete
+description: >-
+  S3 HTTPS API for the exports/ prefix of agent-factory-data-exports-prod-924cfefd. The Accountant
+  IAM role is granted read on this prefix; AWS Data Exports is granted PutObject (landing-zones/aws/iam.tf
+  and storage.tf).
+notes:
+  source: BeerCanLabs/agent-factory landing-zones/aws/storage.tf and iam.tf; FACTORY_AWS_DATA_EXPORT_URI on the running control-plane task.

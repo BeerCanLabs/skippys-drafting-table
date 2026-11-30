@@ -1,0 +1,22 @@
+schemaVersion: '1.0'
+uid: 01M8NH524D-5R1C
+type: relationship
+name: Accountant (Budget) → AWS Cost and Usage Data Exports
+source: 01M7QCY010-KSCT
+target: 01M8NH524D-9QMP
+targetListener: 01M8NH524D-EQ8E
+label: reads cost and usage exports from
+technology: S3 (:443)
+direction: synchronous
+flow: outbound
+catalogStatus: incomplete
+tags:
+  - agent-factory
+  - accountant
+  - finops
+  - data-exports
+notes: >-
+  The Accountant (packages/budget) reads CUR 2.0 Data Export objects from
+  s3://agent-factory-data-exports-prod-924cfefd/exports when one has landed for the period;
+  otherwise it falls back to Cost Explorer (docs/aws-data-exports.md, issue #457). No export
+  objects were listed under that prefix on 2026-11-29 (America/Phoenix).

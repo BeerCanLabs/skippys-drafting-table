@@ -25,10 +25,17 @@ tags:
 - secrets-injection
 runsOn: 01M7GWTG2S-AC3R
 language: TypeScript
+interfaces:
+  - name: Gatekeeper Egress
+    protocol: REST
+    path: /
+    authenticationModel: other
+    description: Internal mailbox listener on :8081 (Cloud Map gatekeeper-egress.factory.internal) for run-token authenticated egress, credential injection, and model/MCP proxy metering.
 notes:
-  verification: Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15 and 2026-11-18, and cross-checked with submind-aws config/deploy.env.
-  deployment: 'ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:123,
-    512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer,
+  verification: Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-11-18 and was not re-read on 2026-11-29.
+  deployment: 'ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:153
+    (image factory-gatekeeper-egress:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 8081,
+    2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED,
     registered in Cloud Map factory.internal.'
   routes: >-
     Configured in submind-aws config/deploy.env: models (AWS Bedrock Converse), anthropic, openai, xai,

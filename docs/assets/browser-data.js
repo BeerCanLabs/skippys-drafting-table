@@ -1866,6 +1866,10 @@ window.DRAFT_BROWSER_DATA = {
           "path": "capabilities[1]"
         },
         {
+          "source": "01M8NH524D-69TE",
+          "path": "capabilities[1]"
+        },
+        {
           "source": "01M7GWTG2T-F1WG",
           "path": "capabilities[1]"
         },
@@ -1875,6 +1879,10 @@ window.DRAFT_BROWSER_DATA = {
         },
         {
           "source": "01M7QCKQX8-V947",
+          "path": "capabilities[1]"
+        },
+        {
+          "source": "01M8NH524D-YQVG",
           "path": "capabilities[1]"
         }
       ],
@@ -3340,6 +3348,10 @@ window.DRAFT_BROWSER_DATA = {
           "path": "capabilities[0]"
         },
         {
+          "source": "01M8NH524D-69TE",
+          "path": "capabilities[0]"
+        },
+        {
           "source": "01M7GWTG2T-F1WG",
           "path": "capabilities[0]"
         },
@@ -3349,6 +3361,10 @@ window.DRAFT_BROWSER_DATA = {
         },
         {
           "source": "01M7QCKQX8-V947",
+          "path": "capabilities[0]"
+        },
+        {
+          "source": "01M8NH524D-YQVG",
           "path": "capabilities[0]"
         }
       ],
@@ -17196,6 +17212,167 @@ window.DRAFT_BROWSER_DATA = {
       ]
     },
     {
+      "id": "01M8NH524D-9QMP",
+      "uid": "01M8NH524D-9QMP",
+      "name": "AWS Cost and Usage Data Exports",
+      "aliases": [
+        "Agent Factory Accountant Data Exports"
+      ],
+      "type": "data_component",
+      "typeLabel": "DataComponent / Other",
+      "filterType": "data_component",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "AWS Data Export (CUR 2.0, CSV/gzip with resource IDs and cost-allocation tags) landed under s3://agent-factory-data-exports-prod-924cfefd/exports and read by the Accountant (packages/budget) to map spend onto cost center beercanlabs. Cost Explorer remains the source until an object for the period has landed (agent-factory docs/aws-data-exports.md, issue #457).",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "01M8NH524D-69TE",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#1f8a5b",
+      "source": "catalog/engineering/data-components/dc-factory-data-exports.yaml",
+      "tags": [
+        "agent-factory",
+        "finops",
+        "data-exports",
+        "s3",
+        "accountant"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "source": "packages/budget/src/data-export.ts, landing-zones/aws/storage.tf, and docs/aws-data-exports.md in BeerCanLabs/agent-factory.",
+        "verification": "Bucket and FACTORY_AWS_DATA_EXPORT_URI verified on the running control-plane task on 2026-11-29 (America/Phoenix). No objects were listed under exports/ at that time.",
+        "incomplete": "Ingest of a landed export for a billing period was not confirmed. Standalone data-component requirement evidence is tracked at the SDP level (01M15NEKT7-S14J)."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [
+        {
+          "uid": "01M8NH524D-EQ8E",
+          "name": "AWS Data Exports S3 prefix",
+          "protocol": "S3",
+          "port": 443,
+          "endpoint": "/exports",
+          "authenticationModel": "iam",
+          "catalogStatus": "incomplete"
+        }
+      ],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M8NH524D-69TE",
+          "path": "runsOn"
+        }
+      ],
+      "referencedBy": [
+        {
+          "source": "01M8NH524D-EQ8E",
+          "path": "owner.ref"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[4].deployableObjects[5].ref"
+        },
+        {
+          "source": "01M8NH524D-5R1C",
+          "path": "target"
+        },
+        {
+          "source": "0N2ZJ7B3H6-3JKN",
+          "path": "source"
+        }
+      ],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8NH524D-9QMP\",\n  \"type\": \"data_component\",\n  \"name\": \"AWS Cost and Usage Data Exports\",\n  \"aliases\": [\n    \"Agent Factory Accountant Data Exports\"\n  ],\n  \"description\": \"AWS Data Export (CUR 2.0, CSV/gzip with resource IDs and cost-allocation tags) landed under s3://agent-factory-data-exports-prod-924cfefd/exports and read by the Accountant (packages/budget) to map spend onto cost center beercanlabs. Cost Explorer remains the source until an object for the period has landed (agent-factory docs/aws-data-exports.md, issue #457).\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"runsOn\": \"01M8NH524D-69TE\",\n  \"targetEngine\": \"other\",\n  \"dataClassification\": \"internal\",\n  \"containsPII\": false,\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"finops\",\n    \"data-exports\",\n    \"s3\",\n    \"accountant\"\n  ],\n  \"tables\": [\n    {\n      \"name\": \"exports\",\n      \"description\": \"CUR 2.0 Data Export objects under the exports/ prefix, when present.\",\n      \"containsPII\": false\n    }\n  ],\n  \"retentionPolicy\": \"Versioned S3 objects in agent-factory-data-exports-prod-924cfefd; lifecycle rules are defined in Terraform and were not reviewed in detail.\",\n  \"notes\": {\n    \"source\": \"packages/budget/src/data-export.ts, landing-zones/aws/storage.tf, and docs/aws-data-exports.md in BeerCanLabs/agent-factory.\",\n    \"verification\": \"Bucket and FACTORY_AWS_DATA_EXPORT_URI verified on the running control-plane task on 2026-11-29 (America/Phoenix). No objects were listed under exports/ at that time.\",\n    \"incomplete\": \"Ingest of a landed export for a billing period was not confirmed. Standalone data-component requirement evidence is tracked at the SDP level (01M15NEKT7-S14J).\"\n  },\n  \"_source\": \"catalog/engineering/data-components/dc-factory-data-exports.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [
+        {
+          "uid": "0N2ZJ7B3H6-3JKN",
+          "name": "AWS Cost and Usage Data Exports \u2192 Amazon S3 - Agent Factory Data Exports Bucket",
+          "label": "runs on",
+          "technology": "",
+          "direction": "",
+          "targetUid": "01M8NH524D-69TE",
+          "targetName": "Amazon S3 - Agent Factory Data Exports Bucket",
+          "capabilities": []
+        }
+      ],
+      "inboundRelationships": [
+        {
+          "uid": "01M8NH524D-5R1C",
+          "name": "Accountant (Budget) \u2192 AWS Cost and Usage Data Exports",
+          "label": "reads cost and usage exports from",
+          "technology": "S3 (:443)",
+          "direction": "synchronous",
+          "targetUid": "01M8NH524D-9QMP",
+          "targetName": "AWS Cost and Usage Data Exports",
+          "capabilities": [],
+          "sourceUid": "01M7QCY010-KSCT",
+          "sourceName": "Accountant (Budget)"
+        }
+      ]
+    },
+    {
       "id": "01M7QAES9Q-10ZE",
       "uid": "01M7QAES9Q-10ZE",
       "name": "Hot Execution Ledger & Runtime State",
@@ -17777,6 +17954,106 @@ window.DRAFT_BROWSER_DATA = {
       ]
     },
     {
+      "id": "01M8NH524D-EQ8E",
+      "uid": "01M8NH524D-EQ8E",
+      "name": "AWS Data Exports S3 prefix",
+      "aliases": [],
+      "type": "listener",
+      "typeLabel": "Listener",
+      "filterType": "listener",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "S3 HTTPS API for the exports/ prefix of agent-factory-data-exports-prod-924cfefd. The Accountant IAM role is granted read on this prefix; AWS Data Exports is granted PutObject (landing-zones/aws/iam.tf and storage.tf).",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "iam",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "kind": "data_component",
+        "ref": "01M8NH524D-9QMP"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/listeners/listener-factory-data-exports-s3.yaml",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "source": "BeerCanLabs/agent-factory landing-zones/aws/storage.tf and iam.tf; FACTORY_AWS_DATA_EXPORT_URI on the running control-plane task."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M8NH524D-9QMP",
+          "path": "owner.ref"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8NH524D-EQ8E\",\n  \"type\": \"listener\",\n  \"name\": \"AWS Data Exports S3 prefix\",\n  \"owner\": {\n    \"kind\": \"data_component\",\n    \"ref\": \"01M8NH524D-9QMP\"\n  },\n  \"protocol\": \"S3\",\n  \"port\": 443,\n  \"endpoint\": \"/exports\",\n  \"authenticationModel\": \"iam\",\n  \"catalogStatus\": \"incomplete\",\n  \"description\": \"S3 HTTPS API for the exports/ prefix of agent-factory-data-exports-prod-924cfefd. The Accountant IAM role is granted read on this prefix; AWS Data Exports is granted PutObject (landing-zones/aws/iam.tf and storage.tf).\",\n  \"notes\": {\n    \"source\": \"BeerCanLabs/agent-factory landing-zones/aws/storage.tf and iam.tf; FACTORY_AWS_DATA_EXPORT_URI on the running control-plane task.\"\n  },\n  \"_source\": \"catalog/engineering/listeners/listener-factory-data-exports-s3.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
       "id": "01M7QCY010-ZYH3",
       "uid": "01M7QCY010-ZYH3",
       "name": "Auth & Token Authority",
@@ -18285,6 +18562,7 @@ window.DRAFT_BROWSER_DATA = {
       "internalComponents": [],
       "notes": {
         "source": "packages/budget in BeerCanLabs/agent-factory; hosted in-process by control-plane, executive, and gatekeeper.",
+        "dataExports": "Reads AWS CUR 2.0 Data Exports from s3://agent-factory-data-exports-prod-924cfefd/exports (01M8NH524D-9QMP) when an object has landed; otherwise falls back to Cost Explorer (docs/aws-data-exports.md, issue",
         "incomplete": "Component-level maturity requirement evidence is tracked at the SDP level (01M15NEKT7-S14J)."
       },
       "requirements": [],
@@ -18333,6 +18611,10 @@ window.DRAFT_BROWSER_DATA = {
           "path": "serviceGroups[0].deployableObjects[3].ref"
         },
         {
+          "source": "01M8NH524D-5R1C",
+          "path": "source"
+        },
+        {
           "source": "01M7QD4DVC-13ES",
           "path": "target"
         },
@@ -18345,9 +18627,19 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7QCY010-KSCT\",\n  \"type\": \"product_component\",\n  \"name\": \"Accountant (Budget)\",\n  \"aliases\": [\n    \"Agent Factory Accountant (Budget)\"\n  ],\n  \"description\": \"Cast financial governance and spend-control service (@beercanlabs/factory-budget): prices model token consumption, tracks per-agent and per-plan spend accounts and cloud overhead, trips hard budget circuit breakers, and replays owed wakes when budgets are raised.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"library\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"tags\": [\n    \"agent-factory\",\n    \"cast\",\n    \"accountant\",\n    \"budget\",\n    \"finops\"\n  ],\n  \"notes\": {\n    \"source\": \"packages/budget in BeerCanLabs/agent-factory; hosted in-process by control-plane, executive, and gatekeeper.\",\n    \"incomplete\": \"Component-level maturity requirement evidence is tracked at the SDP level (01M15NEKT7-S14J).\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-budget.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7QCY010-KSCT\",\n  \"type\": \"product_component\",\n  \"name\": \"Accountant (Budget)\",\n  \"aliases\": [\n    \"Agent Factory Accountant (Budget)\"\n  ],\n  \"description\": \"Cast financial governance and spend-control service (@beercanlabs/factory-budget): prices model token consumption, tracks per-agent and per-plan spend accounts and cloud overhead, trips hard budget circuit breakers, and replays owed wakes when budgets are raised.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"library\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"tags\": [\n    \"agent-factory\",\n    \"cast\",\n    \"accountant\",\n    \"budget\",\n    \"finops\"\n  ],\n  \"notes\": {\n    \"source\": \"packages/budget in BeerCanLabs/agent-factory; hosted in-process by control-plane, executive, and gatekeeper.\",\n    \"dataExports\": \"Reads AWS CUR 2.0 Data Exports from s3://agent-factory-data-exports-prod-924cfefd/exports (01M8NH524D-9QMP) when an object has landed; otherwise falls back to Cost Explorer (docs/aws-data-exports.md, issue\",\n    \"incomplete\": \"Component-level maturity requirement evidence is tracked at the SDP level (01M15NEKT7-S14J).\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-budget.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
+        {
+          "uid": "01M8NH524D-5R1C",
+          "name": "Accountant (Budget) \u2192 AWS Cost and Usage Data Exports",
+          "label": "reads cost and usage exports from",
+          "technology": "S3 (:443)",
+          "direction": "synchronous",
+          "targetUid": "01M8NH524D-9QMP",
+          "targetName": "AWS Cost and Usage Data Exports",
+          "capabilities": []
+        },
         {
           "uid": "1ZGY58ZPYQ-1TC3",
           "name": "Accountant (Budget) \u2192 AWS ECS Fargate Runtime - factory-prod",
@@ -18447,7 +18739,8 @@ window.DRAFT_BROWSER_DATA = {
       "internalComponents": [],
       "notes": {
         "source": "packages/cli in BeerCanLabs/agent-factory (Node.js 22 binary factory).",
-        "incomplete": "Standalone CLI distribution and requirement evidence are not yet recorded."
+        "interfaces": "The CLI is a terminal client of the Control Plane Headless Neck (REST /api/v1 and MCP); it does not expose a server interface. Operators point it at a factory URL (FACTORY_URL). The deployed public factory hosts include https://factory-dashboard.dalesackrider.com, https://factory.dalesackrider.com, https://auth.dalesackrider.com, and https://api.dalesackrider.com.",
+        "incomplete": "Standalone CLI distribution and requirement evidence are not yet recorded. Which of those hosts operators actually enter in FACTORY_URL was not verified."
       },
       "requirements": [],
       "implementations": [],
@@ -18515,7 +18808,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-01CD\",\n  \"type\": \"product_component\",\n  \"name\": \"Factory CLI\",\n  \"aliases\": [\n    \"Agent Factory CLI\",\n    \"Agent Factory CLI & Benchmark Harness\"\n  ],\n  \"description\": \"Hot-swappable operator terminal client (@beercanlabs/factory-cli: factory) authenticating via OIDC or fk_ API keys against the Control Plane Headless Neck to converse with factory-manager, inspect runs and ledger chains, decide Bouncer approvals, and manage model subscriptions.\",\n  \"version\": \"2.0.0\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"cli\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"tags\": [\n    \"agent-factory\",\n    \"cli\",\n    \"client\",\n    \"hot-swappable-head\"\n  ],\n  \"runsOn\": \"01M8NAJG0S-K39E\",\n  \"environmentConfiguration\": [\n    {\n      \"name\": \"FACTORY_URL\",\n      \"description\": \"Target Agent Factory public HTTPS URL.\",\n      \"required\": true,\n      \"sensitive\": false\n    },\n    {\n      \"name\": \"FACTORY_API_KEY\",\n      \"description\": \"Operator or service fk_ API key when invoking headless CLI commands.\",\n      \"required\": false,\n      \"sensitive\": true\n    }\n  ],\n  \"runtimeSpec\": {\n    \"dependencies\": [\n      {\n        \"ref\": \"01M7GTBMQS-YRGF\",\n        \"purpose\": \"Calls the Agent Factory Headless Neck over public HTTPS through the Cloudflare edge front door.\",\n        \"interface\": \"/api/v1/* and /mcp\"\n      },\n      {\n        \"ref\": \"01M7GWXKXW-EJWB\",\n        \"purpose\": \"Consumes the Control Plane REST and MCP operator surfaces.\",\n        \"interface\": \"/api/v1/* and /mcp\"\n      }\n    ]\n  },\n  \"notes\": {\n    \"source\": \"packages/cli in BeerCanLabs/agent-factory (Node.js 22 binary factory).\",\n    \"incomplete\": \"Standalone CLI distribution and requirement evidence are not yet recorded.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-cli.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-01CD\",\n  \"type\": \"product_component\",\n  \"name\": \"Factory CLI\",\n  \"aliases\": [\n    \"Agent Factory CLI\",\n    \"Agent Factory CLI & Benchmark Harness\"\n  ],\n  \"description\": \"Hot-swappable operator terminal client (@beercanlabs/factory-cli: factory) authenticating via OIDC or fk_ API keys against the Control Plane Headless Neck to converse with factory-manager, inspect runs and ledger chains, decide Bouncer approvals, and manage model subscriptions.\",\n  \"version\": \"2.0.0\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"cli\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"tags\": [\n    \"agent-factory\",\n    \"cli\",\n    \"client\",\n    \"hot-swappable-head\"\n  ],\n  \"runsOn\": \"01M8NAJG0S-K39E\",\n  \"environmentConfiguration\": [\n    {\n      \"name\": \"FACTORY_URL\",\n      \"description\": \"Target Agent Factory public HTTPS URL.\",\n      \"required\": true,\n      \"sensitive\": false\n    },\n    {\n      \"name\": \"FACTORY_API_KEY\",\n      \"description\": \"Operator or service fk_ API key when invoking headless CLI commands.\",\n      \"required\": false,\n      \"sensitive\": true\n    }\n  ],\n  \"runtimeSpec\": {\n    \"dependencies\": [\n      {\n        \"ref\": \"01M7GTBMQS-YRGF\",\n        \"purpose\": \"Calls the Agent Factory Headless Neck over public HTTPS through the Cloudflare edge front door.\",\n        \"interface\": \"/api/v1/* and /mcp\"\n      },\n      {\n        \"ref\": \"01M7GWXKXW-EJWB\",\n        \"purpose\": \"Consumes the Control Plane REST and MCP operator surfaces.\",\n        \"interface\": \"/api/v1/* and /mcp\"\n      }\n    ]\n  },\n  \"notes\": {\n    \"source\": \"packages/cli in BeerCanLabs/agent-factory (Node.js 22 binary factory).\",\n    \"interfaces\": \"The CLI is a terminal client of the Control Plane Headless Neck (REST /api/v1 and MCP); it does not expose a server interface. Operators point it at a factory URL (FACTORY_URL). The deployed public factory hosts include https://factory-dashboard.dalesackrider.com, https://factory.dalesackrider.com, https://auth.dalesackrider.com, and https://api.dalesackrider.com.\",\n    \"incomplete\": \"Standalone CLI distribution and requirement evidence are not yet recorded. Which of those hosts operators actually enter in FACTORY_URL was not verified.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-cli.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -18564,7 +18857,7 @@ window.DRAFT_BROWSER_DATA = {
       "category": "",
       "deliveryModel": "",
       "domain": "",
-      "description": "Web dashboard for the Agent Factory.",
+      "description": "First-party factory web shell (@beercanlabs/factory-console 0.2.0) on :3000. It serves the operations Console, proxies /garrison to Agent Garrison, and transparently proxies /api/v1, /login, OAuth 2.1 Authorization Server endpoints, and MCP surfaces to the Control Plane, forwarding the browser Host as x-forwarded-host so sign-in can finish on the host it started on.",
       "version": "",
       "catalogStatus": "incomplete",
       "lifecycleStatus": "preferred",
@@ -18609,9 +18902,10 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).",
-        "deployment": "ECS service console on factory-prod: FARGATE, 512 CPU/1024 MB, port 3000, no secrets. ALB host rule factory-dashboard.dalesackrider.com.",
-        "source": "packages/console in BeerCanLabs/agent-factory; image tag 01720b2."
+        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).",
+        "deployment": "ECS service console on factory-prod: FARGATE, task definition factory-prod-console:161 (image factory-console:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 3000, internal health port 3001, no container secrets, assignPublicIp ENABLED. GARRISON_UPSTREAM=http://garrison.factory.internal:3000. ALB host rules (prio 10 and 12) send factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com here. HTTPS probes of those four hosts on 2026-11-29 returned 302 to /login (Cloudflare orange-cloud).",
+        "source": "packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 5573403.",
+        "incomplete": "Overworld, Web Chat, and Connect are not registered in FACTORY_HEADS and are not served by this image."
       },
       "requirements": [],
       "implementations": [],
@@ -18671,7 +18965,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-VPCD\",\n  \"type\": \"product_component\",\n  \"name\": \"Web Console\",\n  \"aliases\": [\n    \"Agent Factory Console\"\n  ],\n  \"description\": \"Web dashboard for the Agent Factory.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"dashboard\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).\",\n    \"deployment\": \"ECS service console on factory-prod: FARGATE, 512 CPU/1024 MB, port 3000, no secrets. ALB host rule factory-dashboard.dalesackrider.com.\",\n    \"source\": \"packages/console in BeerCanLabs/agent-factory; image tag 01720b2.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-console.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-VPCD\",\n  \"type\": \"product_component\",\n  \"name\": \"Web Console\",\n  \"aliases\": [\n    \"Agent Factory Console\"\n  ],\n  \"description\": \"First-party factory web shell (@beercanlabs/factory-console 0.2.0) on :3000. It serves the operations Console, proxies /garrison to Agent Garrison, and transparently proxies /api/v1, /login, OAuth 2.1 Authorization Server endpoints, and MCP surfaces to the Control Plane, forwarding the browser Host as x-forwarded-host so sign-in can finish on the host it started on.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"dashboard\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Factory web shell\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Public HTTP surface on :3000 for the Console SPA and first-party head switcher (Console and Garrison). Also presents proxied Control Plane /api/v1, /login, OAuth, and MCP paths, and a /garrison HTTP/WebSocket proxy to GARRISON_UPSTREAM. Unauthenticated HTML navigations go to /login. An internal liveness listener on FACTORY_CONSOLE_INTERNAL_HEALTH_PORT (3001) answers GET /healthz only.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).\",\n    \"deployment\": \"ECS service console on factory-prod: FARGATE, task definition factory-prod-console:161 (image factory-console:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 3000, internal health port 3001, no container secrets, assignPublicIp ENABLED. GARRISON_UPSTREAM=http://garrison.factory.internal:3000. ALB host rules (prio 10 and 12) send factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com here. HTTPS probes of those four hosts on 2026-11-29 returned 302 to /login (Cloudflare orange-cloud).\",\n    \"source\": \"packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 5573403.\",\n    \"incomplete\": \"Overworld, Web Chat, and Connect are not registered in FACTORY_HEADS and are not served by this image.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-console.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -18771,9 +19065,10 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15 and 2026-11-18.",
-        "deployment": "ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:208, 512 CPU/1024 MB, ports 8088 and 8089, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB. Registered in Cloud Map factory.internal.",
-        "source": "packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory (submind-aws main pinned at 540a656; live task image 6630434 at 2026-11-18 check)."
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix).",
+        "deployment": "ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:238 (image factory-control-plane:5573403, registered 2026-11-29 18:41 MST), 1024 CPU/2048 MB, ports 8088 and 8089, assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB. Registered in Cloud Map factory.internal as control-plane.factory.internal:8088.",
+        "login": "FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com; FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com; FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the 5573403 image. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty; Access team domain is beercanlabs.cloudflareaccess.com.",
+        "source": "packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory. Live task image 5573403 at the 2026-11-29 check; repo HEAD 2db231b (canonical user sessions, #740/#742) is not the running image."
       },
       "requirements": [],
       "implementations": [],
@@ -18925,7 +19220,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-EJWB\",\n  \"type\": \"product_component\",\n  \"name\": \"Control Plane\",\n  \"aliases\": [\n    \"Agent Factory Control Plane\"\n  ],\n  \"description\": \"Factory Headless Neck and kernel mailbox (:8088/:8089): exposes typed REST (/api/v1/*), Principal/Agent/Run MCP (/mcp*), and an embedded OAuth 2.1 Authorization Server (PKCE, RFC 9728 PRM, consent screen, fk_at_/fk_rt_ tokens), while hosting the deterministic Cast services (Keymaster, Property Manager, Auditor/Ledger, Accountant/Budget, Bouncer, Timekeeper, Registrar, Inspector, Secrets-Bind) to wake disposable ECS agent tasks and append the single-writer hash-chained ledger.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"control-plane\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\",\n    \"kernel\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Headless Neck REST & OpenAPI 3.1\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/*\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Typed fleet, agent, run, skill, budget, approval, and model operations defined by @beercanlabs/factory-contract and consumed by Console, CLI, and Garrison.\"\n    },\n    {\n      \"name\": \"Principal & Cartridge MCP Surface\",\n      \"protocol\": \"other\",\n      \"path\": \"/mcp and /mcp/run\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Streamable HTTP Model Context Protocol endpoints exposing curated domain toolsets to operators/IDEs (/mcp) and active agent runs (/mcp/run).\"\n    },\n    {\n      \"name\": \"Embedded OAuth 2.1 Authorization Server\",\n      \"protocol\": \"REST\",\n      \"path\": \"/.well-known/oauth-*, /authorize, /token, /register\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"RFC 9728 Protected Resource Metadata, dynamic client registration, PKCE authorization, and refresh rotation for external MCP clients.\"\n    },\n    {\n      \"name\": \"Inbound Webhook Receiver\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/hooks/*\",\n      \"authenticationModel\": \"api-key\",\n      \"description\": \"Signature-verified webhook ingress (including GitHub App fleet events) triggering agent wakes.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15 and 2026-11-18.\",\n    \"deployment\": \"ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:208, 512 CPU/1024 MB, ports 8088 and 8089, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB. Registered in Cloud Map factory.internal.\",\n    \"source\": \"packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory (submind-aws main pinned at 540a656; live task image 6630434 at 2026-11-18 check).\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-control-plane.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-EJWB\",\n  \"type\": \"product_component\",\n  \"name\": \"Control Plane\",\n  \"aliases\": [\n    \"Agent Factory Control Plane\"\n  ],\n  \"description\": \"Factory Headless Neck and kernel mailbox (:8088/:8089): exposes typed REST (/api/v1/*), Principal/Agent/Run MCP (/mcp*), and an embedded OAuth 2.1 Authorization Server (PKCE, RFC 9728 PRM, consent screen, fk_at_/fk_rt_ tokens), while hosting the deterministic Cast services (Keymaster, Property Manager, Auditor/Ledger, Accountant/Budget, Bouncer, Timekeeper, Registrar, Inspector, Secrets-Bind) to wake disposable ECS agent tasks and append the single-writer hash-chained ledger.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"control-plane\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\",\n    \"kernel\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Headless Neck REST & OpenAPI 3.1\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/*\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Typed fleet, agent, run, skill, budget, approval, model, and Overworld topology (GET /api/v1/topology) operations defined by @beercanlabs/factory-contract and consumed by Console, CLI, and Garrison.\"\n    },\n    {\n      \"name\": \"Principal & Cartridge MCP Surface\",\n      \"protocol\": \"other\",\n      \"path\": \"/mcp and /mcp/run\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Streamable HTTP Model Context Protocol endpoints exposing curated domain toolsets to operators/IDEs (/mcp) and active agent runs (/mcp/run).\"\n    },\n    {\n      \"name\": \"Embedded OAuth 2.1 Authorization Server\",\n      \"protocol\": \"REST\",\n      \"path\": \"/.well-known/oauth-*, /authorize, /token, /register\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"RFC 9728 Protected Resource Metadata, dynamic client registration, PKCE authorization, and refresh rotation for external MCP clients.\"\n    },\n    {\n      \"name\": \"Inbound Webhook Receiver\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/hooks/*\",\n      \"authenticationModel\": \"api-key\",\n      \"description\": \"Signature-verified webhook ingress (including GitHub App fleet events) triggering agent wakes.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix).\",\n    \"deployment\": \"ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:238 (image factory-control-plane:5573403, registered 2026-11-29 18:41 MST), 1024 CPU/2048 MB, ports 8088 and 8089, assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB. Registered in Cloud Map factory.internal as control-plane.factory.internal:8088.\",\n    \"login\": \"FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com; FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com; FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the 5573403 image. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty; Access team domain is beercanlabs.cloudflareaccess.com.\",\n    \"source\": \"packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory. Live task image 5573403 at the 2026-11-29 check; repo HEAD 2db231b (canonical user sessions, #740/#742) is not the running image.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-control-plane.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -19426,8 +19721,8 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15 and 2026-11-18, and cross-checked with submind-aws config/deploy.env.",
-        "deployment": "ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:123, 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, registered in Cloud Map factory.internal.",
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-11-18 and was not re-read on 2026-11-29.",
+        "deployment": "ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:153 (image factory-gatekeeper-egress:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.",
         "routes": "Configured in submind-aws config/deploy.env: models (AWS Bedrock Converse), anthropic, openai, xai, closing-climb (https://cc.dalesackrider.com), cloudflare (https://api.cloudflare.com/client/v4), print (https://print.dalesackrider.com -> 01M7GTBMQS-YYDW), and tavily (https://api.tavily.com), plus Keymaster-backed OAuth/GitHub App token injection.",
         "source": "packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory.",
         "incomplete": "Per-agent runtime route/model policy bindings are live control-plane data and were not read."
@@ -19526,7 +19821,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-BPBV\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Egress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Egress\"\n  ],\n  \"description\": \"Outbound zero-trust gatekeeper and Executive enforcement proxy (:8081) for agent tasks: evaluates policy, kill-switch, Accountant budgets, and Bouncer holds before translating factory model calls to AWS Bedrock Converse or injecting upstream credentials (LLM APIs, Keymaster-managed OAuth / GitHub App tokens, and adopter-configured HTTP routes) so agent containers hold only their short-lived run token.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"executive\",\n    \"egress\",\n    \"secrets-injection\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15 and 2026-11-18, and cross-checked with submind-aws config/deploy.env.\",\n    \"deployment\": \"ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:123, 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, registered in Cloud Map factory.internal.\",\n    \"routes\": \"Configured in submind-aws config/deploy.env: models (AWS Bedrock Converse), anthropic, openai, xai, closing-climb (https://cc.dalesackrider.com), cloudflare (https://api.cloudflare.com/client/v4), print (https://print.dalesackrider.com -> 01M7GTBMQS-YYDW), and tavily (https://api.tavily.com), plus Keymaster-backed OAuth/GitHub App token injection.\",\n    \"source\": \"packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory.\",\n    \"incomplete\": \"Per-agent runtime route/model policy bindings are live control-plane data and were not read.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-egress.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-BPBV\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Egress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Egress\"\n  ],\n  \"description\": \"Outbound zero-trust gatekeeper and Executive enforcement proxy (:8081) for agent tasks: evaluates policy, kill-switch, Accountant budgets, and Bouncer holds before translating factory model calls to AWS Bedrock Converse or injecting upstream credentials (LLM APIs, Keymaster-managed OAuth / GitHub App tokens, and adopter-configured HTTP routes) so agent containers hold only their short-lived run token.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"executive\",\n    \"egress\",\n    \"secrets-injection\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Gatekeeper Egress\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"other\",\n      \"description\": \"Internal mailbox listener on :8081 (Cloud Map gatekeeper-egress.factory.internal) for run-token authenticated egress, credential injection, and model/MCP proxy metering.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-11-18 and was not re-read on 2026-11-29.\",\n    \"deployment\": \"ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:153 (image factory-gatekeeper-egress:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.\",\n    \"routes\": \"Configured in submind-aws config/deploy.env: models (AWS Bedrock Converse), anthropic, openai, xai, closing-climb (https://cc.dalesackrider.com), cloudflare (https://api.cloudflare.com/client/v4), print (https://print.dalesackrider.com -> 01M7GTBMQS-YYDW), and tavily (https://api.tavily.com), plus Keymaster-backed OAuth/GitHub App token injection.\",\n    \"source\": \"packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory.\",\n    \"incomplete\": \"Per-agent runtime route/model policy bindings are live control-plane data and were not read.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-egress.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -19718,9 +20013,9 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).",
-        "deployment": "ECS service gatekeeper-ingress on factory-prod: FARGATE, 256 CPU/512 MB, port 8090, 2 Secrets Manager references, no load balancer, registered in Cloud Map factory.internal.",
-        "source": "packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 01720b2. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1."
+        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).",
+        "deployment": "ECS service gatekeeper-ingress on factory-prod: FARGATE, task definition factory-prod-gatekeeper-ingress:151 (image factory-gatekeeper-ingress:5573403, registered 2026-11-29 18:41 MST), 256 CPU/512 MB, port 8090, 2 Secrets Manager references, no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.",
+        "source": "packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 5573403. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1."
       },
       "requirements": [],
       "implementations": [],
@@ -19784,7 +20079,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-7W49\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Ingress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Ingress\"\n  ],\n  \"description\": \"Holds agent Discord presence and forwards inbound events to the control plane, so agent containers never hold the bot tokens.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"ingress\",\n    \"discord\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).\",\n    \"deployment\": \"ECS service gatekeeper-ingress on factory-prod: FARGATE, 256 CPU/512 MB, port 8090, 2 Secrets Manager references, no load balancer, registered in Cloud Map factory.internal.\",\n    \"source\": \"packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 01720b2. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-ingress.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-7W49\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Ingress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Ingress\"\n  ],\n  \"description\": \"Holds agent Discord presence and forwards inbound events to the control plane, so agent containers never hold the bot tokens.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"ingress\",\n    \"discord\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Gatekeeper Ingress\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"other\",\n      \"description\": \"Internal mailbox listener on :8090 (Cloud Map gatekeeper-ingress.factory.internal), holding Discord Gateway presence and forwarding inbound events to the Control Plane.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).\",\n    \"deployment\": \"ECS service gatekeeper-ingress on factory-prod: FARGATE, task definition factory-prod-gatekeeper-ingress:151 (image factory-gatekeeper-ingress:5573403, registered 2026-11-29 18:41 MST), 256 CPU/512 MB, port 8090, 2 Secrets Manager references, no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.\",\n    \"source\": \"packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 5573403. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-ingress.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -20719,6 +21014,112 @@ window.DRAFT_BROWSER_DATA = {
       ]
     },
     {
+      "id": "01M8NH524D-ZM6Y",
+      "uid": "01M8NH524D-ZM6Y",
+      "name": "Overworld",
+      "aliases": [
+        "Agent Factory Overworld",
+        "factory-overworld"
+      ],
+      "type": "product_component",
+      "typeLabel": "ProductComponent / Web Application",
+      "filterType": "product_component",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "First-party 2D head (@beercanlabs/factory-overworld) that paints the factory compound on one 160x144 Game Boy Color screen with a playable Dale and topology-driven agent placement. It holds no service logic, persistence, or credentials; live placement is designed to come from GET /api/v1/topology on the Control Plane.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "candidate",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "web-application",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7c3a6b",
+      "source": "catalog/engineering/product-components/product-component-factory-overworld.yaml",
+      "tags": [
+        "agent-factory",
+        "overworld",
+        "client",
+        "hot-swappable-head",
+        "not-deployed"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "source": "packages/overworld in BeerCanLabs/agent-factory (present in deployed commit 5573403 and in HEAD 2db231b).",
+        "deployment": "Not deployed as a served factory head as of 2026-11-29 (America/Phoenix). The running console image is factory-console:5573403. packages/console FACTORY_HEADS registers only Console (/) and Garrison (3D) (/garrison/); Overworld, Web Chat, and Connect are typed and resolved in head-switcher.ts as future heads (issue #623) but are not in that list. The console server does not serve /overworld. DESIGN_AUTHORITY records TSK-378/382/383 as completed in the repo and \"Not deployed.\" This component is therefore not placed on SDP 01M15NEKT7-S14J.",
+        "incomplete": "No production host, runsOn, or operator-facing URL is recorded because the head is not served on factory-prod."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8NH524D-ZM6Y\",\n  \"type\": \"product_component\",\n  \"name\": \"Overworld\",\n  \"aliases\": [\n    \"Agent Factory Overworld\",\n    \"factory-overworld\"\n  ],\n  \"description\": \"First-party 2D head (@beercanlabs/factory-overworld) that paints the factory compound on one 160x144 Game Boy Color screen with a playable Dale and topology-driven agent placement. It holds no service logic, persistence, or credentials; live placement is designed to come from GET /api/v1/topology on the Control Plane.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"candidate\",\n  \"language\": \"TypeScript\",\n  \"tags\": [\n    \"agent-factory\",\n    \"overworld\",\n    \"client\",\n    \"hot-swappable-head\",\n    \"not-deployed\"\n  ],\n  \"notes\": {\n    \"source\": \"packages/overworld in BeerCanLabs/agent-factory (present in deployed commit 5573403 and in HEAD 2db231b).\",\n    \"deployment\": \"Not deployed as a served factory head as of 2026-11-29 (America/Phoenix). The running console image is factory-console:5573403. packages/console FACTORY_HEADS registers only Console (/) and Garrison (3D) (/garrison/); Overworld, Web Chat, and Connect are typed and resolved in head-switcher.ts as future heads (issue #623) but are not in that list. The console server does not serve /overworld. DESIGN_AUTHORITY records TSK-378/382/383 as completed in the repo and \\\"Not deployed.\\\" This component is therefore not placed on SDP 01M15NEKT7-S14J.\",\n    \"incomplete\": \"No production host, runsOn, or operator-facing URL is recorded because the head is not served on factory-prod.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-overworld.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
       "id": "01M7QCY010-8E7R",
       "uid": "01M7QCY010-8E7R",
       "name": "Property Manager",
@@ -21486,8 +21887,8 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18 and in submind-aws config/deploy.env (commit 9bd2499, pinning agent-garrison c90e246 by digest).",
-        "deployment": "ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45, 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (behind Cloudflare Access).",
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18 and re-verified on 2026-11-29 (America/Phoenix). Image digest pinning was last confirmed in submind-aws config/deploy.env (commit 9bd2499) on 2026-11-18 and was not re-read on 2026-11-29.",
+        "deployment": "ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45 (still current on 2026-11-29; last registered 2026-11-16 13:33 MST), 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, assignPublicIp ENABLED, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (prio 20). HTTPS probe on 2026-11-29 returned 302 to the beercanlabs Cloudflare Access team login. Also reachable through the Web Console /garrison proxy.",
         "source": "apps/{garrison-server,garrison-web} and packages/garrison-schema in BeerCanLabs/agent-garrison (pinned by SHA-256 image digest in submind-aws config/deploy.env).",
         "incomplete": "Component-level maturity and security requirement evidence is not yet recorded on this object."
       },
@@ -21545,7 +21946,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-Z0Z4\",\n  \"type\": \"product_component\",\n  \"name\": \"Agent Garrison\",\n  \"description\": \"3D command-and-control web client (:3000) for the Agent Factory fleet. A hot-swappable head consuming the Control Plane Headless Neck, not part of the kernel.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-garrison\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"tags\": [\n    \"agent-factory\",\n    \"garrison\",\n    \"client\",\n    \"hot-swappable-head\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18 and in submind-aws config/deploy.env (commit 9bd2499, pinning agent-garrison c90e246 by digest).\",\n    \"deployment\": \"ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45, 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (behind Cloudflare Access).\",\n    \"source\": \"apps/{garrison-server,garrison-web} and packages/garrison-schema in BeerCanLabs/agent-garrison (pinned by SHA-256 image digest in submind-aws config/deploy.env).\",\n    \"incomplete\": \"Component-level maturity and security requirement evidence is not yet recorded on this object.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-garrison.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-Z0Z4\",\n  \"type\": \"product_component\",\n  \"name\": \"Agent Garrison\",\n  \"description\": \"3D command-and-control web client (:3000) for the Agent Factory fleet. A hot-swappable head consuming the Control Plane Headless Neck, not part of the kernel.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-garrison\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"tags\": [\n    \"agent-factory\",\n    \"garrison\",\n    \"client\",\n    \"hot-swappable-head\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"interfaces\": [\n    {\n      \"name\": \"Garrison 3D web UI\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"3D command-and-control UI on :3000, reached at garrison.dalesackrider.com (Cloudflare Access) and via the Console /garrison proxy (GARRISON_UPSTREAM=http://garrison.factory.internal:3000).\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18 and re-verified on 2026-11-29 (America/Phoenix). Image digest pinning was last confirmed in submind-aws config/deploy.env (commit 9bd2499) on 2026-11-18 and was not re-read on 2026-11-29.\",\n    \"deployment\": \"ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45 (still current on 2026-11-29; last registered 2026-11-16 13:33 MST), 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, assignPublicIp ENABLED, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (prio 20). HTTPS probe on 2026-11-29 returned 302 to the beercanlabs Cloudflare Access team login. Also reachable through the Web Console /garrison proxy.\",\n    \"source\": \"apps/{garrison-server,garrison-web} and packages/garrison-schema in BeerCanLabs/agent-garrison (pinned by SHA-256 image digest in submind-aws config/deploy.env).\",\n    \"incomplete\": \"Component-level maturity and security requirement evidence is not yet recorded on this object.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-garrison.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -21643,7 +22044,7 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "deployment": "Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J. The repository .draft/sdp.yaml (SDP0000002-AGENTFACTORY) is the cloud-agnostic kernel pattern."
+        "deployment": "Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J, last re-verified 2026-11-29 (America/Phoenix) against running images tagged 5573403. The repository .draft/sdp.yaml is the cloud-agnostic kernel pattern and should not be copied as the drafting-table SDP. Overworld (01M8NH524D-ZM6Y) exists in the repo but is not a served production head."
       },
       "requirements": [],
       "implementations": [],
@@ -21681,7 +22082,7 @@ window.DRAFT_BROWSER_DATA = {
       "hasRiskRef": false,
       "outboundRefs": [],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M1N137Q5-AFAC\",\n  \"type\": \"product_registration\",\n  \"name\": \"BeerCanLabs Agent Factory\",\n  \"description\": \"Central product registration for the BeerCanLabs Agent Factory headless autonomous agent hosting platform (Headless Neck REST/MCP + OAuth 2.1 AS, Hot-Swappable Heads, 10 Cast kernel services, Dual-Mode Cartridge & Shared Runtime hosting, and Zero-Trust Gatekeeper perimeter).\",\n  \"version\": \"2.0.0\",\n  \"catalogStatus\": \"complete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"tags\": [\n    \"agent-factory\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"repository\": {\n    \"provider\": \"github\",\n    \"owner\": \"BeerCanLabs\",\n    \"name\": \"agent-factory\",\n    \"url\": \"https://github.com/BeerCanLabs/agent-factory\",\n    \"defaultBranch\": \"main\"\n  },\n  \"sdpManifest\": {\n    \"mode\": \"git\",\n    \"path\": \".draft/sdp.yaml\",\n    \"branch\": \"main\"\n  },\n  \"notes\": {\n    \"deployment\": \"Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J. The repository .draft/sdp.yaml (SDP0000002-AGENTFACTORY) is the cloud-agnostic kernel pattern.\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-agent-factory.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M1N137Q5-AFAC\",\n  \"type\": \"product_registration\",\n  \"name\": \"BeerCanLabs Agent Factory\",\n  \"description\": \"Central product registration for the BeerCanLabs Agent Factory headless autonomous agent hosting platform (Headless Neck REST/MCP + OAuth 2.1 AS, Hot-Swappable Heads, 10 Cast kernel services, Dual-Mode Cartridge & Shared Runtime hosting, and Zero-Trust Gatekeeper perimeter).\",\n  \"version\": \"2.0.0\",\n  \"catalogStatus\": \"complete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"tags\": [\n    \"agent-factory\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"repository\": {\n    \"provider\": \"github\",\n    \"owner\": \"BeerCanLabs\",\n    \"name\": \"agent-factory\",\n    \"url\": \"https://github.com/BeerCanLabs/agent-factory\",\n    \"defaultBranch\": \"main\"\n  },\n  \"sdpManifest\": {\n    \"mode\": \"git\",\n    \"path\": \".draft/sdp.yaml\",\n    \"branch\": \"main\"\n  },\n  \"notes\": {\n    \"deployment\": \"Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J, last re-verified 2026-11-29 (America/Phoenix) against running images tagged 5573403. The repository .draft/sdp.yaml is the cloud-agnostic kernel pattern and should not be copied as the drafting-table SDP. Overworld (01M8NH524D-ZM6Y) exists in the repo but is not a served production head.\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-agent-factory.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -22501,22 +22902,23 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only on 2026-11-15 and re-verified on 2026-11-18 against AWS account 566332862296, us-east-1.",
+        "verification": "Verified read-only on 2026-11-15 and 2026-11-18, and re-verified on 2026-11-29 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory service images are tagged 5573403 (task definitions registered 2026-11-29 18:41 MST) except garrison (factory-prod-garrison:45, image digest from 2026-11-16). Repo HEAD is 2db231b and is not yet the running image.",
         "deploymentTargets": "AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).",
-        "availabilityRequirement": "Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress uses FARGATE_SPOT. Availability target not yet set.",
+        "availabilityRequirement": "Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.",
         "dataClassification": "Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).",
         "failureDomain": {
           "scope": "platform-wide",
           "description": "Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory."
         },
-        "externalDependencies": "Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR).",
-        "interServiceConnections": "The ALB routes the default host to the control plane and factory-dashboard to the console. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.",
+        "externalDependencies": "Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR). The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.",
+        "interServiceConnections": "The ALB routes the default host to the control plane; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com to the Web Console (which proxies /api/v1, /login, OAuth, and MCP to the control plane and /garrison to garrison.factory.internal:3000); garrison.dalesackrider.com to Agent Garrison; and cc.dalesackrider.com to Closing Climb. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.",
         "secretsManagement": "AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).",
-        "iacAutomation": "Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend.",
+        "iacAutomation": "Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).",
+        "loginAndIdentity": "Running control-plane task factory-prod-control-plane:238 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the deployed 5573403 control-plane image. HTTPS probes on 2026-11-29: those four factory shell hosts return 302 to /login (Cloudflare orange-cloud); garrison.dalesackrider.com returns 302 to the beercanlabs Cloudflare Access team login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task; FACTORY_ACCESS_TEAM_DOMAIN is beercanlabs.cloudflareaccess.com.",
         "observability": "CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.",
         "patternDeviations": "Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).",
         "productRegistration": "Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).",
-        "incomplete": "Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled."
+        "incomplete": "Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. Overworld (01M8NH524D-ZM6Y) exists in the agent-factory repo but is not a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. Repo HEAD 2db231b (canonical user sessions across surfaces, #740/#742) is not the running image (5573403). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are not yet authored for the pre-existing Control Plane, Console, Gatekeeper, and Garrison interfaces, so relationship-target-listener remains a baselined warning on those existing relationships."
       },
       "requirements": [],
       "implementations": [],
@@ -22556,6 +22958,17 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "ownedListeners": [],
       "sdpConnections": [
+        {
+          "from": "01M7QCY010-KSCT",
+          "to": "01M8NH524D-9QMP",
+          "protocol": "S3 (:443)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "reads cost and usage exports from",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": "AWS Data Exports S3 prefix (S3 443 /exports)"
+        },
         {
           "from": "01M7QCY010-ZX4T",
           "to": "01M7GWXKXW-EJWB",
@@ -23062,6 +23475,11 @@ window.DRAFT_BROWSER_DATA = {
               "ref": "01M7QAES9Q-FFCP",
               "networkZone": "data",
               "diagramTier": "data"
+            },
+            {
+              "ref": "01M8NH524D-9QMP",
+              "networkZone": "data",
+              "diagramTier": "data"
             }
           ]
         },
@@ -23136,7 +23554,7 @@ window.DRAFT_BROWSER_DATA = {
             {
               "serviceGroup": "Factory web console",
               "replicaCount": 1,
-              "notes": "Stateless Web Console runs desiredCount=1 behind ALB host rule factory-dashboard.dalesackrider.com."
+              "notes": "Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com."
             },
             {
               "serviceGroup": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
@@ -23355,6 +23773,10 @@ window.DRAFT_BROWSER_DATA = {
           "path": "serviceGroups[4].deployableObjects[4].ref"
         },
         {
+          "target": "01M8NH524D-9QMP",
+          "path": "serviceGroups[4].deployableObjects[5].ref"
+        },
+        {
           "target": "01M8NAJG0S-K39E",
           "path": "serviceGroups[5].substrate"
         },
@@ -23521,7 +23943,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "linkedObject"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M15NEKT7-S14J\",\n  \"type\": \"software_deployment_pattern\",\n  \"name\": \"BeerCanLabs Agent Factory Deployment Pattern\",\n  \"aliases\": [\n    \"Skippy's Submind Agent Factory Deployment Pattern\",\n    \"BeerCanLabs Agent Factory\"\n  ],\n  \"description\": \"Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).\",\n  \"version\": \"2.0.0\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"software-deployment-pattern\",\n    \"agent-factory\",\n    \"aws\",\n    \"ecs-fargate\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"networkZones\": [\n    {\n      \"id\": \"edge\",\n      \"name\": \"Edge & Identity-Aware Ingress\",\n      \"tier\": \"frontend\",\n      \"description\": \"Cloudflare edge proxy, Cloudflare Access, and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"mailbox\",\n      \"name\": \"Mailbox, Headless Neck & Console Services\",\n      \"tier\": \"application\",\n      \"description\": \"Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal).\"\n    },\n    {\n      \"id\": \"agents\",\n      \"name\": \"Zero-Egress Agent Cartridge Compute\",\n      \"tier\": \"application\",\n      \"description\": \"Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \\u2014 see decision record 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"data\",\n      \"name\": \"Durable Mind, WORM Ledger, Config & Skill Storage\",\n      \"tier\": \"data\",\n      \"description\": \"Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds.\"\n    },\n    {\n      \"id\": \"operator\",\n      \"name\": \"Operator workstations\",\n      \"description\": \"Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone.\"\n    }\n  ],\n  \"serviceGroups\": [\n    {\n      \"name\": \"Control Plane & Cast kernel\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-EJWB\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZYH3\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-1NAQ\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-KSCT\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-PF3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-YM3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-8E7R\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-CDPG\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-HVC7\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-VTXC\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Gatekeeper zero-trust perimeter\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-7W49\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7GWXKXW-BPBV\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-M2ZX\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory web console\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-VPCD\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"presentation\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-4ZJF\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-83KN\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-MX3M\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory durable stores\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7QAES9Q-10ZE\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-M4R9\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-5W8P\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-W76J\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-FFCP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Operator & benchmark clients\",\n      \"deploymentTarget\": \"operator-workstation\",\n      \"substrate\": \"01M8NAJG0S-K39E\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7KQAQCD-01CD\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"presentation\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZX4T\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"utility\"\n        }\n      ]\n    }\n  ],\n  \"tierVariants\": [\n    {\n      \"tier\": \"01M7KQAQCC-T9DS\",\n      \"deploymentTarget\": {\n        \"provider\": \"aws\",\n        \"region\": \"us-east-1\"\n      },\n      \"serviceGroupVariants\": [\n        {\n          \"serviceGroup\": \"Control Plane & Cast kernel\",\n          \"replicaCount\": 1,\n          \"notes\": \"Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1).\"\n        },\n        {\n          \"serviceGroup\": \"Gatekeeper zero-trust perimeter\",\n          \"replicaCount\": 1,\n          \"notes\": \"Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1.\"\n        },\n        {\n          \"serviceGroup\": \"Factory web console\",\n          \"replicaCount\": 1,\n          \"notes\": \"Stateless Web Console runs desiredCount=1 behind ALB host rule factory-dashboard.dalesackrider.com.\"\n        },\n        {\n          \"serviceGroup\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n          \"autoscaling\": {\n            \"enabled\": true,\n            \"min\": 0,\n            \"max\": 50\n          },\n          \"notes\": \"Disposable scale-to-zero ECS Fargate RunTask execution per wake.\"\n        }\n      ]\n    },\n    {\n      \"tier\": \"01M7KQAQCC-EG06\",\n      \"deploymentTarget\": {\n        \"provider\": \"other\"\n      },\n      \"notes\": \"Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification.\"\n    }\n  ],\n  \"decisionRecords\": [\n    {\n      \"ref\": \"01M7GTBMQS-SZBH\",\n      \"key\": \"edgeProxyDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"deploymentTargets\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"patternDeviations\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"interServiceConnections\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"externalDependencies\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-EEZ3\",\n      \"key\": \"accessControlModelDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-YE24\",\n      \"key\": \"secretsManagementDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"dataClassification\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"queryParameterizationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-083M\",\n      \"key\": \"cryptographyStandardDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"availabilityRequirement\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"failureDomain\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-KB8Q\",\n      \"key\": \"errorHandlingLoggingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"iacAutomationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"productRegistrationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"aiGatewayRoutingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"modelInferenceSpecDecision\"\n    }\n  ],\n  \"requirementImplementations\": [\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-expand-contract-migrations\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-parameterized-queries\",\n      \"status\": \"satisfied\",\n      \"notes\": \"Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-no-gate-suppressions\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-rollback-mechanism\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-composable-iac\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-ephemeral-preview-environments\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-json-structured-logging\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-slo-error-budget\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-zero-downtime-deployment\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-automated-security-gates\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-third-party-component-security\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only on 2026-11-15 and re-verified on 2026-11-18 against AWS account 566332862296, us-east-1.\",\n    \"deploymentTargets\": \"AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).\",\n    \"availabilityRequirement\": \"Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress uses FARGATE_SPOT. Availability target not yet set.\",\n    \"dataClassification\": \"Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).\",\n    \"failureDomain\": {\n      \"scope\": \"platform-wide\",\n      \"description\": \"Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory.\"\n    },\n    \"externalDependencies\": \"Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR).\",\n    \"interServiceConnections\": \"The ALB routes the default host to the control plane and factory-dashboard to the console. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.\",\n    \"secretsManagement\": \"AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).\",\n    \"iacAutomation\": \"Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend.\",\n    \"observability\": \"CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.\",\n    \"patternDeviations\": \"Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).\",\n    \"productRegistration\": \"Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).\",\n    \"incomplete\": \"Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled.\"\n  },\n  \"_source\": \"catalog/engineering/software-deployment-patterns/sdp-agent-factory.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M15NEKT7-S14J\",\n  \"type\": \"software_deployment_pattern\",\n  \"name\": \"BeerCanLabs Agent Factory Deployment Pattern\",\n  \"aliases\": [\n    \"Skippy's Submind Agent Factory Deployment Pattern\",\n    \"BeerCanLabs Agent Factory\"\n  ],\n  \"description\": \"Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).\",\n  \"version\": \"2.0.0\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"software-deployment-pattern\",\n    \"agent-factory\",\n    \"aws\",\n    \"ecs-fargate\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"networkZones\": [\n    {\n      \"id\": \"edge\",\n      \"name\": \"Edge & Identity-Aware Ingress\",\n      \"tier\": \"frontend\",\n      \"description\": \"Cloudflare edge proxy, Cloudflare Access, and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"mailbox\",\n      \"name\": \"Mailbox, Headless Neck & Console Services\",\n      \"tier\": \"application\",\n      \"description\": \"Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal).\"\n    },\n    {\n      \"id\": \"agents\",\n      \"name\": \"Zero-Egress Agent Cartridge Compute\",\n      \"tier\": \"application\",\n      \"description\": \"Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \\u2014 see decision record 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"data\",\n      \"name\": \"Durable Mind, WORM Ledger, Config & Skill Storage\",\n      \"tier\": \"data\",\n      \"description\": \"Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds.\"\n    },\n    {\n      \"id\": \"operator\",\n      \"name\": \"Operator workstations\",\n      \"description\": \"Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone.\"\n    }\n  ],\n  \"serviceGroups\": [\n    {\n      \"name\": \"Control Plane & Cast kernel\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-EJWB\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZYH3\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-1NAQ\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-KSCT\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-PF3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-YM3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-8E7R\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-CDPG\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-HVC7\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-VTXC\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Gatekeeper zero-trust perimeter\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-7W49\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7GWXKXW-BPBV\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-M2ZX\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory web console\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-VPCD\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"presentation\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-4ZJF\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-83KN\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-MX3M\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory durable stores\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7QAES9Q-10ZE\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-M4R9\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-5W8P\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-W76J\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-FFCP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M8NH524D-9QMP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Operator & benchmark clients\",\n      \"deploymentTarget\": \"operator-workstation\",\n      \"substrate\": \"01M8NAJG0S-K39E\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7KQAQCD-01CD\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"presentation\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZX4T\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"utility\"\n        }\n      ]\n    }\n  ],\n  \"tierVariants\": [\n    {\n      \"tier\": \"01M7KQAQCC-T9DS\",\n      \"deploymentTarget\": {\n        \"provider\": \"aws\",\n        \"region\": \"us-east-1\"\n      },\n      \"serviceGroupVariants\": [\n        {\n          \"serviceGroup\": \"Control Plane & Cast kernel\",\n          \"replicaCount\": 1,\n          \"notes\": \"Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1).\"\n        },\n        {\n          \"serviceGroup\": \"Gatekeeper zero-trust perimeter\",\n          \"replicaCount\": 1,\n          \"notes\": \"Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1.\"\n        },\n        {\n          \"serviceGroup\": \"Factory web console\",\n          \"replicaCount\": 1,\n          \"notes\": \"Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com.\"\n        },\n        {\n          \"serviceGroup\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n          \"autoscaling\": {\n            \"enabled\": true,\n            \"min\": 0,\n            \"max\": 50\n          },\n          \"notes\": \"Disposable scale-to-zero ECS Fargate RunTask execution per wake.\"\n        }\n      ]\n    },\n    {\n      \"tier\": \"01M7KQAQCC-EG06\",\n      \"deploymentTarget\": {\n        \"provider\": \"other\"\n      },\n      \"notes\": \"Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification.\"\n    }\n  ],\n  \"decisionRecords\": [\n    {\n      \"ref\": \"01M7GTBMQS-SZBH\",\n      \"key\": \"edgeProxyDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"deploymentTargets\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"patternDeviations\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"interServiceConnections\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"externalDependencies\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-EEZ3\",\n      \"key\": \"accessControlModelDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-YE24\",\n      \"key\": \"secretsManagementDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"dataClassification\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"queryParameterizationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-083M\",\n      \"key\": \"cryptographyStandardDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"availabilityRequirement\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"failureDomain\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-KB8Q\",\n      \"key\": \"errorHandlingLoggingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"iacAutomationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"productRegistrationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"aiGatewayRoutingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"modelInferenceSpecDecision\"\n    }\n  ],\n  \"requirementImplementations\": [\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-expand-contract-migrations\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-parameterized-queries\",\n      \"status\": \"satisfied\",\n      \"notes\": \"Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-no-gate-suppressions\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-rollback-mechanism\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-composable-iac\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-ephemeral-preview-environments\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-json-structured-logging\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-slo-error-budget\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-zero-downtime-deployment\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-automated-security-gates\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-third-party-component-security\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only on 2026-11-15 and 2026-11-18, and re-verified on 2026-11-29 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory service images are tagged 5573403 (task definitions registered 2026-11-29 18:41 MST) except garrison (factory-prod-garrison:45, image digest from 2026-11-16). Repo HEAD is 2db231b and is not yet the running image.\",\n    \"deploymentTargets\": \"AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).\",\n    \"availabilityRequirement\": \"Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.\",\n    \"dataClassification\": \"Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).\",\n    \"failureDomain\": {\n      \"scope\": \"platform-wide\",\n      \"description\": \"Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory.\"\n    },\n    \"externalDependencies\": \"Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR). The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.\",\n    \"interServiceConnections\": \"The ALB routes the default host to the control plane; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com to the Web Console (which proxies /api/v1, /login, OAuth, and MCP to the control plane and /garrison to garrison.factory.internal:3000); garrison.dalesackrider.com to Agent Garrison; and cc.dalesackrider.com to Closing Climb. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.\",\n    \"secretsManagement\": \"AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).\",\n    \"iacAutomation\": \"Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).\",\n    \"loginAndIdentity\": \"Running control-plane task factory-prod-control-plane:238 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the deployed 5573403 control-plane image. HTTPS probes on 2026-11-29: those four factory shell hosts return 302 to /login (Cloudflare orange-cloud); garrison.dalesackrider.com returns 302 to the beercanlabs Cloudflare Access team login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task; FACTORY_ACCESS_TEAM_DOMAIN is beercanlabs.cloudflareaccess.com.\",\n    \"observability\": \"CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.\",\n    \"patternDeviations\": \"Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).\",\n    \"productRegistration\": \"Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).\",\n    \"incomplete\": \"Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. Overworld (01M8NH524D-ZM6Y) exists in the agent-factory repo but is not a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. Repo HEAD 2db231b (canonical user sessions across surfaces, #740/#742) is not the running image (5573403). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are not yet authored for the pre-existing Control Plane, Console, Gatekeeper, and Garrison interfaces, so relationship-target-listener remains a baselined warning on those existing relationships.\"\n  },\n  \"_source\": \"catalog/engineering/software-deployment-patterns/sdp-agent-factory.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": [],
@@ -25032,6 +25454,110 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GTBMQS-SZBH\",\n  \"type\": \"decision_record\",\n  \"name\": \"Edge Proxy Architecture & Acceptable Use Decision\",\n  \"description\": \"Architecture decision record formally adopting Cloudflare Global Anycast Edge Proxy ($0 Free Tier) as the mandatory network service for all Submind and client public web applications.\",\n  \"version\": \"1.0.0\",\n  \"category\": \"decision\",\n  \"status\": \"accepted\",\n  \"catalogStatus\": \"complete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"decisionRationale\": \"Adopted Cloudflare Global Anycast Edge Proxy to resolve Netskope SSL inspection ALPN stream drops, eliminate GCP Load Balancer recurring charges ($0/month billing), and enforce Full SSL encryption and edge 301 redirects across all workloads.\",\n  \"owner\": {\n    \"team\": \"engineering-platform\",\n    \"contact\": \"platform-ai@example.com\",\n    \"resourceOwner\": \"Geordi\",\n    \"serviceProviderRole\": \"Network Domain Service Provider\"\n  },\n  \"_source\": \"catalog/governance/decision-records/dr-edge-networking-decisions.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
+      "id": "01M8NH524D-5R1C",
+      "uid": "01M8NH524D-5R1C",
+      "name": "Accountant (Budget) \u2192 AWS Cost and Usage Data Exports",
+      "aliases": [],
+      "type": "relationship",
+      "typeLabel": "Relationship",
+      "filterType": "relationship",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {},
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/governance/relationships/relationship-accountant-reads-data-exports.yaml",
+      "tags": [
+        "agent-factory",
+        "accountant",
+        "finops",
+        "data-exports"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": "The Accountant (packages/budget) reads CUR 2.0 Data Export objects from s3://agent-factory-data-exports-prod-924cfefd/exports when one has landed for the period; otherwise it falls back to Cost Explorer (docs/aws-data-exports.md, issue #457). No export objects were listed under that prefix on 2026-11-29 (America/Phoenix).",
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7QCY010-KSCT",
+          "path": "source"
+        },
+        {
+          "target": "01M8NH524D-9QMP",
+          "path": "target"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8NH524D-5R1C\",\n  \"type\": \"relationship\",\n  \"name\": \"Accountant (Budget) \\u2192 AWS Cost and Usage Data Exports\",\n  \"source\": \"01M7QCY010-KSCT\",\n  \"target\": \"01M8NH524D-9QMP\",\n  \"targetListener\": \"01M8NH524D-EQ8E\",\n  \"label\": \"reads cost and usage exports from\",\n  \"technology\": \"S3 (:443)\",\n  \"direction\": \"synchronous\",\n  \"flow\": \"outbound\",\n  \"catalogStatus\": \"incomplete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"accountant\",\n    \"finops\",\n    \"data-exports\"\n  ],\n  \"notes\": \"The Accountant (packages/budget) reads CUR 2.0 Data Export objects from s3://agent-factory-data-exports-prod-924cfefd/exports when one has landed for the period; otherwise it falls back to Cost Explorer (docs/aws-data-exports.md, issue #457). No export objects were listed under that prefix on 2026-11-29 (America/Phoenix).\",\n  \"_source\": \"catalog/governance/relationships/relationship-accountant-reads-data-exports.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -30689,6 +31215,144 @@ window.DRAFT_BROWSER_DATA = {
       ]
     },
     {
+      "id": "01M8NH524D-69TE",
+      "uid": "01M8NH524D-69TE",
+      "name": "Amazon S3 - Agent Factory Data Exports Bucket",
+      "aliases": [],
+      "type": "data_store_service",
+      "typeLabel": "DataStoreService / Paas",
+      "filterType": "data_store_service",
+      "category": "",
+      "deliveryModel": "paas",
+      "domain": "",
+      "description": "Versioned S3 bucket that receives AWS Cost and Usage Report (CUR 2.0) Data Exports for the Agent Factory Accountant under the exports/ prefix.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "Amazon Web Services",
+      "productName": "Amazon S3",
+      "productVersion": "managed",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [
+        "01KT0V5MCV-E9TN",
+        "01KT0V5MCV-VD0Y"
+      ],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "aws-managed",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "iam",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "diamond",
+      "color": "#1f8a5b",
+      "source": "catalog/shared-services/data-store-services/data-store-service-aws-s3-factory-data-exports.yaml",
+      "tags": [
+        "aws",
+        "s3",
+        "finops",
+        "data-exports",
+        "agent-factory"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-29 (America/Phoenix).",
+        "bucket": "agent-factory-data-exports-prod-924cfefd: SSE-S3 (AES256), versioning Enabled, all four Block Public Access settings on. Bucket policy in Terraform allows bcm-data-exports.amazonaws.com PutObject to this account's exports.",
+        "provisioning": "Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws/storage.tf (aws_s3_bucket.data_exports, issue",
+        "incomplete": "A list of objects under exports/ on 2026-11-29 returned no keys (empty, or list not visible with the read-only credentials used). Whether a Data Export has been created in AWS Billing and whether the Accountant is ingesting CUR files was not confirmed. Lifecycle expiration rules were not reviewed in detail."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01KT0V5MCV-E9TN",
+          "path": "capabilities[0]"
+        },
+        {
+          "target": "01KT0V5MCV-VD0Y",
+          "path": "capabilities[1]"
+        }
+      ],
+      "referencedBy": [
+        {
+          "source": "01M8NH524D-9QMP",
+          "path": "runsOn"
+        },
+        {
+          "source": "0N2ZJ7B3H6-3JKN",
+          "path": "target"
+        }
+      ],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8NH524D-69TE\",\n  \"type\": \"data_store_service\",\n  \"name\": \"Amazon S3 - Agent Factory Data Exports Bucket\",\n  \"description\": \"Versioned S3 bucket that receives AWS Cost and Usage Report (CUR 2.0) Data Exports for the Agent Factory Accountant under the exports/ prefix.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"s3\",\n    \"finops\",\n    \"data-exports\",\n    \"agent-factory\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Amazon S3\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"capabilities\": [\n    \"01KT0V5MCV-E9TN\",\n    \"01KT0V5MCV-VD0Y\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-29 (America/Phoenix).\",\n    \"bucket\": \"agent-factory-data-exports-prod-924cfefd: SSE-S3 (AES256), versioning Enabled, all four Block Public Access settings on. Bucket policy in Terraform allows bcm-data-exports.amazonaws.com PutObject to this account's exports.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws/storage.tf (aws_s3_bucket.data_exports, issue\",\n    \"incomplete\": \"A list of objects under exports/ on 2026-11-29 returned no keys (empty, or list not visible with the read-only credentials used). Whether a Data Export has been created in AWS Billing and whether the Accountant is ingesting CUR files was not confirmed. Lifecycle expiration rules were not reviewed in detail.\"\n  },\n  \"_source\": \"catalog/shared-services/data-store-services/data-store-service-aws-s3-factory-data-exports.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": [
+        {
+          "uid": "0N2ZJ7B3H6-3JKN",
+          "name": "AWS Cost and Usage Data Exports \u2192 Amazon S3 - Agent Factory Data Exports Bucket",
+          "label": "runs on",
+          "technology": "",
+          "direction": "",
+          "targetUid": "01M8NH524D-69TE",
+          "targetName": "Amazon S3 - Agent Factory Data Exports Bucket",
+          "capabilities": [],
+          "sourceUid": "01M8NH524D-9QMP",
+          "sourceName": "AWS Cost and Usage Data Exports"
+        }
+      ]
+    },
+    {
       "id": "01M7GWTG2T-F1WG",
       "uid": "01M7GWTG2T-F1WG",
       "name": "Amazon S3 - Agent Factory WORM Ledger Bucket",
@@ -31108,6 +31772,122 @@ window.DRAFT_BROWSER_DATA = {
           "sourceName": "Skill Package Registry"
         }
       ]
+    },
+    {
+      "id": "01M8NH524D-YQVG",
+      "uid": "01M8NH524D-YQVG",
+      "name": "Amazon S3 - Agent Factory Terraform State Bucket",
+      "aliases": [],
+      "type": "data_store_service",
+      "typeLabel": "DataStoreService / Paas",
+      "filterType": "data_store_service",
+      "category": "",
+      "deliveryModel": "paas",
+      "domain": "",
+      "description": "Versioned S3 bucket used as the Terraform backend for the Agent Factory AWS landing zone. This is infrastructure state, not a product data store, and is not placed in the production SDP.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "Amazon Web Services",
+      "productName": "Amazon S3",
+      "productVersion": "managed",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [
+        "01KT0V5MCV-E9TN",
+        "01KT0V5MCV-VD0Y"
+      ],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "aws-managed",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "iam",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "diamond",
+      "color": "#1f8a5b",
+      "source": "catalog/shared-services/data-store-services/data-store-service-aws-s3-factory-tfstate.yaml",
+      "tags": [
+        "aws",
+        "s3",
+        "terraform",
+        "iac",
+        "agent-factory"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-29 (America/Phoenix).",
+        "bucket": "agent-factory-tfstate-566332862296: SSE-S3 (AES256), versioning Enabled, all four Block Public Access settings on.",
+        "provisioning": "Created by landing-zones/aws/bootstrap/main.tf; the landing zone root uses an S3 backend (landing-zones/aws/main.tf, README backend-config key agent-factory/landing-zone.tfstate).",
+        "incomplete": "State locking (DynamoDB or otherwise), bucket policy, and object inventory were not reviewed. Not modeled as a product DataComponent."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01KT0V5MCV-E9TN",
+          "path": "capabilities[0]"
+        },
+        {
+          "target": "01KT0V5MCV-VD0Y",
+          "path": "capabilities[1]"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8NH524D-YQVG\",\n  \"type\": \"data_store_service\",\n  \"name\": \"Amazon S3 - Agent Factory Terraform State Bucket\",\n  \"description\": \"Versioned S3 bucket used as the Terraform backend for the Agent Factory AWS landing zone. This is infrastructure state, not a product data store, and is not placed in the production SDP.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"s3\",\n    \"terraform\",\n    \"iac\",\n    \"agent-factory\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Amazon S3\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"capabilities\": [\n    \"01KT0V5MCV-E9TN\",\n    \"01KT0V5MCV-VD0Y\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-29 (America/Phoenix).\",\n    \"bucket\": \"agent-factory-tfstate-566332862296: SSE-S3 (AES256), versioning Enabled, all four Block Public Access settings on.\",\n    \"provisioning\": \"Created by landing-zones/aws/bootstrap/main.tf; the landing zone root uses an S3 backend (landing-zones/aws/main.tf, README backend-config key agent-factory/landing-zone.tfstate).\",\n    \"incomplete\": \"State locking (DynamoDB or otherwise), bucket policy, and object inventory were not reviewed. Not modeled as a product DataComponent.\"\n  },\n  \"_source\": \"catalog/shared-services/data-store-services/data-store-service-aws-s3-factory-tfstate.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
     },
     {
       "id": "01M7GWTG2S-X9V8",
@@ -32021,13 +32801,13 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).",
-        "listeners": "HTTP 80 and HTTPS 443.",
-        "routing": "Host rules: factory-dashboard.dalesackrider.com -> console; garrison.dalesackrider.com -> garrison; cc.dalesackrider.com -> closing-climb-prod; default -> control-plane (factory-prod-cp).",
-        "certificates": "ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com.",
-        "edge": "Every listed hostname answered through Cloudflare (server: cloudflare) on 2026-11-15. Cloudflare DNS origin records were not read.",
+        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).",
+        "listeners": "HTTP 80 (default action 301 redirect to HTTPS 443, verified 2026-11-29) and HTTPS 443.",
+        "routing": "Host rules on the HTTPS listener: prio 10 factory-dashboard.dalesackrider.com -> console; prio 12 factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com -> console; prio 20 garrison.dalesackrider.com -> garrison; prio 30 cc.dalesackrider.com -> closing-climb-prod; default and a dummy ECS-validation path -> control-plane (factory-prod-cp).",
+        "certificates": "ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com (certificate inventory last reviewed 2026-11-15, not re-read on 2026-11-29).",
+        "edge": "factory-dashboard, factory, auth, api, and garrison hostnames answered through Cloudflare (server: cloudflare) on 2026-11-29. Cloudflare DNS origin records were not read.",
         "provisioning": "Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage.",
-        "incomplete": "Security group rules, WAF association and HTTP-to-HTTPS redirect behavior were not reviewed."
+        "incomplete": "Security group rules and WAF association were not reviewed."
       },
       "requirements": [],
       "implementations": [],
@@ -32087,7 +32867,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-M2Q0\",\n  \"type\": \"network_service\",\n  \"name\": \"AWS Application Load Balancer - factory-prod\",\n  \"description\": \"Internet-facing ALB that is the AWS origin behind the Cloudflare edge for Agent Factory and Closing Climb hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"alb\",\n    \"load-balancer\",\n    \"ingress\",\n    \"agent-factory\",\n    \"closing-climb\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Elastic Load Balancing Application Load Balancer\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"networkFunction\": \"Layer 7 host-based routing and TLS termination for the factory-prod ECS services.\",\n  \"protocols\": [\n    \"HTTPS\",\n    \"HTTP\"\n  ],\n  \"capabilities\": [\n    \"01KSWVZSZ5-M0FR\",\n    \"01KT0XNZEY-RVTG\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).\",\n    \"listeners\": \"HTTP 80 and HTTPS 443.\",\n    \"routing\": \"Host rules: factory-dashboard.dalesackrider.com -> console; garrison.dalesackrider.com -> garrison; cc.dalesackrider.com -> closing-climb-prod; default -> control-plane (factory-prod-cp).\",\n    \"certificates\": \"ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com.\",\n    \"edge\": \"Every listed hostname answered through Cloudflare (server: cloudflare) on 2026-11-15. Cloudflare DNS origin records were not read.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage.\",\n    \"incomplete\": \"Security group rules, WAF association and HTTP-to-HTTPS redirect behavior were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/network-services/network-service-aws-alb-factory-prod.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-M2Q0\",\n  \"type\": \"network_service\",\n  \"name\": \"AWS Application Load Balancer - factory-prod\",\n  \"description\": \"Internet-facing ALB that is the AWS origin behind the Cloudflare edge for Agent Factory and Closing Climb hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"alb\",\n    \"load-balancer\",\n    \"ingress\",\n    \"agent-factory\",\n    \"closing-climb\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Elastic Load Balancing Application Load Balancer\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"networkFunction\": \"Layer 7 host-based routing and TLS termination for the factory-prod ECS services.\",\n  \"protocols\": [\n    \"HTTPS\",\n    \"HTTP\"\n  ],\n  \"capabilities\": [\n    \"01KSWVZSZ5-M0FR\",\n    \"01KT0XNZEY-RVTG\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).\",\n    \"listeners\": \"HTTP 80 (default action 301 redirect to HTTPS 443, verified 2026-11-29) and HTTPS 443.\",\n    \"routing\": \"Host rules on the HTTPS listener: prio 10 factory-dashboard.dalesackrider.com -> console; prio 12 factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com -> console; prio 20 garrison.dalesackrider.com -> garrison; prio 30 cc.dalesackrider.com -> closing-climb-prod; default and a dummy ECS-validation path -> control-plane (factory-prod-cp).\",\n    \"certificates\": \"ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com (certificate inventory last reviewed 2026-11-15, not re-read on 2026-11-29).\",\n    \"edge\": \"factory-dashboard, factory, auth, api, and garrison hostnames answered through Cloudflare (server: cloudflare) on 2026-11-29. Cloudflare DNS origin records were not read.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage.\",\n    \"incomplete\": \"Security group rules and WAF association were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/network-services/network-service-aws-alb-factory-prod.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -33094,10 +33874,10 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "notes": {
-        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).",
-        "services": "Six ECS services, each desired 1 / running 1, assignPublicIp ENABLED: control-plane (FARGATE, 512 CPU/1024 MB, ports 8088/8089, EFS ledger volume, otel sidecar); gatekeeper-ingress (FARGATE, 256/512, port 8090); gatekeeper-egress (FARGATE_SPOT, 512/1024, port 8081, otel sidecar); console (FARGATE, 512/1024, port 3000); garrison (FARGATE_SPOT, 1024/2048, port 3000); closing-climb-web (FARGATE, 256/512, port 8080).",
-        "onDemandTasks": "Agent cartridges run as on-demand ECS tasks (256 CPU/512 MB, FARGATE) from per-agent task definition families such as agent-higgins, agent-archie, agent-beercanlabs-coder, agent-beercanlabs-conductor and agent-beercanlabs-pr-reviewer, using images from ECR repository factory-dynamic-agents. closing-climb-prod-buffini-sync runs on a schedule.",
-        "imageVersions": "Factory service images were tagged 01720b2 (BeerCanLabs/agent-factory commit) and closing-climb-web a576c3a at verification time.",
+        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix). factory-prod is the only ECS cluster in the account in us-east-1.",
+        "services": "Six ECS services, each desired 1 / running 1, assignPublicIp ENABLED: control-plane (FARGATE, factory-prod-control-plane:238, 1024 CPU/2048 MB, ports 8088/8089, EFS ledger volume, otel sidecar); gatekeeper-ingress (FARGATE, factory-prod-gatekeeper-ingress:151, 256/512, port 8090); gatekeeper-egress (FARGATE_SPOT, factory-prod-gatekeeper-egress:153, 512/1024, port 8081, otel sidecar); console (FARGATE, factory-prod-console:161, 512/1024, ports 3000 and internal 3001); garrison (FARGATE_SPOT, factory-prod-garrison:45, 1024/2048, port 3000); closing-climb-web (FARGATE, closing-climb-prod:14, launch type confirmed, size not re-read on 2026-11-29). Inactive task-definition families factory-prod-doorman and factory-prod-gateway (last registered 2026-09-27) are not associated with a running service.",
+        "onDemandTasks": "Agent cartridges run as on-demand ECS tasks (256 CPU/512 MB, FARGATE, assignPublicIp false per FACTORY_ECS_ASSIGN_PUBLIC_IP) from per-agent task definition families such as agent-higgins, agent-archie, agent-beercanlabs-coder, agent-beercanlabs-conductor and agent-beercanlabs-pr-reviewer, using images from ECR repository factory-dynamic-agents. closing-climb-prod-buffini-sync remains an active task-definition family; the schedule itself was not re-read on 2026-11-29.",
+        "imageVersions": "Factory kernel/console/gatekeeper images were tagged 5573403 (BeerCanLabs/agent-factory commit) on 2026-11-29. Garrison remains the 2026-11-16 digest on factory-prod-garrison:45. Repo HEAD 2db231b is not the running factory image.",
         "provisioning": "Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage. Closing Climb resources: Provisioned by Terraform in BeerCanLabs/closing-climb-web infra/aws/main.tf; not yet packaged as a DRAFT deployablePackage.",
         "incomplete": "Autoscaling, deployment circuit breaker settings and task IAM role scopes were not reviewed."
       },
@@ -33319,7 +34099,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2S-AC3R\",\n  \"type\": \"runtime_service\",\n  \"name\": \"AWS ECS Fargate Runtime - factory-prod\",\n  \"description\": \"Amazon ECS on Fargate runtime for the BeerCanLabs Agent Factory and Closing Climb in us-east-1. Long-running services plus on-demand agent tasks.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"ecs\",\n    \"fargate\",\n    \"agent-factory\",\n    \"closing-climb\",\n    \"factory-prod\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Amazon ECS on AWS Fargate\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"host\": \"01M7GWTG2S-X9V8\",\n  \"capabilities\": [\n    \"01KQQ4Q026-1HZP\",\n    \"01KQQ4Q026-GW5D\",\n    \"01KT0V5MCV-RZV0\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).\",\n    \"services\": \"Six ECS services, each desired 1 / running 1, assignPublicIp ENABLED: control-plane (FARGATE, 512 CPU/1024 MB, ports 8088/8089, EFS ledger volume, otel sidecar); gatekeeper-ingress (FARGATE, 256/512, port 8090); gatekeeper-egress (FARGATE_SPOT, 512/1024, port 8081, otel sidecar); console (FARGATE, 512/1024, port 3000); garrison (FARGATE_SPOT, 1024/2048, port 3000); closing-climb-web (FARGATE, 256/512, port 8080).\",\n    \"onDemandTasks\": \"Agent cartridges run as on-demand ECS tasks (256 CPU/512 MB, FARGATE) from per-agent task definition families such as agent-higgins, agent-archie, agent-beercanlabs-coder, agent-beercanlabs-conductor and agent-beercanlabs-pr-reviewer, using images from ECR repository factory-dynamic-agents. closing-climb-prod-buffini-sync runs on a schedule.\",\n    \"imageVersions\": \"Factory service images were tagged 01720b2 (BeerCanLabs/agent-factory commit) and closing-climb-web a576c3a at verification time.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage. Closing Climb resources: Provisioned by Terraform in BeerCanLabs/closing-climb-web infra/aws/main.tf; not yet packaged as a DRAFT deployablePackage.\",\n    \"incomplete\": \"Autoscaling, deployment circuit breaker settings and task IAM role scopes were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/runtime-services/runtime-service-aws-ecs-fargate-factory-prod.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2S-AC3R\",\n  \"type\": \"runtime_service\",\n  \"name\": \"AWS ECS Fargate Runtime - factory-prod\",\n  \"description\": \"Amazon ECS on Fargate runtime for the BeerCanLabs Agent Factory and Closing Climb in us-east-1. Long-running services plus on-demand agent tasks.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"ecs\",\n    \"fargate\",\n    \"agent-factory\",\n    \"closing-climb\",\n    \"factory-prod\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Amazon ECS on AWS Fargate\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"host\": \"01M7GWTG2S-X9V8\",\n  \"capabilities\": [\n    \"01KQQ4Q026-1HZP\",\n    \"01KQQ4Q026-GW5D\",\n    \"01KT0V5MCV-RZV0\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix). factory-prod is the only ECS cluster in the account in us-east-1.\",\n    \"services\": \"Six ECS services, each desired 1 / running 1, assignPublicIp ENABLED: control-plane (FARGATE, factory-prod-control-plane:238, 1024 CPU/2048 MB, ports 8088/8089, EFS ledger volume, otel sidecar); gatekeeper-ingress (FARGATE, factory-prod-gatekeeper-ingress:151, 256/512, port 8090); gatekeeper-egress (FARGATE_SPOT, factory-prod-gatekeeper-egress:153, 512/1024, port 8081, otel sidecar); console (FARGATE, factory-prod-console:161, 512/1024, ports 3000 and internal 3001); garrison (FARGATE_SPOT, factory-prod-garrison:45, 1024/2048, port 3000); closing-climb-web (FARGATE, closing-climb-prod:14, launch type confirmed, size not re-read on 2026-11-29). Inactive task-definition families factory-prod-doorman and factory-prod-gateway (last registered 2026-09-27) are not associated with a running service.\",\n    \"onDemandTasks\": \"Agent cartridges run as on-demand ECS tasks (256 CPU/512 MB, FARGATE, assignPublicIp false per FACTORY_ECS_ASSIGN_PUBLIC_IP) from per-agent task definition families such as agent-higgins, agent-archie, agent-beercanlabs-coder, agent-beercanlabs-conductor and agent-beercanlabs-pr-reviewer, using images from ECR repository factory-dynamic-agents. closing-climb-prod-buffini-sync remains an active task-definition family; the schedule itself was not re-read on 2026-11-29.\",\n    \"imageVersions\": \"Factory kernel/console/gatekeeper images were tagged 5573403 (BeerCanLabs/agent-factory commit) on 2026-11-29. Garrison remains the 2026-11-16 digest on factory-prod-garrison:45. Repo HEAD 2db231b is not the running factory image.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage. Closing Climb resources: Provisioned by Terraform in BeerCanLabs/closing-climb-web infra/aws/main.tf; not yet packaged as a DRAFT deployablePackage.\",\n    \"incomplete\": \"Autoscaling, deployment circuit breaker settings and task IAM role scopes were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/runtime-services/runtime-service-aws-ecs-fargate-factory-prod.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -34094,7 +34874,7 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "HTTPS probes on 2026-11-15: agent-factory.beercanlabs.com, garrison.dalesackrider.com and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access team login; submind-aws.dalesackrider.com returns 401 from Cloudflare.",
+        "verification": "HTTPS probes on 2026-11-15: agent-factory.beercanlabs.com, garrison.dalesackrider.com and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access team login; submind-aws.dalesackrider.com returns 401 from Cloudflare. Re-probed 2026-11-29: garrison.dalesackrider.com still 302s to the beercanlabs Access team login; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com 302 to the factory /login path instead (factory-enforced login, consistent with the documented Access bypass on the dashboard host). agent-factory.beercanlabs.com and knowledge.beercanlabs.ai were not re-probed on 2026-11-29.",
         "definition": "Access applications (factory front door, signature-verified webhooks bypass, API-key bypass) are defined in BeerCanLabs/agent-factory landing-zones/aws/cloudflare.tf. closing-climb-web validates Cloudflare Access OIDC tokens.",
         "incomplete": "Access policies, identity providers and service tokens were not read (no Cloudflare API access used)."
       },
@@ -34148,7 +34928,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-VA2G\",\n  \"type\": \"runtime_service\",\n  \"name\": \"Cloudflare Access - BeerCanLabs Front Door\",\n  \"description\": \"Cloudflare Zero Trust Access in front of Agent Factory and BeerCanLabs web hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"cloudflare\",\n    \"zero-trust\",\n    \"access\",\n    \"front-door\",\n    \"agent-factory\"\n  ],\n  \"deliveryModel\": \"saas\",\n  \"vendor\": \"Cloudflare\",\n  \"productName\": \"Cloudflare Zero Trust Access\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"vendor-managed\",\n  \"authenticationModel\": \"oauth\",\n  \"capabilities\": [\n    \"01KQQ4Q026-MHJM\",\n    \"01KQQ4Q026-4JR6\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"HTTPS probes on 2026-11-15: agent-factory.beercanlabs.com, garrison.dalesackrider.com and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access team login; submind-aws.dalesackrider.com returns 401 from Cloudflare.\",\n    \"definition\": \"Access applications (factory front door, signature-verified webhooks bypass, API-key bypass) are defined in BeerCanLabs/agent-factory landing-zones/aws/cloudflare.tf. closing-climb-web validates Cloudflare Access OIDC tokens.\",\n    \"incomplete\": \"Access policies, identity providers and service tokens were not read (no Cloudflare API access used).\"\n  },\n  \"_source\": \"catalog/shared-services/runtime-services/runtime-service-cloudflare-access.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-VA2G\",\n  \"type\": \"runtime_service\",\n  \"name\": \"Cloudflare Access - BeerCanLabs Front Door\",\n  \"description\": \"Cloudflare Zero Trust Access in front of Agent Factory and BeerCanLabs web hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"cloudflare\",\n    \"zero-trust\",\n    \"access\",\n    \"front-door\",\n    \"agent-factory\"\n  ],\n  \"deliveryModel\": \"saas\",\n  \"vendor\": \"Cloudflare\",\n  \"productName\": \"Cloudflare Zero Trust Access\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"vendor-managed\",\n  \"authenticationModel\": \"oauth\",\n  \"capabilities\": [\n    \"01KQQ4Q026-MHJM\",\n    \"01KQQ4Q026-4JR6\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"HTTPS probes on 2026-11-15: agent-factory.beercanlabs.com, garrison.dalesackrider.com and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access team login; submind-aws.dalesackrider.com returns 401 from Cloudflare. Re-probed 2026-11-29: garrison.dalesackrider.com still 302s to the beercanlabs Access team login; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com 302 to the factory /login path instead (factory-enforced login, consistent with the documented Access bypass on the dashboard host). agent-factory.beercanlabs.com and knowledge.beercanlabs.ai were not re-probed on 2026-11-29.\",\n    \"definition\": \"Access applications (factory front door, signature-verified webhooks bypass, API-key bypass) are defined in BeerCanLabs/agent-factory landing-zones/aws/cloudflare.tf. closing-climb-web validates Cloudflare Access OIDC tokens.\",\n    \"incomplete\": \"Access policies, identity providers and service tokens were not read (no Cloudflare API access used).\"\n  },\n  \"_source\": \"catalog/shared-services/runtime-services/runtime-service-cloudflare-access.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -35169,6 +35949,105 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [],
       "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"1MGD05YPYX-39QQ\",\n  \"type\": \"relationship\",\n  \"name\": \"Deployment Config Store \\u2192 Amazon S3 - Agent Factory Config Bucket\",\n  \"source\": \"01M7QCKQX8-5W8P\",\n  \"target\": \"01M7QCKQX8-9J6P\",\n  \"label\": \"runs on\",\n  \"notes\": \"Derived from runsOn field\",\n  \"catalogStatus\": \"complete\",\n  \"_source\": \"derived from catalog/engineering/data-components/dc-factory-agent-configs.yaml [runsOn]\",\n  \"_derived\": true\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
+      "id": "0N2ZJ7B3H6-3JKN",
+      "uid": "0N2ZJ7B3H6-3JKN",
+      "name": "AWS Cost and Usage Data Exports \u2192 Amazon S3 - Agent Factory Data Exports Bucket",
+      "aliases": [],
+      "type": "relationship",
+      "typeLabel": "Relationship",
+      "filterType": "relationship",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "",
+      "version": "",
+      "catalogStatus": "complete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {},
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "derived from catalog/engineering/data-components/dc-factory-data-exports.yaml [runsOn]",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": "Derived from runsOn field",
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M8NH524D-9QMP",
+          "path": "source"
+        },
+        {
+          "target": "01M8NH524D-69TE",
+          "path": "target"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"0N2ZJ7B3H6-3JKN\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS Cost and Usage Data Exports \\u2192 Amazon S3 - Agent Factory Data Exports Bucket\",\n  \"source\": \"01M8NH524D-9QMP\",\n  \"target\": \"01M8NH524D-69TE\",\n  \"label\": \"runs on\",\n  \"notes\": \"Derived from runsOn field\",\n  \"catalogStatus\": \"complete\",\n  \"_source\": \"derived from catalog/engineering/data-components/dc-factory-data-exports.yaml [runsOn]\",\n  \"_derived\": true\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -39912,6 +40791,10 @@ window.DRAFT_BROWSER_DATA = {
           "path": "capabilities[1]"
         },
         {
+          "source": "01M8NH524D-69TE",
+          "path": "capabilities[1]"
+        },
+        {
           "source": "01M7GWTG2T-F1WG",
           "path": "capabilities[1]"
         },
@@ -39921,6 +40804,10 @@ window.DRAFT_BROWSER_DATA = {
         },
         {
           "source": "01M7QCKQX8-V947",
+          "path": "capabilities[1]"
+        },
+        {
+          "source": "01M8NH524D-YQVG",
           "path": "capabilities[1]"
         }
       ],
@@ -41386,6 +42273,10 @@ window.DRAFT_BROWSER_DATA = {
           "path": "capabilities[0]"
         },
         {
+          "source": "01M8NH524D-69TE",
+          "path": "capabilities[0]"
+        },
+        {
           "source": "01M7GWTG2T-F1WG",
           "path": "capabilities[0]"
         },
@@ -41395,6 +42286,10 @@ window.DRAFT_BROWSER_DATA = {
         },
         {
           "source": "01M7QCKQX8-V947",
+          "path": "capabilities[0]"
+        },
+        {
+          "source": "01M8NH524D-YQVG",
           "path": "capabilities[0]"
         }
       ],
@@ -55241,6 +56136,167 @@ window.DRAFT_BROWSER_DATA = {
         }
       ]
     },
+    "01M8NH524D-9QMP": {
+      "id": "01M8NH524D-9QMP",
+      "uid": "01M8NH524D-9QMP",
+      "name": "AWS Cost and Usage Data Exports",
+      "aliases": [
+        "Agent Factory Accountant Data Exports"
+      ],
+      "type": "data_component",
+      "typeLabel": "DataComponent / Other",
+      "filterType": "data_component",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "AWS Data Export (CUR 2.0, CSV/gzip with resource IDs and cost-allocation tags) landed under s3://agent-factory-data-exports-prod-924cfefd/exports and read by the Accountant (packages/budget) to map spend onto cost center beercanlabs. Cost Explorer remains the source until an object for the period has landed (agent-factory docs/aws-data-exports.md, issue #457).",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "01M8NH524D-69TE",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#1f8a5b",
+      "source": "catalog/engineering/data-components/dc-factory-data-exports.yaml",
+      "tags": [
+        "agent-factory",
+        "finops",
+        "data-exports",
+        "s3",
+        "accountant"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "source": "packages/budget/src/data-export.ts, landing-zones/aws/storage.tf, and docs/aws-data-exports.md in BeerCanLabs/agent-factory.",
+        "verification": "Bucket and FACTORY_AWS_DATA_EXPORT_URI verified on the running control-plane task on 2026-11-29 (America/Phoenix). No objects were listed under exports/ at that time.",
+        "incomplete": "Ingest of a landed export for a billing period was not confirmed. Standalone data-component requirement evidence is tracked at the SDP level (01M15NEKT7-S14J)."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [
+        {
+          "uid": "01M8NH524D-EQ8E",
+          "name": "AWS Data Exports S3 prefix",
+          "protocol": "S3",
+          "port": 443,
+          "endpoint": "/exports",
+          "authenticationModel": "iam",
+          "catalogStatus": "incomplete"
+        }
+      ],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M8NH524D-69TE",
+          "path": "runsOn"
+        }
+      ],
+      "referencedBy": [
+        {
+          "source": "01M8NH524D-EQ8E",
+          "path": "owner.ref"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[4].deployableObjects[5].ref"
+        },
+        {
+          "source": "01M8NH524D-5R1C",
+          "path": "target"
+        },
+        {
+          "source": "0N2ZJ7B3H6-3JKN",
+          "path": "source"
+        }
+      ],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8NH524D-9QMP\",\n  \"type\": \"data_component\",\n  \"name\": \"AWS Cost and Usage Data Exports\",\n  \"aliases\": [\n    \"Agent Factory Accountant Data Exports\"\n  ],\n  \"description\": \"AWS Data Export (CUR 2.0, CSV/gzip with resource IDs and cost-allocation tags) landed under s3://agent-factory-data-exports-prod-924cfefd/exports and read by the Accountant (packages/budget) to map spend onto cost center beercanlabs. Cost Explorer remains the source until an object for the period has landed (agent-factory docs/aws-data-exports.md, issue #457).\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"runsOn\": \"01M8NH524D-69TE\",\n  \"targetEngine\": \"other\",\n  \"dataClassification\": \"internal\",\n  \"containsPII\": false,\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"finops\",\n    \"data-exports\",\n    \"s3\",\n    \"accountant\"\n  ],\n  \"tables\": [\n    {\n      \"name\": \"exports\",\n      \"description\": \"CUR 2.0 Data Export objects under the exports/ prefix, when present.\",\n      \"containsPII\": false\n    }\n  ],\n  \"retentionPolicy\": \"Versioned S3 objects in agent-factory-data-exports-prod-924cfefd; lifecycle rules are defined in Terraform and were not reviewed in detail.\",\n  \"notes\": {\n    \"source\": \"packages/budget/src/data-export.ts, landing-zones/aws/storage.tf, and docs/aws-data-exports.md in BeerCanLabs/agent-factory.\",\n    \"verification\": \"Bucket and FACTORY_AWS_DATA_EXPORT_URI verified on the running control-plane task on 2026-11-29 (America/Phoenix). No objects were listed under exports/ at that time.\",\n    \"incomplete\": \"Ingest of a landed export for a billing period was not confirmed. Standalone data-component requirement evidence is tracked at the SDP level (01M15NEKT7-S14J).\"\n  },\n  \"_source\": \"catalog/engineering/data-components/dc-factory-data-exports.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [
+        {
+          "uid": "0N2ZJ7B3H6-3JKN",
+          "name": "AWS Cost and Usage Data Exports \u2192 Amazon S3 - Agent Factory Data Exports Bucket",
+          "label": "runs on",
+          "technology": "",
+          "direction": "",
+          "targetUid": "01M8NH524D-69TE",
+          "targetName": "Amazon S3 - Agent Factory Data Exports Bucket",
+          "capabilities": []
+        }
+      ],
+      "inboundRelationships": [
+        {
+          "uid": "01M8NH524D-5R1C",
+          "name": "Accountant (Budget) \u2192 AWS Cost and Usage Data Exports",
+          "label": "reads cost and usage exports from",
+          "technology": "S3 (:443)",
+          "direction": "synchronous",
+          "targetUid": "01M8NH524D-9QMP",
+          "targetName": "AWS Cost and Usage Data Exports",
+          "capabilities": [],
+          "sourceUid": "01M7QCY010-KSCT",
+          "sourceName": "Accountant (Budget)"
+        }
+      ]
+    },
     "01M7QAES9Q-10ZE": {
       "id": "01M7QAES9Q-10ZE",
       "uid": "01M7QAES9Q-10ZE",
@@ -55822,6 +56878,106 @@ window.DRAFT_BROWSER_DATA = {
         }
       ]
     },
+    "01M8NH524D-EQ8E": {
+      "id": "01M8NH524D-EQ8E",
+      "uid": "01M8NH524D-EQ8E",
+      "name": "AWS Data Exports S3 prefix",
+      "aliases": [],
+      "type": "listener",
+      "typeLabel": "Listener",
+      "filterType": "listener",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "S3 HTTPS API for the exports/ prefix of agent-factory-data-exports-prod-924cfefd. The Accountant IAM role is granted read on this prefix; AWS Data Exports is granted PutObject (landing-zones/aws/iam.tf and storage.tf).",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "iam",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "kind": "data_component",
+        "ref": "01M8NH524D-9QMP"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/listeners/listener-factory-data-exports-s3.yaml",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "source": "BeerCanLabs/agent-factory landing-zones/aws/storage.tf and iam.tf; FACTORY_AWS_DATA_EXPORT_URI on the running control-plane task."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M8NH524D-9QMP",
+          "path": "owner.ref"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8NH524D-EQ8E\",\n  \"type\": \"listener\",\n  \"name\": \"AWS Data Exports S3 prefix\",\n  \"owner\": {\n    \"kind\": \"data_component\",\n    \"ref\": \"01M8NH524D-9QMP\"\n  },\n  \"protocol\": \"S3\",\n  \"port\": 443,\n  \"endpoint\": \"/exports\",\n  \"authenticationModel\": \"iam\",\n  \"catalogStatus\": \"incomplete\",\n  \"description\": \"S3 HTTPS API for the exports/ prefix of agent-factory-data-exports-prod-924cfefd. The Accountant IAM role is granted read on this prefix; AWS Data Exports is granted PutObject (landing-zones/aws/iam.tf and storage.tf).\",\n  \"notes\": {\n    \"source\": \"BeerCanLabs/agent-factory landing-zones/aws/storage.tf and iam.tf; FACTORY_AWS_DATA_EXPORT_URI on the running control-plane task.\"\n  },\n  \"_source\": \"catalog/engineering/listeners/listener-factory-data-exports-s3.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
     "01M7QCY010-ZYH3": {
       "id": "01M7QCY010-ZYH3",
       "uid": "01M7QCY010-ZYH3",
@@ -56331,6 +57487,7 @@ window.DRAFT_BROWSER_DATA = {
       "internalComponents": [],
       "notes": {
         "source": "packages/budget in BeerCanLabs/agent-factory; hosted in-process by control-plane, executive, and gatekeeper.",
+        "dataExports": "Reads AWS CUR 2.0 Data Exports from s3://agent-factory-data-exports-prod-924cfefd/exports (01M8NH524D-9QMP) when an object has landed; otherwise falls back to Cost Explorer (docs/aws-data-exports.md, issue",
         "incomplete": "Component-level maturity requirement evidence is tracked at the SDP level (01M15NEKT7-S14J)."
       },
       "requirements": [],
@@ -56379,6 +57536,10 @@ window.DRAFT_BROWSER_DATA = {
           "path": "serviceGroups[0].deployableObjects[3].ref"
         },
         {
+          "source": "01M8NH524D-5R1C",
+          "path": "source"
+        },
+        {
           "source": "01M7QD4DVC-13ES",
           "path": "target"
         },
@@ -56391,9 +57552,19 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7QCY010-KSCT\",\n  \"type\": \"product_component\",\n  \"name\": \"Accountant (Budget)\",\n  \"aliases\": [\n    \"Agent Factory Accountant (Budget)\"\n  ],\n  \"description\": \"Cast financial governance and spend-control service (@beercanlabs/factory-budget): prices model token consumption, tracks per-agent and per-plan spend accounts and cloud overhead, trips hard budget circuit breakers, and replays owed wakes when budgets are raised.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"library\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"tags\": [\n    \"agent-factory\",\n    \"cast\",\n    \"accountant\",\n    \"budget\",\n    \"finops\"\n  ],\n  \"notes\": {\n    \"source\": \"packages/budget in BeerCanLabs/agent-factory; hosted in-process by control-plane, executive, and gatekeeper.\",\n    \"incomplete\": \"Component-level maturity requirement evidence is tracked at the SDP level (01M15NEKT7-S14J).\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-budget.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7QCY010-KSCT\",\n  \"type\": \"product_component\",\n  \"name\": \"Accountant (Budget)\",\n  \"aliases\": [\n    \"Agent Factory Accountant (Budget)\"\n  ],\n  \"description\": \"Cast financial governance and spend-control service (@beercanlabs/factory-budget): prices model token consumption, tracks per-agent and per-plan spend accounts and cloud overhead, trips hard budget circuit breakers, and replays owed wakes when budgets are raised.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"library\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"tags\": [\n    \"agent-factory\",\n    \"cast\",\n    \"accountant\",\n    \"budget\",\n    \"finops\"\n  ],\n  \"notes\": {\n    \"source\": \"packages/budget in BeerCanLabs/agent-factory; hosted in-process by control-plane, executive, and gatekeeper.\",\n    \"dataExports\": \"Reads AWS CUR 2.0 Data Exports from s3://agent-factory-data-exports-prod-924cfefd/exports (01M8NH524D-9QMP) when an object has landed; otherwise falls back to Cost Explorer (docs/aws-data-exports.md, issue\",\n    \"incomplete\": \"Component-level maturity requirement evidence is tracked at the SDP level (01M15NEKT7-S14J).\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-budget.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
+        {
+          "uid": "01M8NH524D-5R1C",
+          "name": "Accountant (Budget) \u2192 AWS Cost and Usage Data Exports",
+          "label": "reads cost and usage exports from",
+          "technology": "S3 (:443)",
+          "direction": "synchronous",
+          "targetUid": "01M8NH524D-9QMP",
+          "targetName": "AWS Cost and Usage Data Exports",
+          "capabilities": []
+        },
         {
           "uid": "1ZGY58ZPYQ-1TC3",
           "name": "Accountant (Budget) \u2192 AWS ECS Fargate Runtime - factory-prod",
@@ -56493,7 +57664,8 @@ window.DRAFT_BROWSER_DATA = {
       "internalComponents": [],
       "notes": {
         "source": "packages/cli in BeerCanLabs/agent-factory (Node.js 22 binary factory).",
-        "incomplete": "Standalone CLI distribution and requirement evidence are not yet recorded."
+        "interfaces": "The CLI is a terminal client of the Control Plane Headless Neck (REST /api/v1 and MCP); it does not expose a server interface. Operators point it at a factory URL (FACTORY_URL). The deployed public factory hosts include https://factory-dashboard.dalesackrider.com, https://factory.dalesackrider.com, https://auth.dalesackrider.com, and https://api.dalesackrider.com.",
+        "incomplete": "Standalone CLI distribution and requirement evidence are not yet recorded. Which of those hosts operators actually enter in FACTORY_URL was not verified."
       },
       "requirements": [],
       "implementations": [],
@@ -56561,7 +57733,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-01CD\",\n  \"type\": \"product_component\",\n  \"name\": \"Factory CLI\",\n  \"aliases\": [\n    \"Agent Factory CLI\",\n    \"Agent Factory CLI & Benchmark Harness\"\n  ],\n  \"description\": \"Hot-swappable operator terminal client (@beercanlabs/factory-cli: factory) authenticating via OIDC or fk_ API keys against the Control Plane Headless Neck to converse with factory-manager, inspect runs and ledger chains, decide Bouncer approvals, and manage model subscriptions.\",\n  \"version\": \"2.0.0\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"cli\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"tags\": [\n    \"agent-factory\",\n    \"cli\",\n    \"client\",\n    \"hot-swappable-head\"\n  ],\n  \"runsOn\": \"01M8NAJG0S-K39E\",\n  \"environmentConfiguration\": [\n    {\n      \"name\": \"FACTORY_URL\",\n      \"description\": \"Target Agent Factory public HTTPS URL.\",\n      \"required\": true,\n      \"sensitive\": false\n    },\n    {\n      \"name\": \"FACTORY_API_KEY\",\n      \"description\": \"Operator or service fk_ API key when invoking headless CLI commands.\",\n      \"required\": false,\n      \"sensitive\": true\n    }\n  ],\n  \"runtimeSpec\": {\n    \"dependencies\": [\n      {\n        \"ref\": \"01M7GTBMQS-YRGF\",\n        \"purpose\": \"Calls the Agent Factory Headless Neck over public HTTPS through the Cloudflare edge front door.\",\n        \"interface\": \"/api/v1/* and /mcp\"\n      },\n      {\n        \"ref\": \"01M7GWXKXW-EJWB\",\n        \"purpose\": \"Consumes the Control Plane REST and MCP operator surfaces.\",\n        \"interface\": \"/api/v1/* and /mcp\"\n      }\n    ]\n  },\n  \"notes\": {\n    \"source\": \"packages/cli in BeerCanLabs/agent-factory (Node.js 22 binary factory).\",\n    \"incomplete\": \"Standalone CLI distribution and requirement evidence are not yet recorded.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-cli.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-01CD\",\n  \"type\": \"product_component\",\n  \"name\": \"Factory CLI\",\n  \"aliases\": [\n    \"Agent Factory CLI\",\n    \"Agent Factory CLI & Benchmark Harness\"\n  ],\n  \"description\": \"Hot-swappable operator terminal client (@beercanlabs/factory-cli: factory) authenticating via OIDC or fk_ API keys against the Control Plane Headless Neck to converse with factory-manager, inspect runs and ledger chains, decide Bouncer approvals, and manage model subscriptions.\",\n  \"version\": \"2.0.0\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"cli\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"tags\": [\n    \"agent-factory\",\n    \"cli\",\n    \"client\",\n    \"hot-swappable-head\"\n  ],\n  \"runsOn\": \"01M8NAJG0S-K39E\",\n  \"environmentConfiguration\": [\n    {\n      \"name\": \"FACTORY_URL\",\n      \"description\": \"Target Agent Factory public HTTPS URL.\",\n      \"required\": true,\n      \"sensitive\": false\n    },\n    {\n      \"name\": \"FACTORY_API_KEY\",\n      \"description\": \"Operator or service fk_ API key when invoking headless CLI commands.\",\n      \"required\": false,\n      \"sensitive\": true\n    }\n  ],\n  \"runtimeSpec\": {\n    \"dependencies\": [\n      {\n        \"ref\": \"01M7GTBMQS-YRGF\",\n        \"purpose\": \"Calls the Agent Factory Headless Neck over public HTTPS through the Cloudflare edge front door.\",\n        \"interface\": \"/api/v1/* and /mcp\"\n      },\n      {\n        \"ref\": \"01M7GWXKXW-EJWB\",\n        \"purpose\": \"Consumes the Control Plane REST and MCP operator surfaces.\",\n        \"interface\": \"/api/v1/* and /mcp\"\n      }\n    ]\n  },\n  \"notes\": {\n    \"source\": \"packages/cli in BeerCanLabs/agent-factory (Node.js 22 binary factory).\",\n    \"interfaces\": \"The CLI is a terminal client of the Control Plane Headless Neck (REST /api/v1 and MCP); it does not expose a server interface. Operators point it at a factory URL (FACTORY_URL). The deployed public factory hosts include https://factory-dashboard.dalesackrider.com, https://factory.dalesackrider.com, https://auth.dalesackrider.com, and https://api.dalesackrider.com.\",\n    \"incomplete\": \"Standalone CLI distribution and requirement evidence are not yet recorded. Which of those hosts operators actually enter in FACTORY_URL was not verified.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-cli.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -56610,7 +57782,7 @@ window.DRAFT_BROWSER_DATA = {
       "category": "",
       "deliveryModel": "",
       "domain": "",
-      "description": "Web dashboard for the Agent Factory.",
+      "description": "First-party factory web shell (@beercanlabs/factory-console 0.2.0) on :3000. It serves the operations Console, proxies /garrison to Agent Garrison, and transparently proxies /api/v1, /login, OAuth 2.1 Authorization Server endpoints, and MCP surfaces to the Control Plane, forwarding the browser Host as x-forwarded-host so sign-in can finish on the host it started on.",
       "version": "",
       "catalogStatus": "incomplete",
       "lifecycleStatus": "preferred",
@@ -56655,9 +57827,10 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).",
-        "deployment": "ECS service console on factory-prod: FARGATE, 512 CPU/1024 MB, port 3000, no secrets. ALB host rule factory-dashboard.dalesackrider.com.",
-        "source": "packages/console in BeerCanLabs/agent-factory; image tag 01720b2."
+        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).",
+        "deployment": "ECS service console on factory-prod: FARGATE, task definition factory-prod-console:161 (image factory-console:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 3000, internal health port 3001, no container secrets, assignPublicIp ENABLED. GARRISON_UPSTREAM=http://garrison.factory.internal:3000. ALB host rules (prio 10 and 12) send factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com here. HTTPS probes of those four hosts on 2026-11-29 returned 302 to /login (Cloudflare orange-cloud).",
+        "source": "packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 5573403.",
+        "incomplete": "Overworld, Web Chat, and Connect are not registered in FACTORY_HEADS and are not served by this image."
       },
       "requirements": [],
       "implementations": [],
@@ -56717,7 +57890,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-VPCD\",\n  \"type\": \"product_component\",\n  \"name\": \"Web Console\",\n  \"aliases\": [\n    \"Agent Factory Console\"\n  ],\n  \"description\": \"Web dashboard for the Agent Factory.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"dashboard\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).\",\n    \"deployment\": \"ECS service console on factory-prod: FARGATE, 512 CPU/1024 MB, port 3000, no secrets. ALB host rule factory-dashboard.dalesackrider.com.\",\n    \"source\": \"packages/console in BeerCanLabs/agent-factory; image tag 01720b2.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-console.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-VPCD\",\n  \"type\": \"product_component\",\n  \"name\": \"Web Console\",\n  \"aliases\": [\n    \"Agent Factory Console\"\n  ],\n  \"description\": \"First-party factory web shell (@beercanlabs/factory-console 0.2.0) on :3000. It serves the operations Console, proxies /garrison to Agent Garrison, and transparently proxies /api/v1, /login, OAuth 2.1 Authorization Server endpoints, and MCP surfaces to the Control Plane, forwarding the browser Host as x-forwarded-host so sign-in can finish on the host it started on.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"dashboard\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Factory web shell\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Public HTTP surface on :3000 for the Console SPA and first-party head switcher (Console and Garrison). Also presents proxied Control Plane /api/v1, /login, OAuth, and MCP paths, and a /garrison HTTP/WebSocket proxy to GARRISON_UPSTREAM. Unauthenticated HTML navigations go to /login. An internal liveness listener on FACTORY_CONSOLE_INTERNAL_HEALTH_PORT (3001) answers GET /healthz only.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).\",\n    \"deployment\": \"ECS service console on factory-prod: FARGATE, task definition factory-prod-console:161 (image factory-console:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 3000, internal health port 3001, no container secrets, assignPublicIp ENABLED. GARRISON_UPSTREAM=http://garrison.factory.internal:3000. ALB host rules (prio 10 and 12) send factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com here. HTTPS probes of those four hosts on 2026-11-29 returned 302 to /login (Cloudflare orange-cloud).\",\n    \"source\": \"packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 5573403.\",\n    \"incomplete\": \"Overworld, Web Chat, and Connect are not registered in FACTORY_HEADS and are not served by this image.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-console.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -56817,9 +57990,10 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15 and 2026-11-18.",
-        "deployment": "ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:208, 512 CPU/1024 MB, ports 8088 and 8089, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB. Registered in Cloud Map factory.internal.",
-        "source": "packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory (submind-aws main pinned at 540a656; live task image 6630434 at 2026-11-18 check)."
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix).",
+        "deployment": "ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:238 (image factory-control-plane:5573403, registered 2026-11-29 18:41 MST), 1024 CPU/2048 MB, ports 8088 and 8089, assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB. Registered in Cloud Map factory.internal as control-plane.factory.internal:8088.",
+        "login": "FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com; FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com; FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the 5573403 image. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty; Access team domain is beercanlabs.cloudflareaccess.com.",
+        "source": "packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory. Live task image 5573403 at the 2026-11-29 check; repo HEAD 2db231b (canonical user sessions, #740/#742) is not the running image."
       },
       "requirements": [],
       "implementations": [],
@@ -56971,7 +58145,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-EJWB\",\n  \"type\": \"product_component\",\n  \"name\": \"Control Plane\",\n  \"aliases\": [\n    \"Agent Factory Control Plane\"\n  ],\n  \"description\": \"Factory Headless Neck and kernel mailbox (:8088/:8089): exposes typed REST (/api/v1/*), Principal/Agent/Run MCP (/mcp*), and an embedded OAuth 2.1 Authorization Server (PKCE, RFC 9728 PRM, consent screen, fk_at_/fk_rt_ tokens), while hosting the deterministic Cast services (Keymaster, Property Manager, Auditor/Ledger, Accountant/Budget, Bouncer, Timekeeper, Registrar, Inspector, Secrets-Bind) to wake disposable ECS agent tasks and append the single-writer hash-chained ledger.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"control-plane\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\",\n    \"kernel\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Headless Neck REST & OpenAPI 3.1\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/*\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Typed fleet, agent, run, skill, budget, approval, and model operations defined by @beercanlabs/factory-contract and consumed by Console, CLI, and Garrison.\"\n    },\n    {\n      \"name\": \"Principal & Cartridge MCP Surface\",\n      \"protocol\": \"other\",\n      \"path\": \"/mcp and /mcp/run\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Streamable HTTP Model Context Protocol endpoints exposing curated domain toolsets to operators/IDEs (/mcp) and active agent runs (/mcp/run).\"\n    },\n    {\n      \"name\": \"Embedded OAuth 2.1 Authorization Server\",\n      \"protocol\": \"REST\",\n      \"path\": \"/.well-known/oauth-*, /authorize, /token, /register\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"RFC 9728 Protected Resource Metadata, dynamic client registration, PKCE authorization, and refresh rotation for external MCP clients.\"\n    },\n    {\n      \"name\": \"Inbound Webhook Receiver\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/hooks/*\",\n      \"authenticationModel\": \"api-key\",\n      \"description\": \"Signature-verified webhook ingress (including GitHub App fleet events) triggering agent wakes.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15 and 2026-11-18.\",\n    \"deployment\": \"ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:208, 512 CPU/1024 MB, ports 8088 and 8089, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB. Registered in Cloud Map factory.internal.\",\n    \"source\": \"packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory (submind-aws main pinned at 540a656; live task image 6630434 at 2026-11-18 check).\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-control-plane.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-EJWB\",\n  \"type\": \"product_component\",\n  \"name\": \"Control Plane\",\n  \"aliases\": [\n    \"Agent Factory Control Plane\"\n  ],\n  \"description\": \"Factory Headless Neck and kernel mailbox (:8088/:8089): exposes typed REST (/api/v1/*), Principal/Agent/Run MCP (/mcp*), and an embedded OAuth 2.1 Authorization Server (PKCE, RFC 9728 PRM, consent screen, fk_at_/fk_rt_ tokens), while hosting the deterministic Cast services (Keymaster, Property Manager, Auditor/Ledger, Accountant/Budget, Bouncer, Timekeeper, Registrar, Inspector, Secrets-Bind) to wake disposable ECS agent tasks and append the single-writer hash-chained ledger.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"control-plane\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\",\n    \"kernel\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Headless Neck REST & OpenAPI 3.1\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/*\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Typed fleet, agent, run, skill, budget, approval, model, and Overworld topology (GET /api/v1/topology) operations defined by @beercanlabs/factory-contract and consumed by Console, CLI, and Garrison.\"\n    },\n    {\n      \"name\": \"Principal & Cartridge MCP Surface\",\n      \"protocol\": \"other\",\n      \"path\": \"/mcp and /mcp/run\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Streamable HTTP Model Context Protocol endpoints exposing curated domain toolsets to operators/IDEs (/mcp) and active agent runs (/mcp/run).\"\n    },\n    {\n      \"name\": \"Embedded OAuth 2.1 Authorization Server\",\n      \"protocol\": \"REST\",\n      \"path\": \"/.well-known/oauth-*, /authorize, /token, /register\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"RFC 9728 Protected Resource Metadata, dynamic client registration, PKCE authorization, and refresh rotation for external MCP clients.\"\n    },\n    {\n      \"name\": \"Inbound Webhook Receiver\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/hooks/*\",\n      \"authenticationModel\": \"api-key\",\n      \"description\": \"Signature-verified webhook ingress (including GitHub App fleet events) triggering agent wakes.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix).\",\n    \"deployment\": \"ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:238 (image factory-control-plane:5573403, registered 2026-11-29 18:41 MST), 1024 CPU/2048 MB, ports 8088 and 8089, assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB. Registered in Cloud Map factory.internal as control-plane.factory.internal:8088.\",\n    \"login\": \"FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com; FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com; FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the 5573403 image. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty; Access team domain is beercanlabs.cloudflareaccess.com.\",\n    \"source\": \"packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory. Live task image 5573403 at the 2026-11-29 check; repo HEAD 2db231b (canonical user sessions, #740/#742) is not the running image.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-control-plane.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -57472,8 +58646,8 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15 and 2026-11-18, and cross-checked with submind-aws config/deploy.env.",
-        "deployment": "ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:123, 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, registered in Cloud Map factory.internal.",
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-11-18 and was not re-read on 2026-11-29.",
+        "deployment": "ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:153 (image factory-gatekeeper-egress:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.",
         "routes": "Configured in submind-aws config/deploy.env: models (AWS Bedrock Converse), anthropic, openai, xai, closing-climb (https://cc.dalesackrider.com), cloudflare (https://api.cloudflare.com/client/v4), print (https://print.dalesackrider.com -> 01M7GTBMQS-YYDW), and tavily (https://api.tavily.com), plus Keymaster-backed OAuth/GitHub App token injection.",
         "source": "packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory.",
         "incomplete": "Per-agent runtime route/model policy bindings are live control-plane data and were not read."
@@ -57572,7 +58746,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-BPBV\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Egress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Egress\"\n  ],\n  \"description\": \"Outbound zero-trust gatekeeper and Executive enforcement proxy (:8081) for agent tasks: evaluates policy, kill-switch, Accountant budgets, and Bouncer holds before translating factory model calls to AWS Bedrock Converse or injecting upstream credentials (LLM APIs, Keymaster-managed OAuth / GitHub App tokens, and adopter-configured HTTP routes) so agent containers hold only their short-lived run token.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"executive\",\n    \"egress\",\n    \"secrets-injection\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15 and 2026-11-18, and cross-checked with submind-aws config/deploy.env.\",\n    \"deployment\": \"ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:123, 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, registered in Cloud Map factory.internal.\",\n    \"routes\": \"Configured in submind-aws config/deploy.env: models (AWS Bedrock Converse), anthropic, openai, xai, closing-climb (https://cc.dalesackrider.com), cloudflare (https://api.cloudflare.com/client/v4), print (https://print.dalesackrider.com -> 01M7GTBMQS-YYDW), and tavily (https://api.tavily.com), plus Keymaster-backed OAuth/GitHub App token injection.\",\n    \"source\": \"packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory.\",\n    \"incomplete\": \"Per-agent runtime route/model policy bindings are live control-plane data and were not read.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-egress.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-BPBV\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Egress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Egress\"\n  ],\n  \"description\": \"Outbound zero-trust gatekeeper and Executive enforcement proxy (:8081) for agent tasks: evaluates policy, kill-switch, Accountant budgets, and Bouncer holds before translating factory model calls to AWS Bedrock Converse or injecting upstream credentials (LLM APIs, Keymaster-managed OAuth / GitHub App tokens, and adopter-configured HTTP routes) so agent containers hold only their short-lived run token.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"executive\",\n    \"egress\",\n    \"secrets-injection\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Gatekeeper Egress\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"other\",\n      \"description\": \"Internal mailbox listener on :8081 (Cloud Map gatekeeper-egress.factory.internal) for run-token authenticated egress, credential injection, and model/MCP proxy metering.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-11-18 and was not re-read on 2026-11-29.\",\n    \"deployment\": \"ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:153 (image factory-gatekeeper-egress:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.\",\n    \"routes\": \"Configured in submind-aws config/deploy.env: models (AWS Bedrock Converse), anthropic, openai, xai, closing-climb (https://cc.dalesackrider.com), cloudflare (https://api.cloudflare.com/client/v4), print (https://print.dalesackrider.com -> 01M7GTBMQS-YYDW), and tavily (https://api.tavily.com), plus Keymaster-backed OAuth/GitHub App token injection.\",\n    \"source\": \"packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory.\",\n    \"incomplete\": \"Per-agent runtime route/model policy bindings are live control-plane data and were not read.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-egress.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -57764,9 +58938,9 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).",
-        "deployment": "ECS service gatekeeper-ingress on factory-prod: FARGATE, 256 CPU/512 MB, port 8090, 2 Secrets Manager references, no load balancer, registered in Cloud Map factory.internal.",
-        "source": "packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 01720b2. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1."
+        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).",
+        "deployment": "ECS service gatekeeper-ingress on factory-prod: FARGATE, task definition factory-prod-gatekeeper-ingress:151 (image factory-gatekeeper-ingress:5573403, registered 2026-11-29 18:41 MST), 256 CPU/512 MB, port 8090, 2 Secrets Manager references, no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.",
+        "source": "packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 5573403. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1."
       },
       "requirements": [],
       "implementations": [],
@@ -57830,7 +59004,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-7W49\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Ingress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Ingress\"\n  ],\n  \"description\": \"Holds agent Discord presence and forwards inbound events to the control plane, so agent containers never hold the bot tokens.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"ingress\",\n    \"discord\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).\",\n    \"deployment\": \"ECS service gatekeeper-ingress on factory-prod: FARGATE, 256 CPU/512 MB, port 8090, 2 Secrets Manager references, no load balancer, registered in Cloud Map factory.internal.\",\n    \"source\": \"packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 01720b2. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-ingress.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-7W49\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Ingress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Ingress\"\n  ],\n  \"description\": \"Holds agent Discord presence and forwards inbound events to the control plane, so agent containers never hold the bot tokens.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"ingress\",\n    \"discord\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Gatekeeper Ingress\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"other\",\n      \"description\": \"Internal mailbox listener on :8090 (Cloud Map gatekeeper-ingress.factory.internal), holding Discord Gateway presence and forwarding inbound events to the Control Plane.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).\",\n    \"deployment\": \"ECS service gatekeeper-ingress on factory-prod: FARGATE, task definition factory-prod-gatekeeper-ingress:151 (image factory-gatekeeper-ingress:5573403, registered 2026-11-29 18:41 MST), 256 CPU/512 MB, port 8090, 2 Secrets Manager references, no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.\",\n    \"source\": \"packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 5573403. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-ingress.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -58764,6 +59938,112 @@ window.DRAFT_BROWSER_DATA = {
         }
       ]
     },
+    "01M8NH524D-ZM6Y": {
+      "id": "01M8NH524D-ZM6Y",
+      "uid": "01M8NH524D-ZM6Y",
+      "name": "Overworld",
+      "aliases": [
+        "Agent Factory Overworld",
+        "factory-overworld"
+      ],
+      "type": "product_component",
+      "typeLabel": "ProductComponent / Web Application",
+      "filterType": "product_component",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "First-party 2D head (@beercanlabs/factory-overworld) that paints the factory compound on one 160x144 Game Boy Color screen with a playable Dale and topology-driven agent placement. It holds no service logic, persistence, or credentials; live placement is designed to come from GET /api/v1/topology on the Control Plane.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "candidate",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "web-application",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7c3a6b",
+      "source": "catalog/engineering/product-components/product-component-factory-overworld.yaml",
+      "tags": [
+        "agent-factory",
+        "overworld",
+        "client",
+        "hot-swappable-head",
+        "not-deployed"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "source": "packages/overworld in BeerCanLabs/agent-factory (present in deployed commit 5573403 and in HEAD 2db231b).",
+        "deployment": "Not deployed as a served factory head as of 2026-11-29 (America/Phoenix). The running console image is factory-console:5573403. packages/console FACTORY_HEADS registers only Console (/) and Garrison (3D) (/garrison/); Overworld, Web Chat, and Connect are typed and resolved in head-switcher.ts as future heads (issue #623) but are not in that list. The console server does not serve /overworld. DESIGN_AUTHORITY records TSK-378/382/383 as completed in the repo and \"Not deployed.\" This component is therefore not placed on SDP 01M15NEKT7-S14J.",
+        "incomplete": "No production host, runsOn, or operator-facing URL is recorded because the head is not served on factory-prod."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8NH524D-ZM6Y\",\n  \"type\": \"product_component\",\n  \"name\": \"Overworld\",\n  \"aliases\": [\n    \"Agent Factory Overworld\",\n    \"factory-overworld\"\n  ],\n  \"description\": \"First-party 2D head (@beercanlabs/factory-overworld) that paints the factory compound on one 160x144 Game Boy Color screen with a playable Dale and topology-driven agent placement. It holds no service logic, persistence, or credentials; live placement is designed to come from GET /api/v1/topology on the Control Plane.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"candidate\",\n  \"language\": \"TypeScript\",\n  \"tags\": [\n    \"agent-factory\",\n    \"overworld\",\n    \"client\",\n    \"hot-swappable-head\",\n    \"not-deployed\"\n  ],\n  \"notes\": {\n    \"source\": \"packages/overworld in BeerCanLabs/agent-factory (present in deployed commit 5573403 and in HEAD 2db231b).\",\n    \"deployment\": \"Not deployed as a served factory head as of 2026-11-29 (America/Phoenix). The running console image is factory-console:5573403. packages/console FACTORY_HEADS registers only Console (/) and Garrison (3D) (/garrison/); Overworld, Web Chat, and Connect are typed and resolved in head-switcher.ts as future heads (issue #623) but are not in that list. The console server does not serve /overworld. DESIGN_AUTHORITY records TSK-378/382/383 as completed in the repo and \\\"Not deployed.\\\" This component is therefore not placed on SDP 01M15NEKT7-S14J.\",\n    \"incomplete\": \"No production host, runsOn, or operator-facing URL is recorded because the head is not served on factory-prod.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-overworld.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
     "01M7QCY010-8E7R": {
       "id": "01M7QCY010-8E7R",
       "uid": "01M7QCY010-8E7R",
@@ -59532,8 +60812,8 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18 and in submind-aws config/deploy.env (commit 9bd2499, pinning agent-garrison c90e246 by digest).",
-        "deployment": "ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45, 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (behind Cloudflare Access).",
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18 and re-verified on 2026-11-29 (America/Phoenix). Image digest pinning was last confirmed in submind-aws config/deploy.env (commit 9bd2499) on 2026-11-18 and was not re-read on 2026-11-29.",
+        "deployment": "ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45 (still current on 2026-11-29; last registered 2026-11-16 13:33 MST), 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, assignPublicIp ENABLED, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (prio 20). HTTPS probe on 2026-11-29 returned 302 to the beercanlabs Cloudflare Access team login. Also reachable through the Web Console /garrison proxy.",
         "source": "apps/{garrison-server,garrison-web} and packages/garrison-schema in BeerCanLabs/agent-garrison (pinned by SHA-256 image digest in submind-aws config/deploy.env).",
         "incomplete": "Component-level maturity and security requirement evidence is not yet recorded on this object."
       },
@@ -59591,7 +60871,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-Z0Z4\",\n  \"type\": \"product_component\",\n  \"name\": \"Agent Garrison\",\n  \"description\": \"3D command-and-control web client (:3000) for the Agent Factory fleet. A hot-swappable head consuming the Control Plane Headless Neck, not part of the kernel.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-garrison\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"tags\": [\n    \"agent-factory\",\n    \"garrison\",\n    \"client\",\n    \"hot-swappable-head\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18 and in submind-aws config/deploy.env (commit 9bd2499, pinning agent-garrison c90e246 by digest).\",\n    \"deployment\": \"ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45, 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (behind Cloudflare Access).\",\n    \"source\": \"apps/{garrison-server,garrison-web} and packages/garrison-schema in BeerCanLabs/agent-garrison (pinned by SHA-256 image digest in submind-aws config/deploy.env).\",\n    \"incomplete\": \"Component-level maturity and security requirement evidence is not yet recorded on this object.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-garrison.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-Z0Z4\",\n  \"type\": \"product_component\",\n  \"name\": \"Agent Garrison\",\n  \"description\": \"3D command-and-control web client (:3000) for the Agent Factory fleet. A hot-swappable head consuming the Control Plane Headless Neck, not part of the kernel.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-garrison\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"tags\": [\n    \"agent-factory\",\n    \"garrison\",\n    \"client\",\n    \"hot-swappable-head\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"interfaces\": [\n    {\n      \"name\": \"Garrison 3D web UI\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"3D command-and-control UI on :3000, reached at garrison.dalesackrider.com (Cloudflare Access) and via the Console /garrison proxy (GARRISON_UPSTREAM=http://garrison.factory.internal:3000).\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18 and re-verified on 2026-11-29 (America/Phoenix). Image digest pinning was last confirmed in submind-aws config/deploy.env (commit 9bd2499) on 2026-11-18 and was not re-read on 2026-11-29.\",\n    \"deployment\": \"ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45 (still current on 2026-11-29; last registered 2026-11-16 13:33 MST), 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, assignPublicIp ENABLED, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (prio 20). HTTPS probe on 2026-11-29 returned 302 to the beercanlabs Cloudflare Access team login. Also reachable through the Web Console /garrison proxy.\",\n    \"source\": \"apps/{garrison-server,garrison-web} and packages/garrison-schema in BeerCanLabs/agent-garrison (pinned by SHA-256 image digest in submind-aws config/deploy.env).\",\n    \"incomplete\": \"Component-level maturity and security requirement evidence is not yet recorded on this object.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-garrison.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -59689,7 +60969,7 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "deployment": "Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J. The repository .draft/sdp.yaml (SDP0000002-AGENTFACTORY) is the cloud-agnostic kernel pattern."
+        "deployment": "Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J, last re-verified 2026-11-29 (America/Phoenix) against running images tagged 5573403. The repository .draft/sdp.yaml is the cloud-agnostic kernel pattern and should not be copied as the drafting-table SDP. Overworld (01M8NH524D-ZM6Y) exists in the repo but is not a served production head."
       },
       "requirements": [],
       "implementations": [],
@@ -59727,7 +61007,7 @@ window.DRAFT_BROWSER_DATA = {
       "hasRiskRef": false,
       "outboundRefs": [],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M1N137Q5-AFAC\",\n  \"type\": \"product_registration\",\n  \"name\": \"BeerCanLabs Agent Factory\",\n  \"description\": \"Central product registration for the BeerCanLabs Agent Factory headless autonomous agent hosting platform (Headless Neck REST/MCP + OAuth 2.1 AS, Hot-Swappable Heads, 10 Cast kernel services, Dual-Mode Cartridge & Shared Runtime hosting, and Zero-Trust Gatekeeper perimeter).\",\n  \"version\": \"2.0.0\",\n  \"catalogStatus\": \"complete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"tags\": [\n    \"agent-factory\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"repository\": {\n    \"provider\": \"github\",\n    \"owner\": \"BeerCanLabs\",\n    \"name\": \"agent-factory\",\n    \"url\": \"https://github.com/BeerCanLabs/agent-factory\",\n    \"defaultBranch\": \"main\"\n  },\n  \"sdpManifest\": {\n    \"mode\": \"git\",\n    \"path\": \".draft/sdp.yaml\",\n    \"branch\": \"main\"\n  },\n  \"notes\": {\n    \"deployment\": \"Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J. The repository .draft/sdp.yaml (SDP0000002-AGENTFACTORY) is the cloud-agnostic kernel pattern.\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-agent-factory.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M1N137Q5-AFAC\",\n  \"type\": \"product_registration\",\n  \"name\": \"BeerCanLabs Agent Factory\",\n  \"description\": \"Central product registration for the BeerCanLabs Agent Factory headless autonomous agent hosting platform (Headless Neck REST/MCP + OAuth 2.1 AS, Hot-Swappable Heads, 10 Cast kernel services, Dual-Mode Cartridge & Shared Runtime hosting, and Zero-Trust Gatekeeper perimeter).\",\n  \"version\": \"2.0.0\",\n  \"catalogStatus\": \"complete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"tags\": [\n    \"agent-factory\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"repository\": {\n    \"provider\": \"github\",\n    \"owner\": \"BeerCanLabs\",\n    \"name\": \"agent-factory\",\n    \"url\": \"https://github.com/BeerCanLabs/agent-factory\",\n    \"defaultBranch\": \"main\"\n  },\n  \"sdpManifest\": {\n    \"mode\": \"git\",\n    \"path\": \".draft/sdp.yaml\",\n    \"branch\": \"main\"\n  },\n  \"notes\": {\n    \"deployment\": \"Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J, last re-verified 2026-11-29 (America/Phoenix) against running images tagged 5573403. The repository .draft/sdp.yaml is the cloud-agnostic kernel pattern and should not be copied as the drafting-table SDP. Overworld (01M8NH524D-ZM6Y) exists in the repo but is not a served production head.\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-agent-factory.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -60547,22 +61827,23 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only on 2026-11-15 and re-verified on 2026-11-18 against AWS account 566332862296, us-east-1.",
+        "verification": "Verified read-only on 2026-11-15 and 2026-11-18, and re-verified on 2026-11-29 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory service images are tagged 5573403 (task definitions registered 2026-11-29 18:41 MST) except garrison (factory-prod-garrison:45, image digest from 2026-11-16). Repo HEAD is 2db231b and is not yet the running image.",
         "deploymentTargets": "AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).",
-        "availabilityRequirement": "Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress uses FARGATE_SPOT. Availability target not yet set.",
+        "availabilityRequirement": "Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.",
         "dataClassification": "Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).",
         "failureDomain": {
           "scope": "platform-wide",
           "description": "Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory."
         },
-        "externalDependencies": "Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR).",
-        "interServiceConnections": "The ALB routes the default host to the control plane and factory-dashboard to the console. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.",
+        "externalDependencies": "Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR). The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.",
+        "interServiceConnections": "The ALB routes the default host to the control plane; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com to the Web Console (which proxies /api/v1, /login, OAuth, and MCP to the control plane and /garrison to garrison.factory.internal:3000); garrison.dalesackrider.com to Agent Garrison; and cc.dalesackrider.com to Closing Climb. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.",
         "secretsManagement": "AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).",
-        "iacAutomation": "Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend.",
+        "iacAutomation": "Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).",
+        "loginAndIdentity": "Running control-plane task factory-prod-control-plane:238 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the deployed 5573403 control-plane image. HTTPS probes on 2026-11-29: those four factory shell hosts return 302 to /login (Cloudflare orange-cloud); garrison.dalesackrider.com returns 302 to the beercanlabs Cloudflare Access team login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task; FACTORY_ACCESS_TEAM_DOMAIN is beercanlabs.cloudflareaccess.com.",
         "observability": "CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.",
         "patternDeviations": "Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).",
         "productRegistration": "Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).",
-        "incomplete": "Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled."
+        "incomplete": "Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. Overworld (01M8NH524D-ZM6Y) exists in the agent-factory repo but is not a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. Repo HEAD 2db231b (canonical user sessions across surfaces, #740/#742) is not the running image (5573403). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are not yet authored for the pre-existing Control Plane, Console, Gatekeeper, and Garrison interfaces, so relationship-target-listener remains a baselined warning on those existing relationships."
       },
       "requirements": [],
       "implementations": [],
@@ -60602,6 +61883,17 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "ownedListeners": [],
       "sdpConnections": [
+        {
+          "from": "01M7QCY010-KSCT",
+          "to": "01M8NH524D-9QMP",
+          "protocol": "S3 (:443)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "reads cost and usage exports from",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": "AWS Data Exports S3 prefix (S3 443 /exports)"
+        },
         {
           "from": "01M7QCY010-ZX4T",
           "to": "01M7GWXKXW-EJWB",
@@ -61108,6 +62400,11 @@ window.DRAFT_BROWSER_DATA = {
               "ref": "01M7QAES9Q-FFCP",
               "networkZone": "data",
               "diagramTier": "data"
+            },
+            {
+              "ref": "01M8NH524D-9QMP",
+              "networkZone": "data",
+              "diagramTier": "data"
             }
           ]
         },
@@ -61182,7 +62479,7 @@ window.DRAFT_BROWSER_DATA = {
             {
               "serviceGroup": "Factory web console",
               "replicaCount": 1,
-              "notes": "Stateless Web Console runs desiredCount=1 behind ALB host rule factory-dashboard.dalesackrider.com."
+              "notes": "Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com."
             },
             {
               "serviceGroup": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
@@ -61401,6 +62698,10 @@ window.DRAFT_BROWSER_DATA = {
           "path": "serviceGroups[4].deployableObjects[4].ref"
         },
         {
+          "target": "01M8NH524D-9QMP",
+          "path": "serviceGroups[4].deployableObjects[5].ref"
+        },
+        {
           "target": "01M8NAJG0S-K39E",
           "path": "serviceGroups[5].substrate"
         },
@@ -61567,7 +62868,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "linkedObject"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M15NEKT7-S14J\",\n  \"type\": \"software_deployment_pattern\",\n  \"name\": \"BeerCanLabs Agent Factory Deployment Pattern\",\n  \"aliases\": [\n    \"Skippy's Submind Agent Factory Deployment Pattern\",\n    \"BeerCanLabs Agent Factory\"\n  ],\n  \"description\": \"Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).\",\n  \"version\": \"2.0.0\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"software-deployment-pattern\",\n    \"agent-factory\",\n    \"aws\",\n    \"ecs-fargate\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"networkZones\": [\n    {\n      \"id\": \"edge\",\n      \"name\": \"Edge & Identity-Aware Ingress\",\n      \"tier\": \"frontend\",\n      \"description\": \"Cloudflare edge proxy, Cloudflare Access, and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"mailbox\",\n      \"name\": \"Mailbox, Headless Neck & Console Services\",\n      \"tier\": \"application\",\n      \"description\": \"Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal).\"\n    },\n    {\n      \"id\": \"agents\",\n      \"name\": \"Zero-Egress Agent Cartridge Compute\",\n      \"tier\": \"application\",\n      \"description\": \"Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \\u2014 see decision record 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"data\",\n      \"name\": \"Durable Mind, WORM Ledger, Config & Skill Storage\",\n      \"tier\": \"data\",\n      \"description\": \"Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds.\"\n    },\n    {\n      \"id\": \"operator\",\n      \"name\": \"Operator workstations\",\n      \"description\": \"Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone.\"\n    }\n  ],\n  \"serviceGroups\": [\n    {\n      \"name\": \"Control Plane & Cast kernel\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-EJWB\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZYH3\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-1NAQ\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-KSCT\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-PF3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-YM3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-8E7R\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-CDPG\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-HVC7\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-VTXC\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Gatekeeper zero-trust perimeter\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-7W49\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7GWXKXW-BPBV\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-M2ZX\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory web console\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-VPCD\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"presentation\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-4ZJF\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-83KN\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-MX3M\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory durable stores\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7QAES9Q-10ZE\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-M4R9\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-5W8P\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-W76J\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-FFCP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Operator & benchmark clients\",\n      \"deploymentTarget\": \"operator-workstation\",\n      \"substrate\": \"01M8NAJG0S-K39E\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7KQAQCD-01CD\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"presentation\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZX4T\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"utility\"\n        }\n      ]\n    }\n  ],\n  \"tierVariants\": [\n    {\n      \"tier\": \"01M7KQAQCC-T9DS\",\n      \"deploymentTarget\": {\n        \"provider\": \"aws\",\n        \"region\": \"us-east-1\"\n      },\n      \"serviceGroupVariants\": [\n        {\n          \"serviceGroup\": \"Control Plane & Cast kernel\",\n          \"replicaCount\": 1,\n          \"notes\": \"Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1).\"\n        },\n        {\n          \"serviceGroup\": \"Gatekeeper zero-trust perimeter\",\n          \"replicaCount\": 1,\n          \"notes\": \"Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1.\"\n        },\n        {\n          \"serviceGroup\": \"Factory web console\",\n          \"replicaCount\": 1,\n          \"notes\": \"Stateless Web Console runs desiredCount=1 behind ALB host rule factory-dashboard.dalesackrider.com.\"\n        },\n        {\n          \"serviceGroup\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n          \"autoscaling\": {\n            \"enabled\": true,\n            \"min\": 0,\n            \"max\": 50\n          },\n          \"notes\": \"Disposable scale-to-zero ECS Fargate RunTask execution per wake.\"\n        }\n      ]\n    },\n    {\n      \"tier\": \"01M7KQAQCC-EG06\",\n      \"deploymentTarget\": {\n        \"provider\": \"other\"\n      },\n      \"notes\": \"Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification.\"\n    }\n  ],\n  \"decisionRecords\": [\n    {\n      \"ref\": \"01M7GTBMQS-SZBH\",\n      \"key\": \"edgeProxyDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"deploymentTargets\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"patternDeviations\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"interServiceConnections\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"externalDependencies\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-EEZ3\",\n      \"key\": \"accessControlModelDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-YE24\",\n      \"key\": \"secretsManagementDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"dataClassification\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"queryParameterizationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-083M\",\n      \"key\": \"cryptographyStandardDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"availabilityRequirement\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"failureDomain\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-KB8Q\",\n      \"key\": \"errorHandlingLoggingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"iacAutomationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"productRegistrationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"aiGatewayRoutingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"modelInferenceSpecDecision\"\n    }\n  ],\n  \"requirementImplementations\": [\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-expand-contract-migrations\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-parameterized-queries\",\n      \"status\": \"satisfied\",\n      \"notes\": \"Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-no-gate-suppressions\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-rollback-mechanism\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-composable-iac\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-ephemeral-preview-environments\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-json-structured-logging\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-slo-error-budget\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-zero-downtime-deployment\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-automated-security-gates\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-third-party-component-security\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only on 2026-11-15 and re-verified on 2026-11-18 against AWS account 566332862296, us-east-1.\",\n    \"deploymentTargets\": \"AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).\",\n    \"availabilityRequirement\": \"Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress uses FARGATE_SPOT. Availability target not yet set.\",\n    \"dataClassification\": \"Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).\",\n    \"failureDomain\": {\n      \"scope\": \"platform-wide\",\n      \"description\": \"Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory.\"\n    },\n    \"externalDependencies\": \"Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR).\",\n    \"interServiceConnections\": \"The ALB routes the default host to the control plane and factory-dashboard to the console. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.\",\n    \"secretsManagement\": \"AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).\",\n    \"iacAutomation\": \"Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend.\",\n    \"observability\": \"CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.\",\n    \"patternDeviations\": \"Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).\",\n    \"productRegistration\": \"Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).\",\n    \"incomplete\": \"Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled.\"\n  },\n  \"_source\": \"catalog/engineering/software-deployment-patterns/sdp-agent-factory.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M15NEKT7-S14J\",\n  \"type\": \"software_deployment_pattern\",\n  \"name\": \"BeerCanLabs Agent Factory Deployment Pattern\",\n  \"aliases\": [\n    \"Skippy's Submind Agent Factory Deployment Pattern\",\n    \"BeerCanLabs Agent Factory\"\n  ],\n  \"description\": \"Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).\",\n  \"version\": \"2.0.0\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"software-deployment-pattern\",\n    \"agent-factory\",\n    \"aws\",\n    \"ecs-fargate\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"networkZones\": [\n    {\n      \"id\": \"edge\",\n      \"name\": \"Edge & Identity-Aware Ingress\",\n      \"tier\": \"frontend\",\n      \"description\": \"Cloudflare edge proxy, Cloudflare Access, and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"mailbox\",\n      \"name\": \"Mailbox, Headless Neck & Console Services\",\n      \"tier\": \"application\",\n      \"description\": \"Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal).\"\n    },\n    {\n      \"id\": \"agents\",\n      \"name\": \"Zero-Egress Agent Cartridge Compute\",\n      \"tier\": \"application\",\n      \"description\": \"Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \\u2014 see decision record 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"data\",\n      \"name\": \"Durable Mind, WORM Ledger, Config & Skill Storage\",\n      \"tier\": \"data\",\n      \"description\": \"Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds.\"\n    },\n    {\n      \"id\": \"operator\",\n      \"name\": \"Operator workstations\",\n      \"description\": \"Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone.\"\n    }\n  ],\n  \"serviceGroups\": [\n    {\n      \"name\": \"Control Plane & Cast kernel\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-EJWB\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZYH3\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-1NAQ\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-KSCT\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-PF3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-YM3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-8E7R\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-CDPG\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-HVC7\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-VTXC\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Gatekeeper zero-trust perimeter\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-7W49\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7GWXKXW-BPBV\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-M2ZX\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory web console\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-VPCD\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"presentation\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-4ZJF\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-83KN\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-MX3M\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory durable stores\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7QAES9Q-10ZE\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-M4R9\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-5W8P\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-W76J\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-FFCP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M8NH524D-9QMP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Operator & benchmark clients\",\n      \"deploymentTarget\": \"operator-workstation\",\n      \"substrate\": \"01M8NAJG0S-K39E\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7KQAQCD-01CD\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"presentation\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZX4T\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"utility\"\n        }\n      ]\n    }\n  ],\n  \"tierVariants\": [\n    {\n      \"tier\": \"01M7KQAQCC-T9DS\",\n      \"deploymentTarget\": {\n        \"provider\": \"aws\",\n        \"region\": \"us-east-1\"\n      },\n      \"serviceGroupVariants\": [\n        {\n          \"serviceGroup\": \"Control Plane & Cast kernel\",\n          \"replicaCount\": 1,\n          \"notes\": \"Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1).\"\n        },\n        {\n          \"serviceGroup\": \"Gatekeeper zero-trust perimeter\",\n          \"replicaCount\": 1,\n          \"notes\": \"Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1.\"\n        },\n        {\n          \"serviceGroup\": \"Factory web console\",\n          \"replicaCount\": 1,\n          \"notes\": \"Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com.\"\n        },\n        {\n          \"serviceGroup\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n          \"autoscaling\": {\n            \"enabled\": true,\n            \"min\": 0,\n            \"max\": 50\n          },\n          \"notes\": \"Disposable scale-to-zero ECS Fargate RunTask execution per wake.\"\n        }\n      ]\n    },\n    {\n      \"tier\": \"01M7KQAQCC-EG06\",\n      \"deploymentTarget\": {\n        \"provider\": \"other\"\n      },\n      \"notes\": \"Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification.\"\n    }\n  ],\n  \"decisionRecords\": [\n    {\n      \"ref\": \"01M7GTBMQS-SZBH\",\n      \"key\": \"edgeProxyDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"deploymentTargets\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"patternDeviations\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"interServiceConnections\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"externalDependencies\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-EEZ3\",\n      \"key\": \"accessControlModelDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-YE24\",\n      \"key\": \"secretsManagementDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"dataClassification\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"queryParameterizationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-083M\",\n      \"key\": \"cryptographyStandardDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"availabilityRequirement\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"failureDomain\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-KB8Q\",\n      \"key\": \"errorHandlingLoggingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"iacAutomationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"productRegistrationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"aiGatewayRoutingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"modelInferenceSpecDecision\"\n    }\n  ],\n  \"requirementImplementations\": [\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-expand-contract-migrations\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-parameterized-queries\",\n      \"status\": \"satisfied\",\n      \"notes\": \"Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-no-gate-suppressions\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-rollback-mechanism\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-composable-iac\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-ephemeral-preview-environments\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-json-structured-logging\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-slo-error-budget\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-zero-downtime-deployment\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-automated-security-gates\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-third-party-component-security\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only on 2026-11-15 and 2026-11-18, and re-verified on 2026-11-29 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory service images are tagged 5573403 (task definitions registered 2026-11-29 18:41 MST) except garrison (factory-prod-garrison:45, image digest from 2026-11-16). Repo HEAD is 2db231b and is not yet the running image.\",\n    \"deploymentTargets\": \"AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).\",\n    \"availabilityRequirement\": \"Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.\",\n    \"dataClassification\": \"Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).\",\n    \"failureDomain\": {\n      \"scope\": \"platform-wide\",\n      \"description\": \"Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory.\"\n    },\n    \"externalDependencies\": \"Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR). The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.\",\n    \"interServiceConnections\": \"The ALB routes the default host to the control plane; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com to the Web Console (which proxies /api/v1, /login, OAuth, and MCP to the control plane and /garrison to garrison.factory.internal:3000); garrison.dalesackrider.com to Agent Garrison; and cc.dalesackrider.com to Closing Climb. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.\",\n    \"secretsManagement\": \"AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).\",\n    \"iacAutomation\": \"Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).\",\n    \"loginAndIdentity\": \"Running control-plane task factory-prod-control-plane:238 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the deployed 5573403 control-plane image. HTTPS probes on 2026-11-29: those four factory shell hosts return 302 to /login (Cloudflare orange-cloud); garrison.dalesackrider.com returns 302 to the beercanlabs Cloudflare Access team login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task; FACTORY_ACCESS_TEAM_DOMAIN is beercanlabs.cloudflareaccess.com.\",\n    \"observability\": \"CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.\",\n    \"patternDeviations\": \"Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).\",\n    \"productRegistration\": \"Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).\",\n    \"incomplete\": \"Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. Overworld (01M8NH524D-ZM6Y) exists in the agent-factory repo but is not a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. Repo HEAD 2db231b (canonical user sessions across surfaces, #740/#742) is not the running image (5573403). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are not yet authored for the pre-existing Control Plane, Console, Gatekeeper, and Garrison interfaces, so relationship-target-listener remains a baselined warning on those existing relationships.\"\n  },\n  \"_source\": \"catalog/engineering/software-deployment-patterns/sdp-agent-factory.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": [],
@@ -63078,6 +64379,110 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GTBMQS-SZBH\",\n  \"type\": \"decision_record\",\n  \"name\": \"Edge Proxy Architecture & Acceptable Use Decision\",\n  \"description\": \"Architecture decision record formally adopting Cloudflare Global Anycast Edge Proxy ($0 Free Tier) as the mandatory network service for all Submind and client public web applications.\",\n  \"version\": \"1.0.0\",\n  \"category\": \"decision\",\n  \"status\": \"accepted\",\n  \"catalogStatus\": \"complete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"decisionRationale\": \"Adopted Cloudflare Global Anycast Edge Proxy to resolve Netskope SSL inspection ALPN stream drops, eliminate GCP Load Balancer recurring charges ($0/month billing), and enforce Full SSL encryption and edge 301 redirects across all workloads.\",\n  \"owner\": {\n    \"team\": \"engineering-platform\",\n    \"contact\": \"platform-ai@example.com\",\n    \"resourceOwner\": \"Geordi\",\n    \"serviceProviderRole\": \"Network Domain Service Provider\"\n  },\n  \"_source\": \"catalog/governance/decision-records/dr-edge-networking-decisions.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    "01M8NH524D-5R1C": {
+      "id": "01M8NH524D-5R1C",
+      "uid": "01M8NH524D-5R1C",
+      "name": "Accountant (Budget) \u2192 AWS Cost and Usage Data Exports",
+      "aliases": [],
+      "type": "relationship",
+      "typeLabel": "Relationship",
+      "filterType": "relationship",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {},
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/governance/relationships/relationship-accountant-reads-data-exports.yaml",
+      "tags": [
+        "agent-factory",
+        "accountant",
+        "finops",
+        "data-exports"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": "The Accountant (packages/budget) reads CUR 2.0 Data Export objects from s3://agent-factory-data-exports-prod-924cfefd/exports when one has landed for the period; otherwise it falls back to Cost Explorer (docs/aws-data-exports.md, issue #457). No export objects were listed under that prefix on 2026-11-29 (America/Phoenix).",
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7QCY010-KSCT",
+          "path": "source"
+        },
+        {
+          "target": "01M8NH524D-9QMP",
+          "path": "target"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8NH524D-5R1C\",\n  \"type\": \"relationship\",\n  \"name\": \"Accountant (Budget) \\u2192 AWS Cost and Usage Data Exports\",\n  \"source\": \"01M7QCY010-KSCT\",\n  \"target\": \"01M8NH524D-9QMP\",\n  \"targetListener\": \"01M8NH524D-EQ8E\",\n  \"label\": \"reads cost and usage exports from\",\n  \"technology\": \"S3 (:443)\",\n  \"direction\": \"synchronous\",\n  \"flow\": \"outbound\",\n  \"catalogStatus\": \"incomplete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"accountant\",\n    \"finops\",\n    \"data-exports\"\n  ],\n  \"notes\": \"The Accountant (packages/budget) reads CUR 2.0 Data Export objects from s3://agent-factory-data-exports-prod-924cfefd/exports when one has landed for the period; otherwise it falls back to Cost Explorer (docs/aws-data-exports.md, issue #457). No export objects were listed under that prefix on 2026-11-29 (America/Phoenix).\",\n  \"_source\": \"catalog/governance/relationships/relationship-accountant-reads-data-exports.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -68734,6 +70139,144 @@ window.DRAFT_BROWSER_DATA = {
         }
       ]
     },
+    "01M8NH524D-69TE": {
+      "id": "01M8NH524D-69TE",
+      "uid": "01M8NH524D-69TE",
+      "name": "Amazon S3 - Agent Factory Data Exports Bucket",
+      "aliases": [],
+      "type": "data_store_service",
+      "typeLabel": "DataStoreService / Paas",
+      "filterType": "data_store_service",
+      "category": "",
+      "deliveryModel": "paas",
+      "domain": "",
+      "description": "Versioned S3 bucket that receives AWS Cost and Usage Report (CUR 2.0) Data Exports for the Agent Factory Accountant under the exports/ prefix.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "Amazon Web Services",
+      "productName": "Amazon S3",
+      "productVersion": "managed",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [
+        "01KT0V5MCV-E9TN",
+        "01KT0V5MCV-VD0Y"
+      ],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "aws-managed",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "iam",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "diamond",
+      "color": "#1f8a5b",
+      "source": "catalog/shared-services/data-store-services/data-store-service-aws-s3-factory-data-exports.yaml",
+      "tags": [
+        "aws",
+        "s3",
+        "finops",
+        "data-exports",
+        "agent-factory"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-29 (America/Phoenix).",
+        "bucket": "agent-factory-data-exports-prod-924cfefd: SSE-S3 (AES256), versioning Enabled, all four Block Public Access settings on. Bucket policy in Terraform allows bcm-data-exports.amazonaws.com PutObject to this account's exports.",
+        "provisioning": "Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws/storage.tf (aws_s3_bucket.data_exports, issue",
+        "incomplete": "A list of objects under exports/ on 2026-11-29 returned no keys (empty, or list not visible with the read-only credentials used). Whether a Data Export has been created in AWS Billing and whether the Accountant is ingesting CUR files was not confirmed. Lifecycle expiration rules were not reviewed in detail."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01KT0V5MCV-E9TN",
+          "path": "capabilities[0]"
+        },
+        {
+          "target": "01KT0V5MCV-VD0Y",
+          "path": "capabilities[1]"
+        }
+      ],
+      "referencedBy": [
+        {
+          "source": "01M8NH524D-9QMP",
+          "path": "runsOn"
+        },
+        {
+          "source": "0N2ZJ7B3H6-3JKN",
+          "path": "target"
+        }
+      ],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8NH524D-69TE\",\n  \"type\": \"data_store_service\",\n  \"name\": \"Amazon S3 - Agent Factory Data Exports Bucket\",\n  \"description\": \"Versioned S3 bucket that receives AWS Cost and Usage Report (CUR 2.0) Data Exports for the Agent Factory Accountant under the exports/ prefix.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"s3\",\n    \"finops\",\n    \"data-exports\",\n    \"agent-factory\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Amazon S3\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"capabilities\": [\n    \"01KT0V5MCV-E9TN\",\n    \"01KT0V5MCV-VD0Y\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-29 (America/Phoenix).\",\n    \"bucket\": \"agent-factory-data-exports-prod-924cfefd: SSE-S3 (AES256), versioning Enabled, all four Block Public Access settings on. Bucket policy in Terraform allows bcm-data-exports.amazonaws.com PutObject to this account's exports.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws/storage.tf (aws_s3_bucket.data_exports, issue\",\n    \"incomplete\": \"A list of objects under exports/ on 2026-11-29 returned no keys (empty, or list not visible with the read-only credentials used). Whether a Data Export has been created in AWS Billing and whether the Accountant is ingesting CUR files was not confirmed. Lifecycle expiration rules were not reviewed in detail.\"\n  },\n  \"_source\": \"catalog/shared-services/data-store-services/data-store-service-aws-s3-factory-data-exports.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": [
+        {
+          "uid": "0N2ZJ7B3H6-3JKN",
+          "name": "AWS Cost and Usage Data Exports \u2192 Amazon S3 - Agent Factory Data Exports Bucket",
+          "label": "runs on",
+          "technology": "",
+          "direction": "",
+          "targetUid": "01M8NH524D-69TE",
+          "targetName": "Amazon S3 - Agent Factory Data Exports Bucket",
+          "capabilities": [],
+          "sourceUid": "01M8NH524D-9QMP",
+          "sourceName": "AWS Cost and Usage Data Exports"
+        }
+      ]
+    },
     "01M7GWTG2T-F1WG": {
       "id": "01M7GWTG2T-F1WG",
       "uid": "01M7GWTG2T-F1WG",
@@ -69154,6 +70697,122 @@ window.DRAFT_BROWSER_DATA = {
           "sourceName": "Skill Package Registry"
         }
       ]
+    },
+    "01M8NH524D-YQVG": {
+      "id": "01M8NH524D-YQVG",
+      "uid": "01M8NH524D-YQVG",
+      "name": "Amazon S3 - Agent Factory Terraform State Bucket",
+      "aliases": [],
+      "type": "data_store_service",
+      "typeLabel": "DataStoreService / Paas",
+      "filterType": "data_store_service",
+      "category": "",
+      "deliveryModel": "paas",
+      "domain": "",
+      "description": "Versioned S3 bucket used as the Terraform backend for the Agent Factory AWS landing zone. This is infrastructure state, not a product data store, and is not placed in the production SDP.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "Amazon Web Services",
+      "productName": "Amazon S3",
+      "productVersion": "managed",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [
+        "01KT0V5MCV-E9TN",
+        "01KT0V5MCV-VD0Y"
+      ],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "aws-managed",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "iam",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "diamond",
+      "color": "#1f8a5b",
+      "source": "catalog/shared-services/data-store-services/data-store-service-aws-s3-factory-tfstate.yaml",
+      "tags": [
+        "aws",
+        "s3",
+        "terraform",
+        "iac",
+        "agent-factory"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-29 (America/Phoenix).",
+        "bucket": "agent-factory-tfstate-566332862296: SSE-S3 (AES256), versioning Enabled, all four Block Public Access settings on.",
+        "provisioning": "Created by landing-zones/aws/bootstrap/main.tf; the landing zone root uses an S3 backend (landing-zones/aws/main.tf, README backend-config key agent-factory/landing-zone.tfstate).",
+        "incomplete": "State locking (DynamoDB or otherwise), bucket policy, and object inventory were not reviewed. Not modeled as a product DataComponent."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01KT0V5MCV-E9TN",
+          "path": "capabilities[0]"
+        },
+        {
+          "target": "01KT0V5MCV-VD0Y",
+          "path": "capabilities[1]"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8NH524D-YQVG\",\n  \"type\": \"data_store_service\",\n  \"name\": \"Amazon S3 - Agent Factory Terraform State Bucket\",\n  \"description\": \"Versioned S3 bucket used as the Terraform backend for the Agent Factory AWS landing zone. This is infrastructure state, not a product data store, and is not placed in the production SDP.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"s3\",\n    \"terraform\",\n    \"iac\",\n    \"agent-factory\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Amazon S3\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"capabilities\": [\n    \"01KT0V5MCV-E9TN\",\n    \"01KT0V5MCV-VD0Y\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-29 (America/Phoenix).\",\n    \"bucket\": \"agent-factory-tfstate-566332862296: SSE-S3 (AES256), versioning Enabled, all four Block Public Access settings on.\",\n    \"provisioning\": \"Created by landing-zones/aws/bootstrap/main.tf; the landing zone root uses an S3 backend (landing-zones/aws/main.tf, README backend-config key agent-factory/landing-zone.tfstate).\",\n    \"incomplete\": \"State locking (DynamoDB or otherwise), bucket policy, and object inventory were not reviewed. Not modeled as a product DataComponent.\"\n  },\n  \"_source\": \"catalog/shared-services/data-store-services/data-store-service-aws-s3-factory-tfstate.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
     },
     "01M7GWTG2S-X9V8": {
       "id": "01M7GWTG2S-X9V8",
@@ -70067,13 +71726,13 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).",
-        "listeners": "HTTP 80 and HTTPS 443.",
-        "routing": "Host rules: factory-dashboard.dalesackrider.com -> console; garrison.dalesackrider.com -> garrison; cc.dalesackrider.com -> closing-climb-prod; default -> control-plane (factory-prod-cp).",
-        "certificates": "ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com.",
-        "edge": "Every listed hostname answered through Cloudflare (server: cloudflare) on 2026-11-15. Cloudflare DNS origin records were not read.",
+        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).",
+        "listeners": "HTTP 80 (default action 301 redirect to HTTPS 443, verified 2026-11-29) and HTTPS 443.",
+        "routing": "Host rules on the HTTPS listener: prio 10 factory-dashboard.dalesackrider.com -> console; prio 12 factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com -> console; prio 20 garrison.dalesackrider.com -> garrison; prio 30 cc.dalesackrider.com -> closing-climb-prod; default and a dummy ECS-validation path -> control-plane (factory-prod-cp).",
+        "certificates": "ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com (certificate inventory last reviewed 2026-11-15, not re-read on 2026-11-29).",
+        "edge": "factory-dashboard, factory, auth, api, and garrison hostnames answered through Cloudflare (server: cloudflare) on 2026-11-29. Cloudflare DNS origin records were not read.",
         "provisioning": "Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage.",
-        "incomplete": "Security group rules, WAF association and HTTP-to-HTTPS redirect behavior were not reviewed."
+        "incomplete": "Security group rules and WAF association were not reviewed."
       },
       "requirements": [],
       "implementations": [],
@@ -70133,7 +71792,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-M2Q0\",\n  \"type\": \"network_service\",\n  \"name\": \"AWS Application Load Balancer - factory-prod\",\n  \"description\": \"Internet-facing ALB that is the AWS origin behind the Cloudflare edge for Agent Factory and Closing Climb hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"alb\",\n    \"load-balancer\",\n    \"ingress\",\n    \"agent-factory\",\n    \"closing-climb\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Elastic Load Balancing Application Load Balancer\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"networkFunction\": \"Layer 7 host-based routing and TLS termination for the factory-prod ECS services.\",\n  \"protocols\": [\n    \"HTTPS\",\n    \"HTTP\"\n  ],\n  \"capabilities\": [\n    \"01KSWVZSZ5-M0FR\",\n    \"01KT0XNZEY-RVTG\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).\",\n    \"listeners\": \"HTTP 80 and HTTPS 443.\",\n    \"routing\": \"Host rules: factory-dashboard.dalesackrider.com -> console; garrison.dalesackrider.com -> garrison; cc.dalesackrider.com -> closing-climb-prod; default -> control-plane (factory-prod-cp).\",\n    \"certificates\": \"ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com.\",\n    \"edge\": \"Every listed hostname answered through Cloudflare (server: cloudflare) on 2026-11-15. Cloudflare DNS origin records were not read.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage.\",\n    \"incomplete\": \"Security group rules, WAF association and HTTP-to-HTTPS redirect behavior were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/network-services/network-service-aws-alb-factory-prod.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-M2Q0\",\n  \"type\": \"network_service\",\n  \"name\": \"AWS Application Load Balancer - factory-prod\",\n  \"description\": \"Internet-facing ALB that is the AWS origin behind the Cloudflare edge for Agent Factory and Closing Climb hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"alb\",\n    \"load-balancer\",\n    \"ingress\",\n    \"agent-factory\",\n    \"closing-climb\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Elastic Load Balancing Application Load Balancer\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"networkFunction\": \"Layer 7 host-based routing and TLS termination for the factory-prod ECS services.\",\n  \"protocols\": [\n    \"HTTPS\",\n    \"HTTP\"\n  ],\n  \"capabilities\": [\n    \"01KSWVZSZ5-M0FR\",\n    \"01KT0XNZEY-RVTG\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).\",\n    \"listeners\": \"HTTP 80 (default action 301 redirect to HTTPS 443, verified 2026-11-29) and HTTPS 443.\",\n    \"routing\": \"Host rules on the HTTPS listener: prio 10 factory-dashboard.dalesackrider.com -> console; prio 12 factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com -> console; prio 20 garrison.dalesackrider.com -> garrison; prio 30 cc.dalesackrider.com -> closing-climb-prod; default and a dummy ECS-validation path -> control-plane (factory-prod-cp).\",\n    \"certificates\": \"ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com (certificate inventory last reviewed 2026-11-15, not re-read on 2026-11-29).\",\n    \"edge\": \"factory-dashboard, factory, auth, api, and garrison hostnames answered through Cloudflare (server: cloudflare) on 2026-11-29. Cloudflare DNS origin records were not read.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage.\",\n    \"incomplete\": \"Security group rules and WAF association were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/network-services/network-service-aws-alb-factory-prod.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -71140,10 +72799,10 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "notes": {
-        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).",
-        "services": "Six ECS services, each desired 1 / running 1, assignPublicIp ENABLED: control-plane (FARGATE, 512 CPU/1024 MB, ports 8088/8089, EFS ledger volume, otel sidecar); gatekeeper-ingress (FARGATE, 256/512, port 8090); gatekeeper-egress (FARGATE_SPOT, 512/1024, port 8081, otel sidecar); console (FARGATE, 512/1024, port 3000); garrison (FARGATE_SPOT, 1024/2048, port 3000); closing-climb-web (FARGATE, 256/512, port 8080).",
-        "onDemandTasks": "Agent cartridges run as on-demand ECS tasks (256 CPU/512 MB, FARGATE) from per-agent task definition families such as agent-higgins, agent-archie, agent-beercanlabs-coder, agent-beercanlabs-conductor and agent-beercanlabs-pr-reviewer, using images from ECR repository factory-dynamic-agents. closing-climb-prod-buffini-sync runs on a schedule.",
-        "imageVersions": "Factory service images were tagged 01720b2 (BeerCanLabs/agent-factory commit) and closing-climb-web a576c3a at verification time.",
+        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix). factory-prod is the only ECS cluster in the account in us-east-1.",
+        "services": "Six ECS services, each desired 1 / running 1, assignPublicIp ENABLED: control-plane (FARGATE, factory-prod-control-plane:238, 1024 CPU/2048 MB, ports 8088/8089, EFS ledger volume, otel sidecar); gatekeeper-ingress (FARGATE, factory-prod-gatekeeper-ingress:151, 256/512, port 8090); gatekeeper-egress (FARGATE_SPOT, factory-prod-gatekeeper-egress:153, 512/1024, port 8081, otel sidecar); console (FARGATE, factory-prod-console:161, 512/1024, ports 3000 and internal 3001); garrison (FARGATE_SPOT, factory-prod-garrison:45, 1024/2048, port 3000); closing-climb-web (FARGATE, closing-climb-prod:14, launch type confirmed, size not re-read on 2026-11-29). Inactive task-definition families factory-prod-doorman and factory-prod-gateway (last registered 2026-09-27) are not associated with a running service.",
+        "onDemandTasks": "Agent cartridges run as on-demand ECS tasks (256 CPU/512 MB, FARGATE, assignPublicIp false per FACTORY_ECS_ASSIGN_PUBLIC_IP) from per-agent task definition families such as agent-higgins, agent-archie, agent-beercanlabs-coder, agent-beercanlabs-conductor and agent-beercanlabs-pr-reviewer, using images from ECR repository factory-dynamic-agents. closing-climb-prod-buffini-sync remains an active task-definition family; the schedule itself was not re-read on 2026-11-29.",
+        "imageVersions": "Factory kernel/console/gatekeeper images were tagged 5573403 (BeerCanLabs/agent-factory commit) on 2026-11-29. Garrison remains the 2026-11-16 digest on factory-prod-garrison:45. Repo HEAD 2db231b is not the running factory image.",
         "provisioning": "Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage. Closing Climb resources: Provisioned by Terraform in BeerCanLabs/closing-climb-web infra/aws/main.tf; not yet packaged as a DRAFT deployablePackage.",
         "incomplete": "Autoscaling, deployment circuit breaker settings and task IAM role scopes were not reviewed."
       },
@@ -71365,7 +73024,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2S-AC3R\",\n  \"type\": \"runtime_service\",\n  \"name\": \"AWS ECS Fargate Runtime - factory-prod\",\n  \"description\": \"Amazon ECS on Fargate runtime for the BeerCanLabs Agent Factory and Closing Climb in us-east-1. Long-running services plus on-demand agent tasks.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"ecs\",\n    \"fargate\",\n    \"agent-factory\",\n    \"closing-climb\",\n    \"factory-prod\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Amazon ECS on AWS Fargate\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"host\": \"01M7GWTG2S-X9V8\",\n  \"capabilities\": [\n    \"01KQQ4Q026-1HZP\",\n    \"01KQQ4Q026-GW5D\",\n    \"01KT0V5MCV-RZV0\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).\",\n    \"services\": \"Six ECS services, each desired 1 / running 1, assignPublicIp ENABLED: control-plane (FARGATE, 512 CPU/1024 MB, ports 8088/8089, EFS ledger volume, otel sidecar); gatekeeper-ingress (FARGATE, 256/512, port 8090); gatekeeper-egress (FARGATE_SPOT, 512/1024, port 8081, otel sidecar); console (FARGATE, 512/1024, port 3000); garrison (FARGATE_SPOT, 1024/2048, port 3000); closing-climb-web (FARGATE, 256/512, port 8080).\",\n    \"onDemandTasks\": \"Agent cartridges run as on-demand ECS tasks (256 CPU/512 MB, FARGATE) from per-agent task definition families such as agent-higgins, agent-archie, agent-beercanlabs-coder, agent-beercanlabs-conductor and agent-beercanlabs-pr-reviewer, using images from ECR repository factory-dynamic-agents. closing-climb-prod-buffini-sync runs on a schedule.\",\n    \"imageVersions\": \"Factory service images were tagged 01720b2 (BeerCanLabs/agent-factory commit) and closing-climb-web a576c3a at verification time.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage. Closing Climb resources: Provisioned by Terraform in BeerCanLabs/closing-climb-web infra/aws/main.tf; not yet packaged as a DRAFT deployablePackage.\",\n    \"incomplete\": \"Autoscaling, deployment circuit breaker settings and task IAM role scopes were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/runtime-services/runtime-service-aws-ecs-fargate-factory-prod.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2S-AC3R\",\n  \"type\": \"runtime_service\",\n  \"name\": \"AWS ECS Fargate Runtime - factory-prod\",\n  \"description\": \"Amazon ECS on Fargate runtime for the BeerCanLabs Agent Factory and Closing Climb in us-east-1. Long-running services plus on-demand agent tasks.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"ecs\",\n    \"fargate\",\n    \"agent-factory\",\n    \"closing-climb\",\n    \"factory-prod\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Amazon ECS on AWS Fargate\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"host\": \"01M7GWTG2S-X9V8\",\n  \"capabilities\": [\n    \"01KQQ4Q026-1HZP\",\n    \"01KQQ4Q026-GW5D\",\n    \"01KT0V5MCV-RZV0\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix). factory-prod is the only ECS cluster in the account in us-east-1.\",\n    \"services\": \"Six ECS services, each desired 1 / running 1, assignPublicIp ENABLED: control-plane (FARGATE, factory-prod-control-plane:238, 1024 CPU/2048 MB, ports 8088/8089, EFS ledger volume, otel sidecar); gatekeeper-ingress (FARGATE, factory-prod-gatekeeper-ingress:151, 256/512, port 8090); gatekeeper-egress (FARGATE_SPOT, factory-prod-gatekeeper-egress:153, 512/1024, port 8081, otel sidecar); console (FARGATE, factory-prod-console:161, 512/1024, ports 3000 and internal 3001); garrison (FARGATE_SPOT, factory-prod-garrison:45, 1024/2048, port 3000); closing-climb-web (FARGATE, closing-climb-prod:14, launch type confirmed, size not re-read on 2026-11-29). Inactive task-definition families factory-prod-doorman and factory-prod-gateway (last registered 2026-09-27) are not associated with a running service.\",\n    \"onDemandTasks\": \"Agent cartridges run as on-demand ECS tasks (256 CPU/512 MB, FARGATE, assignPublicIp false per FACTORY_ECS_ASSIGN_PUBLIC_IP) from per-agent task definition families such as agent-higgins, agent-archie, agent-beercanlabs-coder, agent-beercanlabs-conductor and agent-beercanlabs-pr-reviewer, using images from ECR repository factory-dynamic-agents. closing-climb-prod-buffini-sync remains an active task-definition family; the schedule itself was not re-read on 2026-11-29.\",\n    \"imageVersions\": \"Factory kernel/console/gatekeeper images were tagged 5573403 (BeerCanLabs/agent-factory commit) on 2026-11-29. Garrison remains the 2026-11-16 digest on factory-prod-garrison:45. Repo HEAD 2db231b is not the running factory image.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage. Closing Climb resources: Provisioned by Terraform in BeerCanLabs/closing-climb-web infra/aws/main.tf; not yet packaged as a DRAFT deployablePackage.\",\n    \"incomplete\": \"Autoscaling, deployment circuit breaker settings and task IAM role scopes were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/runtime-services/runtime-service-aws-ecs-fargate-factory-prod.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -72140,7 +73799,7 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "HTTPS probes on 2026-11-15: agent-factory.beercanlabs.com, garrison.dalesackrider.com and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access team login; submind-aws.dalesackrider.com returns 401 from Cloudflare.",
+        "verification": "HTTPS probes on 2026-11-15: agent-factory.beercanlabs.com, garrison.dalesackrider.com and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access team login; submind-aws.dalesackrider.com returns 401 from Cloudflare. Re-probed 2026-11-29: garrison.dalesackrider.com still 302s to the beercanlabs Access team login; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com 302 to the factory /login path instead (factory-enforced login, consistent with the documented Access bypass on the dashboard host). agent-factory.beercanlabs.com and knowledge.beercanlabs.ai were not re-probed on 2026-11-29.",
         "definition": "Access applications (factory front door, signature-verified webhooks bypass, API-key bypass) are defined in BeerCanLabs/agent-factory landing-zones/aws/cloudflare.tf. closing-climb-web validates Cloudflare Access OIDC tokens.",
         "incomplete": "Access policies, identity providers and service tokens were not read (no Cloudflare API access used)."
       },
@@ -72194,7 +73853,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-VA2G\",\n  \"type\": \"runtime_service\",\n  \"name\": \"Cloudflare Access - BeerCanLabs Front Door\",\n  \"description\": \"Cloudflare Zero Trust Access in front of Agent Factory and BeerCanLabs web hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"cloudflare\",\n    \"zero-trust\",\n    \"access\",\n    \"front-door\",\n    \"agent-factory\"\n  ],\n  \"deliveryModel\": \"saas\",\n  \"vendor\": \"Cloudflare\",\n  \"productName\": \"Cloudflare Zero Trust Access\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"vendor-managed\",\n  \"authenticationModel\": \"oauth\",\n  \"capabilities\": [\n    \"01KQQ4Q026-MHJM\",\n    \"01KQQ4Q026-4JR6\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"HTTPS probes on 2026-11-15: agent-factory.beercanlabs.com, garrison.dalesackrider.com and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access team login; submind-aws.dalesackrider.com returns 401 from Cloudflare.\",\n    \"definition\": \"Access applications (factory front door, signature-verified webhooks bypass, API-key bypass) are defined in BeerCanLabs/agent-factory landing-zones/aws/cloudflare.tf. closing-climb-web validates Cloudflare Access OIDC tokens.\",\n    \"incomplete\": \"Access policies, identity providers and service tokens were not read (no Cloudflare API access used).\"\n  },\n  \"_source\": \"catalog/shared-services/runtime-services/runtime-service-cloudflare-access.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-VA2G\",\n  \"type\": \"runtime_service\",\n  \"name\": \"Cloudflare Access - BeerCanLabs Front Door\",\n  \"description\": \"Cloudflare Zero Trust Access in front of Agent Factory and BeerCanLabs web hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"cloudflare\",\n    \"zero-trust\",\n    \"access\",\n    \"front-door\",\n    \"agent-factory\"\n  ],\n  \"deliveryModel\": \"saas\",\n  \"vendor\": \"Cloudflare\",\n  \"productName\": \"Cloudflare Zero Trust Access\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"vendor-managed\",\n  \"authenticationModel\": \"oauth\",\n  \"capabilities\": [\n    \"01KQQ4Q026-MHJM\",\n    \"01KQQ4Q026-4JR6\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"HTTPS probes on 2026-11-15: agent-factory.beercanlabs.com, garrison.dalesackrider.com and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access team login; submind-aws.dalesackrider.com returns 401 from Cloudflare. Re-probed 2026-11-29: garrison.dalesackrider.com still 302s to the beercanlabs Access team login; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com 302 to the factory /login path instead (factory-enforced login, consistent with the documented Access bypass on the dashboard host). agent-factory.beercanlabs.com and knowledge.beercanlabs.ai were not re-probed on 2026-11-29.\",\n    \"definition\": \"Access applications (factory front door, signature-verified webhooks bypass, API-key bypass) are defined in BeerCanLabs/agent-factory landing-zones/aws/cloudflare.tf. closing-climb-web validates Cloudflare Access OIDC tokens.\",\n    \"incomplete\": \"Access policies, identity providers and service tokens were not read (no Cloudflare API access used).\"\n  },\n  \"_source\": \"catalog/shared-services/runtime-services/runtime-service-cloudflare-access.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -73215,6 +74874,105 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [],
       "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"1MGD05YPYX-39QQ\",\n  \"type\": \"relationship\",\n  \"name\": \"Deployment Config Store \\u2192 Amazon S3 - Agent Factory Config Bucket\",\n  \"source\": \"01M7QCKQX8-5W8P\",\n  \"target\": \"01M7QCKQX8-9J6P\",\n  \"label\": \"runs on\",\n  \"notes\": \"Derived from runsOn field\",\n  \"catalogStatus\": \"complete\",\n  \"_source\": \"derived from catalog/engineering/data-components/dc-factory-agent-configs.yaml [runsOn]\",\n  \"_derived\": true\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    "0N2ZJ7B3H6-3JKN": {
+      "id": "0N2ZJ7B3H6-3JKN",
+      "uid": "0N2ZJ7B3H6-3JKN",
+      "name": "AWS Cost and Usage Data Exports \u2192 Amazon S3 - Agent Factory Data Exports Bucket",
+      "aliases": [],
+      "type": "relationship",
+      "typeLabel": "Relationship",
+      "filterType": "relationship",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "",
+      "version": "",
+      "catalogStatus": "complete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {},
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "derived from catalog/engineering/data-components/dc-factory-data-exports.yaml [runsOn]",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": "Derived from runsOn field",
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M8NH524D-9QMP",
+          "path": "source"
+        },
+        {
+          "target": "01M8NH524D-69TE",
+          "path": "target"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"0N2ZJ7B3H6-3JKN\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS Cost and Usage Data Exports \\u2192 Amazon S3 - Agent Factory Data Exports Bucket\",\n  \"source\": \"01M8NH524D-9QMP\",\n  \"target\": \"01M8NH524D-69TE\",\n  \"label\": \"runs on\",\n  \"notes\": \"Derived from runsOn field\",\n  \"catalogStatus\": \"complete\",\n  \"_source\": \"derived from catalog/engineering/data-components/dc-factory-data-exports.yaml [runsOn]\",\n  \"_derived\": true\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -76107,6 +77865,7 @@ window.DRAFT_BROWSER_DATA = {
     "domain",
     "environment_tier",
     "host",
+    "listener",
     "network_service",
     "product_component",
     "product_registration",
@@ -76473,6 +78232,13 @@ window.DRAFT_BROWSER_DATA = {
         "domain": "01KSWVZSZ5-4WKE"
       },
       {
+        "uid": "01M8NH524D-9QMP",
+        "name": "AWS Cost and Usage Data Exports",
+        "type": "data_component",
+        "catalogStatus": "incomplete",
+        "description": "AWS Data Export (CUR 2.0, CSV/gzip with resource IDs and cost-allocation tags) landed under s3://agent-factory-data-exports-prod-924cfefd/exports and read by the Accountant (packages/budget) to map spend onto cost center beercanlabs. Cost Explorer remains the source until an object for the period has landed (agent-factory docs/aws-data-exports.md, issue #457)."
+      },
+      {
         "uid": "01M7QAES9Q-FFCP",
         "name": "Agent Mind Safe & SQLite Notebook",
         "type": "data_component",
@@ -76529,6 +78295,13 @@ window.DRAFT_BROWSER_DATA = {
         "description": "Versioned S3 bucket storing immutable per-version agent deployment configuration manifests for the BeerCanLabs Agent Factory."
       },
       {
+        "uid": "01M8NH524D-69TE",
+        "name": "Amazon S3 - Agent Factory Data Exports Bucket",
+        "type": "data_store_service",
+        "catalogStatus": "incomplete",
+        "description": "Versioned S3 bucket that receives AWS Cost and Usage Report (CUR 2.0) Data Exports for the Agent Factory Accountant under the exports/ prefix."
+      },
+      {
         "uid": "01M7GWTG2T-GYW1",
         "name": "Amazon S3 - Agent Factory Mind Bucket",
         "type": "data_store_service",
@@ -76541,6 +78314,13 @@ window.DRAFT_BROWSER_DATA = {
         "type": "data_store_service",
         "catalogStatus": "incomplete",
         "description": "Versioned S3 bucket storing content-addressed, static-checked skill package archives for the BeerCanLabs Agent Factory."
+      },
+      {
+        "uid": "01M8NH524D-YQVG",
+        "name": "Amazon S3 - Agent Factory Terraform State Bucket",
+        "type": "data_store_service",
+        "catalogStatus": "incomplete",
+        "description": "Versioned S3 bucket used as the Terraform backend for the Agent Factory AWS landing zone. This is infrastructure state, not a product data store, and is not placed in the production SDP."
       },
       {
         "uid": "01M7GWTG2T-F1WG",
@@ -76767,6 +78547,13 @@ window.DRAFT_BROWSER_DATA = {
         "description": "Local macOS operator workstation that runs the Factory CLI (`factory`) and Benchmark Harness (`factory-bench`) as terminal clients of the Agent Factory Headless Neck. These clients are not deployed onto ECS Fargate; operators install them locally per BeerCanLabs/agent-factory docs/CLI.md (cloudflared, npm-linked `factory`, credentials in the macOS Keychain or a user credentials file, settings in ~/.config/factory-cli). This Host is a reusable operator class, not a named inventory machine."
       },
       {
+        "uid": "01M8NH524D-EQ8E",
+        "name": "AWS Data Exports S3 prefix",
+        "type": "listener",
+        "catalogStatus": "incomplete",
+        "description": "S3 HTTPS API for the exports/ prefix of agent-factory-data-exports-prod-924cfefd. The Accountant IAM role is granted read on this prefix; AWS Data Exports is granted PutObject (landing-zones/aws/iam.tf and storage.tf)."
+      },
+      {
         "uid": "01M7GWTG2T-M2Q0",
         "name": "AWS Application Load Balancer - factory-prod",
         "type": "network_service",
@@ -76893,6 +78680,13 @@ window.DRAFT_BROWSER_DATA = {
         "description": "Cast credential custody and OAuth broker service (@beercanlabs/factory-keymaster): owns third-party OAuth 2.0 connections and refresh rotation, manages BYOM subscription tokens, and mints short-lived GitHub App installation tokens at egress so cartridges never hold long-lived credentials (K1-K5, S1)."
       },
       {
+        "uid": "01M8NH524D-ZM6Y",
+        "name": "Overworld",
+        "type": "product_component",
+        "catalogStatus": "incomplete",
+        "description": "First-party 2D head (@beercanlabs/factory-overworld) that paints the factory compound on one 160x144 Game Boy Color screen with a playable Dale and topology-driven agent placement. It holds no service logic, persistence, or credentials; live placement is designed to come from GET /api/v1/topology on the Control Plane."
+      },
+      {
         "uid": "01M7QCY010-8E7R",
         "name": "Property Manager",
         "type": "product_component",
@@ -76925,7 +78719,7 @@ window.DRAFT_BROWSER_DATA = {
         "name": "Web Console",
         "type": "product_component",
         "catalogStatus": "incomplete",
-        "description": "Web dashboard for the Agent Factory."
+        "description": "First-party factory web shell (@beercanlabs/factory-console 0.2.0) on :3000. It serves the operations Console, proxies /garrison to Agent Garrison, and transparently proxies /api/v1, /login, OAuth 2.1 Authorization Server endpoints, and MCP surfaces to the Control Plane, forwarding the browser Host as x-forwarded-host so sign-in can finish on the host it started on."
       },
       {
         "uid": "01M7QCKQX8-V20K",
@@ -77091,6 +78885,15 @@ window.DRAFT_BROWSER_DATA = {
         "direction": "synchronous"
       },
       {
+        "uid": "0N2ZJ7B3H6-3JKN",
+        "name": "AWS Cost and Usage Data Exports \u2192 Amazon S3 - Agent Factory Data Exports Bucket",
+        "type": "relationship",
+        "catalogStatus": "complete",
+        "source": "01M8NH524D-9QMP",
+        "target": "01M8NH524D-69TE",
+        "label": "runs on"
+      },
+      {
         "uid": "VP8VB5X0E7-7FJC",
         "name": "AWS ECS Fargate Runtime - factory-prod \u2192 AWS Fargate factory-prod ECS Cluster Host (us-east-1)",
         "type": "relationship",
@@ -77098,6 +78901,17 @@ window.DRAFT_BROWSER_DATA = {
         "source": "01M7GWTG2S-AC3R",
         "target": "01M7GWTG2S-X9V8",
         "label": "runs on"
+      },
+      {
+        "uid": "01M8NH524D-5R1C",
+        "name": "Accountant (Budget) \u2192 AWS Cost and Usage Data Exports",
+        "type": "relationship",
+        "catalogStatus": "incomplete",
+        "source": "01M7QCY010-KSCT",
+        "target": "01M8NH524D-9QMP",
+        "label": "reads cost and usage exports from",
+        "technology": "S3 (:443)",
+        "direction": "synchronous"
       },
       {
         "uid": "1ZGY58ZPYQ-1TC3",
@@ -79480,6 +81294,15 @@ window.DRAFT_BROWSER_DATA = {
   "logoDataUri": "",
   "topologyEdges": [
     {
+      "id": "01M8NH524D-5R1C",
+      "source": "01M7QCY010-KSCT",
+      "target": "01M8NH524D-9QMP",
+      "label": "reads cost and usage exports from",
+      "technology": "S3 (:443)",
+      "direction": "synchronous",
+      "name": "Accountant (Budget) \u2192 AWS Cost and Usage Data Exports"
+    },
+    {
       "id": "01M7QAES9Q-DEND",
       "source": "01M7GWTG2T-M2Q0",
       "target": "01M7GWXKXW-Z0Z4",
@@ -79910,6 +81733,15 @@ window.DRAFT_BROWSER_DATA = {
       "technology": "",
       "direction": "",
       "name": "Deployment Config Store \u2192 Amazon S3 - Agent Factory Config Bucket"
+    },
+    {
+      "id": "0N2ZJ7B3H6-3JKN",
+      "source": "01M8NH524D-9QMP",
+      "target": "01M8NH524D-69TE",
+      "label": "runs on",
+      "technology": "",
+      "direction": "",
+      "name": "AWS Cost and Usage Data Exports \u2192 Amazon S3 - Agent Factory Data Exports Bucket"
     },
     {
       "id": "PQVGPZ3N7F-95K7",

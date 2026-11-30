@@ -25,4 +25,5 @@ tags:
   - finops
 notes:
   source: packages/budget in BeerCanLabs/agent-factory; hosted in-process by control-plane, executive, and gatekeeper.
+  dataExports: Reads AWS CUR 2.0 Data Exports from s3://agent-factory-data-exports-prod-924cfefd/exports (01M8NH524D-9QMP) when an object has landed; otherwise falls back to Cost Explorer (docs/aws-data-exports.md, issue #457). No export objects were listed under that prefix on 2026-11-29.
   incomplete: Component-level maturity requirement evidence is tracked at the SDP level (01M15NEKT7-S14J).
