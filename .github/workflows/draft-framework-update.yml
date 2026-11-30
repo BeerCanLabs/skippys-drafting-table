@@ -4,10 +4,12 @@
 # SETUP INSTRUCTIONS
 # ------------------
 # 1. Copy this file to your repo at:  .github/workflows/draft-framework-update.yml
-# 2. Ensure GitHub Actions has permission to create PRs:
-#    Settings → Actions → General → "Allow GitHub Actions to create and approve
-#    pull requests" must be enabled.  The default GITHUB_TOKEN is otherwise
-#    sufficient — no extra secrets required.
+# 2. BeerCanLabs org policy does not allow GITHUB_TOKEN to create or approve
+#    pull requests, so the repository checkbox "Allow GitHub Actions to create
+#    and approve pull requests" cannot be enabled. This workflow mints a
+#    Grok-Flow GitHub App token (vars.GROK_FLOW_APP_ID and
+#    secrets.GROK_FLOW_APP_PRIVATE_KEY) to open or update the pull request.
+#    The default GITHUB_TOKEN is still used to push the update branch.
 # 3. Run it manually from Actions → DRAFT Framework Update → Run workflow,
 #    or let the Sunday 09:17 UTC schedule run it automatically.
 #
@@ -370,7 +372,7 @@ jobs:
         env:
           TARGET_VERSION: ${{ steps.refresh.outputs.target_version }}
         run: |
-          git add .draft/framework .draft/framework.lock .draft/validation-baseline.yaml docs/assets/draft-browser.css docs/assets/draft-browser.js docs/index.html .claude AGENTS.md || true
+          git add .draft/framework .draft/framework.lock .draft/validation-baseline.yaml docs .claude AGENTS.md || true
           if git diff --cached --quiet; then
             echo "No framework changes to commit."
           else
@@ -383,10 +385,18 @@ jobs:
           UPDATE_BRANCH: ${{ steps.refresh.outputs.branch }}
         run: git push --force-with-lease origin "${UPDATE_BRANCH}"
 
+      - name: Mint Grok-Flow App token
+        if: steps.refresh.outputs.update_needed == 'true'
+        id: app-token
+        uses: actions/create-github-app-token@v2
+        with:
+          app-id: ${{ vars.GROK_FLOW_APP_ID }}
+          private-key: ${{ secrets.GROK_FLOW_APP_PRIVATE_KEY }}
+
       - name: Open or update pull request
         if: steps.refresh.outputs.update_needed == 'true'
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
           VALIDATION_STATUS: ${{ steps.validate.outputs.status }}
           VALIDATION_EXIT_CODE: ${{ steps.validate.outputs.exit_code }}
           UPDATE_BRANCH: ${{ steps.refresh.outputs.branch }}
