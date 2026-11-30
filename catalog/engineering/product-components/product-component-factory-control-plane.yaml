@@ -32,7 +32,7 @@ interfaces:
     protocol: REST
     path: /api/v1/*
     authenticationModel: oauth
-    description: Typed fleet, agent, run, skill, budget, approval, and model operations defined by @beercanlabs/factory-contract and consumed by Console, CLI, and Garrison.
+    description: Typed fleet, agent, run, skill, budget, approval, model, and Overworld topology (GET /api/v1/topology) operations defined by @beercanlabs/factory-contract and consumed by Console, CLI, and Garrison.
   - name: Principal & Cartridge MCP Surface
     protocol: other
     path: /mcp and /mcp/run
@@ -49,11 +49,14 @@ interfaces:
     authenticationModel: api-key
     description: Signature-verified webhook ingress (including GitHub App fleet events) triggering agent wakes.
 notes:
-  verification: Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15 and 2026-11-18.
-  deployment: 'ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:208,
-    512 CPU/1024 MB, ports 8088 and 8089, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager
-    references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the
-    factory-prod ALB. Registered in Cloud Map factory.internal.'
+  verification: Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix).
+  deployment: 'ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:238
+    (image factory-control-plane:5573403, registered 2026-11-29 18:41 MST), 1024 CPU/2048 MB, ports 8088 and 8089,
+    assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references,
+    ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB.
+    Registered in Cloud Map factory.internal as control-plane.factory.internal:8088.'
+  login: 'FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com; FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com; FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the 5573403 image. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty; Access team domain is beercanlabs.cloudflareaccess.com.'
   source: >-
     packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper}
-    in BeerCanLabs/agent-factory (submind-aws main pinned at 540a656; live task image 6630434 at 2026-11-18 check).
+    in BeerCanLabs/agent-factory. Live task image 5573403 at the 2026-11-29 check; repo HEAD 2db231b (canonical
+    user sessions, #740/#742) is not the running image.

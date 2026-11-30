@@ -29,18 +29,21 @@ capabilities:
 - 01KT0V5MCV-RZV0
 provisioningModel: reference-only
 notes:
-  verification: Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).
+  verification: Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix). factory-prod is the only ECS cluster in the account in us-east-1.
   services: 'Six ECS services, each desired 1 / running 1, assignPublicIp ENABLED: control-plane (FARGATE,
-    512 CPU/1024 MB, ports 8088/8089, EFS ledger volume, otel sidecar); gatekeeper-ingress (FARGATE, 256/512,
-    port 8090); gatekeeper-egress (FARGATE_SPOT, 512/1024, port 8081, otel sidecar); console (FARGATE,
-    512/1024, port 3000); garrison (FARGATE_SPOT, 1024/2048, port 3000); closing-climb-web (FARGATE, 256/512,
-    port 8080).'
-  onDemandTasks: Agent cartridges run as on-demand ECS tasks (256 CPU/512 MB, FARGATE) from per-agent
+    factory-prod-control-plane:238, 1024 CPU/2048 MB, ports 8088/8089, EFS ledger volume, otel sidecar);
+    gatekeeper-ingress (FARGATE, factory-prod-gatekeeper-ingress:151, 256/512, port 8090);
+    gatekeeper-egress (FARGATE_SPOT, factory-prod-gatekeeper-egress:153, 512/1024, port 8081, otel sidecar);
+    console (FARGATE, factory-prod-console:161, 512/1024, ports 3000 and internal 3001);
+    garrison (FARGATE_SPOT, factory-prod-garrison:45, 1024/2048, port 3000);
+    closing-climb-web (FARGATE, closing-climb-prod:14, launch type confirmed, size not re-read on 2026-11-29).
+    Inactive task-definition families factory-prod-doorman and factory-prod-gateway (last registered 2026-09-27)
+    are not associated with a running service.'
+  onDemandTasks: Agent cartridges run as on-demand ECS tasks (256 CPU/512 MB, FARGATE, assignPublicIp false per FACTORY_ECS_ASSIGN_PUBLIC_IP) from per-agent
     task definition families such as agent-higgins, agent-archie, agent-beercanlabs-coder, agent-beercanlabs-conductor
     and agent-beercanlabs-pr-reviewer, using images from ECR repository factory-dynamic-agents. closing-climb-prod-buffini-sync
-    runs on a schedule.
-  imageVersions: Factory service images were tagged 01720b2 (BeerCanLabs/agent-factory commit) and closing-climb-web
-    a576c3a at verification time.
+    remains an active task-definition family; the schedule itself was not re-read on 2026-11-29.
+  imageVersions: Factory kernel/console/gatekeeper images were tagged 5573403 (BeerCanLabs/agent-factory commit) on 2026-11-29. Garrison remains the 2026-11-16 digest on factory-prod-garrison:45. Repo HEAD 2db231b is not the running factory image.
   provisioning: 'Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend);
     module not yet packaged as a DRAFT deployablePackage. Closing Climb resources: Provisioned by Terraform
     in BeerCanLabs/closing-climb-web infra/aws/main.tf; not yet packaged as a DRAFT deployablePackage.'

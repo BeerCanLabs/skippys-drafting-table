@@ -1,0 +1,36 @@
+schemaVersion: '1.0'
+uid: 01M8NH524D-9QMP
+type: data_component
+name: AWS Cost and Usage Data Exports
+aliases:
+  - Agent Factory Accountant Data Exports
+description: >-
+  AWS Data Export (CUR 2.0, CSV/gzip with resource IDs and cost-allocation tags) landed under
+  s3://agent-factory-data-exports-prod-924cfefd/exports and read by the Accountant (packages/budget)
+  to map spend onto cost center beercanlabs. Cost Explorer remains the source until an object for
+  the period has landed (agent-factory docs/aws-data-exports.md, issue #457).
+repoUrl: https://github.com/BeerCanLabs/agent-factory
+owner:
+  team: platform-ai-team
+  contact: platform-ai@example.com
+runsOn: 01M8NH524D-69TE
+targetEngine: other
+dataClassification: internal
+containsPII: false
+catalogStatus: incomplete
+lifecycleStatus: preferred
+tags:
+  - agent-factory
+  - finops
+  - data-exports
+  - s3
+  - accountant
+tables:
+  - name: exports
+    description: CUR 2.0 Data Export objects under the exports/ prefix, when present.
+    containsPII: false
+retentionPolicy: Versioned S3 objects in agent-factory-data-exports-prod-924cfefd; lifecycle rules are defined in Terraform and were not reviewed in detail.
+notes:
+  source: packages/budget/src/data-export.ts, landing-zones/aws/storage.tf, and docs/aws-data-exports.md in BeerCanLabs/agent-factory.
+  verification: Bucket and FACTORY_AWS_DATA_EXPORT_URI verified on the running control-plane task on 2026-11-29 (America/Phoenix). No objects were listed under exports/ at that time.
+  incomplete: Ingest of a landed export for a billing period was not confirmed. Standalone data-component requirement evidence is tracked at the SDP level (01M15NEKT7-S14J).

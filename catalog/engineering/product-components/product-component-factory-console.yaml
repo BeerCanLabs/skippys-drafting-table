@@ -4,7 +4,11 @@ type: product_component
 name: Web Console
 aliases:
   - Agent Factory Console
-description: Web dashboard for the Agent Factory.
+description: >-
+  First-party factory web shell (@beercanlabs/factory-console 0.2.0) on :3000. It serves the operations
+  Console, proxies /garrison to Agent Garrison, and transparently proxies /api/v1, /login, OAuth 2.1
+  Authorization Server endpoints, and MCP surfaces to the Control Plane, forwarding the browser Host
+  as x-forwarded-host so sign-in can finish on the host it started on.
 repoUrl: https://github.com/BeerCanLabs/agent-factory
 owner:
   team: platform-ai-team
@@ -18,8 +22,24 @@ tags:
 - dashboard
 runsOn: 01M7GWTG2S-AC3R
 language: TypeScript
+interfaces:
+  - name: Factory web shell
+    protocol: REST
+    path: /
+    authenticationModel: oauth
+    description: >-
+      Public HTTP surface on :3000 for the Console SPA and first-party head switcher (Console and
+      Garrison). Also presents proxied Control Plane /api/v1, /login, OAuth, and MCP paths, and a
+      /garrison HTTP/WebSocket proxy to GARRISON_UPSTREAM. Unauthenticated HTML navigations go to
+      /login. An internal liveness listener on FACTORY_CONSOLE_INTERNAL_HEALTH_PORT (3001) answers
+      GET /healthz only.
 notes:
-  verification: Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).
-  deployment: 'ECS service console on factory-prod: FARGATE, 512 CPU/1024 MB, port 3000, no secrets. ALB
-    host rule factory-dashboard.dalesackrider.com.'
-  source: packages/console in BeerCanLabs/agent-factory; image tag 01720b2.
+  verification: Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).
+  deployment: 'ECS service console on factory-prod: FARGATE, task definition factory-prod-console:161
+    (image factory-console:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 3000,
+    internal health port 3001, no container secrets, assignPublicIp ENABLED. GARRISON_UPSTREAM=http://garrison.factory.internal:3000.
+    ALB host rules (prio 10 and 12) send factory-dashboard.dalesackrider.com, factory.dalesackrider.com,
+    auth.dalesackrider.com, and api.dalesackrider.com here. HTTPS probes of those four hosts on 2026-11-29
+    returned 302 to /login (Cloudflare orange-cloud).'
+  source: packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 5573403.
+  incomplete: Overworld, Web Chat, and Connect are not registered in FACTORY_HEADS and are not served by this image.

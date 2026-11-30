@@ -1,0 +1,36 @@
+schemaVersion: '1.0'
+uid: 01M8NH524D-ZM6Y
+type: product_component
+name: Overworld
+aliases:
+  - Agent Factory Overworld
+  - factory-overworld
+description: >-
+  First-party 2D head (@beercanlabs/factory-overworld) that paints the factory compound on one
+  160x144 Game Boy Color screen with a playable Dale and topology-driven agent placement. It
+  holds no service logic, persistence, or credentials; live placement is designed to come from
+  GET /api/v1/topology on the Control Plane.
+repoUrl: https://github.com/BeerCanLabs/agent-factory
+owner:
+  team: platform-ai-team
+  contact: platform-ai@example.com
+classification: web-application
+catalogStatus: incomplete
+lifecycleStatus: candidate
+language: TypeScript
+tags:
+  - agent-factory
+  - overworld
+  - client
+  - hot-swappable-head
+  - not-deployed
+notes:
+  source: packages/overworld in BeerCanLabs/agent-factory (present in deployed commit 5573403 and in HEAD 2db231b).
+  deployment: >-
+    Not deployed as a served factory head as of 2026-11-29 (America/Phoenix). The running console
+    image is factory-console:5573403. packages/console FACTORY_HEADS registers only Console (/) and
+    Garrison (3D) (/garrison/); Overworld, Web Chat, and Connect are typed and resolved in
+    head-switcher.ts as future heads (issue #623) but are not in that list. The console server does
+    not serve /overworld. DESIGN_AUTHORITY records TSK-378/382/383 as completed in the repo and
+    "Not deployed." This component is therefore not placed on SDP 01M15NEKT7-S14J.
+  incomplete: No production host, runsOn, or operator-facing URL is recorded because the head is not served on factory-prod.

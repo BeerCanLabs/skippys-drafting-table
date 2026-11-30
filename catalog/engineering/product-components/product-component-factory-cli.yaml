@@ -44,4 +44,5 @@ runtimeSpec:
       interface: /api/v1/* and /mcp
 notes:
   source: packages/cli in BeerCanLabs/agent-factory (Node.js 22 binary factory).
-  incomplete: Standalone CLI distribution and requirement evidence are not yet recorded.
+  interfaces: The CLI is a terminal client of the Control Plane Headless Neck (REST /api/v1 and MCP); it does not expose a server interface. Operators point it at a factory URL (FACTORY_URL). The deployed public factory hosts include https://factory-dashboard.dalesackrider.com, https://factory.dalesackrider.com, https://auth.dalesackrider.com, and https://api.dalesackrider.com.
+  incomplete: Standalone CLI distribution and requirement evidence are not yet recorded. Which of those hosts operators actually enter in FACTORY_URL was not verified.

@@ -1,0 +1,36 @@
+schemaVersion: '1.0'
+uid: 01M8NH524D-69TE
+type: data_store_service
+name: Amazon S3 - Agent Factory Data Exports Bucket
+description: >-
+  Versioned S3 bucket that receives AWS Cost and Usage Report (CUR 2.0) Data Exports for the
+  Agent Factory Accountant under the exports/ prefix.
+catalogStatus: incomplete
+lifecycleStatus: preferred
+owner:
+  team: platform-ai-team
+  contact: platform-ai@example.com
+tags:
+  - aws
+  - s3
+  - finops
+  - data-exports
+  - agent-factory
+deliveryModel: paas
+vendor: Amazon Web Services
+productName: Amazon S3
+productVersion: managed
+patchingOwner: aws-managed
+authenticationModel: iam
+capabilities:
+  - 01KT0V5MCV-E9TN
+  - 01KT0V5MCV-VD0Y
+provisioningModel: reference-only
+notes:
+  verification: Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-29 (America/Phoenix).
+  bucket: 'agent-factory-data-exports-prod-924cfefd: SSE-S3 (AES256), versioning Enabled, all four Block Public Access settings on. Bucket policy in Terraform allows bcm-data-exports.amazonaws.com PutObject to this account''s exports.'
+  provisioning: Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws/storage.tf (aws_s3_bucket.data_exports, issue #457). Wired on the running control-plane task as FACTORY_AWS_DATA_EXPORT_URI=s3://agent-factory-data-exports-prod-924cfefd/exports.
+  incomplete: >-
+    A list of objects under exports/ on 2026-11-29 returned no keys (empty, or list not visible with
+    the read-only credentials used). Whether a Data Export has been created in AWS Billing and whether
+    the Accountant is ingesting CUR files was not confirmed. Lifecycle expiration rules were not reviewed in detail.

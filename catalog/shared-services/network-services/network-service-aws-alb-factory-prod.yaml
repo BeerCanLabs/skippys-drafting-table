@@ -31,13 +31,15 @@ capabilities:
 - 01KT0XNZEY-RVTG
 provisioningModel: reference-only
 notes:
-  verification: Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).
-  listeners: HTTP 80 and HTTPS 443.
-  routing: 'Host rules: factory-dashboard.dalesackrider.com -> console; garrison.dalesackrider.com ->
-    garrison; cc.dalesackrider.com -> closing-climb-prod; default -> control-plane (factory-prod-cp).'
-  certificates: ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com.
-  edge: 'Every listed hostname answered through Cloudflare (server: cloudflare) on 2026-11-15. Cloudflare
-    DNS origin records were not read.'
+  verification: Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).
+  listeners: HTTP 80 (default action 301 redirect to HTTPS 443, verified 2026-11-29) and HTTPS 443.
+  routing: >-
+    Host rules on the HTTPS listener: prio 10 factory-dashboard.dalesackrider.com -> console;
+    prio 12 factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com -> console;
+    prio 20 garrison.dalesackrider.com -> garrison; prio 30 cc.dalesackrider.com -> closing-climb-prod;
+    default and a dummy ECS-validation path -> control-plane (factory-prod-cp).
+  certificates: ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com (certificate inventory last reviewed 2026-11-15, not re-read on 2026-11-29).
+  edge: 'factory-dashboard, factory, auth, api, and garrison hostnames answered through Cloudflare (server: cloudflare) on 2026-11-29. Cloudflare DNS origin records were not read.'
   provisioning: Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend);
     module not yet packaged as a DRAFT deployablePackage.
-  incomplete: Security group rules, WAF association and HTTP-to-HTTPS redirect behavior were not reviewed.
+  incomplete: Security group rules and WAF association were not reviewed.
