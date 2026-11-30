@@ -1,0 +1,30 @@
+schemaVersion: '1.0'
+uid: 01M8NAJG0S-K39E
+type: host
+name: Operator workstation (macOS)
+description: >-
+  Local macOS operator workstation that runs the Factory CLI (`factory`) and
+  Benchmark Harness (`factory-bench`) as terminal clients of the Agent Factory
+  Headless Neck. These clients are not deployed onto ECS Fargate; operators
+  install them locally per BeerCanLabs/agent-factory docs/CLI.md (cloudflared,
+  npm-linked `factory`, credentials in the macOS Keychain or a user credentials
+  file, settings in ~/.config/factory-cli). This Host is a reusable operator
+  class, not a named inventory machine.
+catalogStatus: incomplete
+lifecycleStatus: preferred
+owner:
+  team: platform-ai-team
+  contact: platform-ai@example.com
+tags:
+- host
+- operator
+- workstation
+- macos
+- agent-factory
+provisioningModel: reference-only
+notes:
+  source: BeerCanLabs/agent-factory docs/CLI.md (install section is macOS).
+  incomplete: >-
+    No specific physical machine is recorded. A macOS or Node.js
+    TechnologyComponent is not yet catalogued, so operatingSystemComponent and
+    computePlatformComponent are unset.

@@ -26,9 +26,11 @@ capabilities:
 - 01KQQ4Q026-H3B5
 provisioningModel: reference-only
 notes:
-  verification: Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix).
-  fileSystem: 'factory-prod-ledger: encrypted at rest; the control-plane task mounts it as volume data
-    with transit encryption, IAM authorization and an access point.'
+  verification: Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 (America/Phoenix);
+    file system id and throughput re-verified on 2026-11-29 (America/Phoenix).
+  fileSystem: 'factory-prod-ledger (fs-0ac84427153ad7822): available, encrypted at rest, bursting
+    throughput, regional (no AZ); the control-plane task mounts it as volume data with transit
+    encryption, IAM authorization and an access point.'
   provisioning: Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend);
     module not yet packaged as a DRAFT deployablePackage.
-  incomplete: Backup policy and throughput mode were not reviewed.
+  incomplete: Backup policy was not reviewed.

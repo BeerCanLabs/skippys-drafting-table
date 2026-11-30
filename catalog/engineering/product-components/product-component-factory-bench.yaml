@@ -21,6 +21,7 @@ tags:
   - benchmark
   - cli
   - evaluation
+runsOn: 01M8NAJG0S-K39E
 notes:
   source: packages/bench in BeerCanLabs/agent-factory (Node.js 22 binary factory-bench).
   incomplete: Standalone CLI distribution and requirement evidence are not yet recorded.
