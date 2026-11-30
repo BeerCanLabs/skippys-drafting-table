@@ -24,6 +24,7 @@ tags:
   - cli
   - client
   - hot-swappable-head
+runsOn: 01M8NAJG0S-K39E
 environmentConfiguration:
   - name: FACTORY_URL
     description: Target Agent Factory public HTTPS URL.

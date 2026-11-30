@@ -55,6 +55,11 @@ networkZones:
   description: >-
     Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for
     COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds.
+- id: operator
+  name: Operator workstations
+  description: >-
+    Local operator machines running Factory CLI and Benchmark Harness. This is not a factory
+    VPC zone.
 serviceGroups:
 - name: Control Plane & Cast kernel
   deploymentTarget: aws-us-east-1
@@ -143,10 +148,13 @@ serviceGroups:
     diagramTier: data
 - name: Operator & benchmark clients
   deploymentTarget: operator-workstation
+  substrate: 01M8NAJG0S-K39E
   deployableObjects:
   - ref: 01M7KQAQCD-01CD
+    networkZone: operator
     diagramTier: presentation
   - ref: 01M7QCY010-ZX4T
+    networkZone: operator
     diagramTier: utility
 tierVariants:
 - tier: 01M7KQAQCC-T9DS

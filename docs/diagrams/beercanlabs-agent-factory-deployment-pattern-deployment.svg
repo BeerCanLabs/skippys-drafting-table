@@ -58,8 +58,8 @@
 </g>
 </g>
 <g class="target" data-target="operator-workstation"><rect class="tgt" x="20" y="2930" width="1070" height="330" rx="8"/><text class="tl" x="30" y="2950">operator-workstation</text>
-<g class="group" data-group="Operator &amp; benchmark clients"><title>Operator &amp; benchmark clients</title><rect class="grp" x="30" y="2990" width="1050" height="240" rx="6"/><text class="gl" x="40" y="3008">Operator &amp; benchmark clients</text><text class="gc" x="40" y="3028">substrate not recorded</text>
-<g class="zlane" data-zone=""><rect class="zl" x="40" y="3040" width="1030" height="180" rx="5"/><text class="zc" x="50" y="3059">zone not recorded</text>
+<g class="group" data-id="01M8NAJG0S-K39E" data-group="Operator &amp; benchmark clients"><title>Operator &amp; benchmark clients</title><rect class="grp" x="30" y="2990" width="1050" height="240" rx="6"/><text class="gl" x="40" y="3008">Operator &amp; benchmark clients</text><text class="gc" x="40" y="3028">Operator workstation (macOS)</text>
+<g class="zlane" data-zone="operator"><rect class="zl" x="40" y="3040" width="1030" height="180" rx="5"/><text class="zc" x="50" y="3059">Operator workstations</text>
 <g class="node" data-id="01M7KQAQCD-01CD"><title>Factory CLI</title><rect class="box" x="50" y="3100" width="200" height="60" rx="6"/><rect class="chip chip-component" x="58" y="3105" width="60" height="13" rx="3"/><text class="chip-t" x="64" y="3115">component</text><text class="tech-line" x="124" y="3115">TypeScript</text><text class="ttl" x="150" y="3137" text-anchor="middle">Factory CLI</text></g>
 <g class="node" data-id="01M7QCY010-ZX4T"><title>Benchmark Harness</title><rect class="box" x="310" y="3100" width="200" height="60" rx="6"/><rect class="chip chip-component" x="318" y="3105" width="60" height="13" rx="3"/><text class="chip-t" x="324" y="3115">component</text><text class="tech-line" x="384" y="3115">TypeScript</text><text class="ttl" x="410" y="3137" text-anchor="middle">Benchmark Harness</text></g>
 </g>
