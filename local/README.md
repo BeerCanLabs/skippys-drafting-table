@@ -48,13 +48,18 @@ the pinned tag, plus these local changes (keep them when re-syncing from the ups
    is removed, and if no release tag exists the run stops with a message. A manual
    `workflow_dispatch` `target_ref` naming `main`, a branch, a tag, or a commit is
    still honoured.
+8. Opens the update pull request with a Grok-Flow GitHub App token
+   (`vars.GROK_FLOW_APP_ID`, `secrets.GROK_FLOW_APP_PRIVATE_KEY`). BeerCanLabs
+   org policy does not allow `GITHUB_TOKEN` to create or approve pull requests,
+   which is why every scheduled run from at least 30 Aug 2026 through 29 Nov 2026
+   vendored the new framework, pushed an update branch, and then failed at
+   `gh pr create`.
+9. Commits the whole `docs/` tree produced by `generate_browser.py --refresh-shell`
+   (diagram pages and the user manual included), not only `docs/index.html` and
+   two browser asset files.
 
 The fork's step that synced a root `agent/` directory was dropped. `agent/` has been
 retired, and the Draftsman now ships as upstream skills under `.draft/framework/skills/`.
-
-The workflow opens its update PR with `GITHUB_TOKEN`. That only works when the
-repository setting "Allow GitHub Actions to create and approve pull requests" is on.
-That setting is currently off and was left unchanged.
 
 ## Retired with the conversion (still in git history)
 
