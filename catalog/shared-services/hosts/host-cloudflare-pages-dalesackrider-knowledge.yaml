@@ -1,0 +1,21 @@
+schemaVersion: '1.0'
+uid: 01M8ZY05PK-XZMA
+type: host
+name: Cloudflare Pages Static Host (dalesackrider-knowledge)
+description: Managed static site hosting on Cloudflare Pages for knowledge.dalesackrider.com (project dalesackrider-knowledge). Sign-in is the factory front door at auth.dalesackrider.com, not Cloudflare Access.
+catalogStatus: incomplete
+lifecycleStatus: preferred
+owner:
+  team: platform-ai-team
+  contact: platform-ai@example.com
+tags:
+- host
+- cloudflare
+- cloudflare-pages
+- static-hosting
+- knowledge
+serviceRole: instance
+provisioningModel: reference-only
+notes:
+  verification: BeerCanLabs/knowledge buildspec.yml deploys the dalesackrider/ bundle to Cloudflare Pages project dalesackrider-knowledge. HTTPS GET https://knowledge.dalesackrider.com/ on 2026-12-04 (America/Phoenix) returned 302 to https://auth.dalesackrider.com/authorize.
+  incomplete: Pages project settings and custom-domain records were not read (no Cloudflare API access used).

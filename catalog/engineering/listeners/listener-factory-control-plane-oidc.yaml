@@ -1,0 +1,15 @@
+schemaVersion: '1.0'
+uid: 01M8ZY05PG-VS64
+type: listener
+name: auth.dalesackrider.com login and OIDC
+owner:
+  kind: product_component
+  ref: 01M7GWXKXW-EJWB
+protocol: REST
+port: 8088
+endpoint: /.well-known/openid-configuration
+authenticationModel: oauth
+catalogStatus: incomplete
+description: 'Factory sign-in and OAuth 2.1 / OIDC authorization server, presented on auth.dalesackrider.com (login, /authorize, /token, /jwks, and discovery). The ALB sends that host to the Web Console, which proxies these paths to the Control Plane. factory.dalesackrider.com and auth.dalesackrider.com are the allowed login origins. factory-dashboard.dalesackrider.com remains FACTORY_LOGIN_BASE_URL until agent-factory #669.'
+notes:
+  verification: 'HTTPS GET probes on 2026-12-04 (America/Phoenix): auth.dalesackrider.com/ returned 302 to /login; /login, /.well-known/openid-configuration, and /jwks returned 200. The running control-plane task keeps FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE empty.'

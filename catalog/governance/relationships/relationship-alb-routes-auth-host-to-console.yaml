@@ -1,0 +1,19 @@
+schemaVersion: '1.0'
+uid: 01M8ZY05PH-7C3Q
+type: relationship
+name: AWS ALB factory-prod → Web Console (auth.dalesackrider.com)
+source: 01M7GWTG2T-M2Q0
+target: 01M7GWXKXW-VPCD
+targetInterface: Factory web shell
+targetListener: 01M8ZY05PG-PPFZ
+label: routes auth.dalesackrider.com (login and OIDC) to
+technology: HTTPS :443 → HTTP :3000
+direction: synchronous
+catalogStatus: complete
+tags:
+- agent-factory
+- console
+- ingress
+- front-door
+- oidc
+notes: 'ALB HTTPS host-header rule priority 12. auth.dalesackrider.com is the factory front door for sign-in and OAuth 2.1 / OIDC. The console proxies discovery, /jwks, /authorize, /token, and /login to the Control Plane. HTTPS GET probes on 2026-12-04 (America/Phoenix): / returned 302 to /login; /login, /.well-known/openid-configuration, and /jwks returned 200.'

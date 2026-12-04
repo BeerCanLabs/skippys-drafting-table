@@ -2,8 +2,10 @@ schemaVersion: '1.0'
 uid: 01M7GWTG2S-G6RH
 type: host
 name: Cloudflare Pages Static Host (beercanlabs-knowledge)
-description: Managed static site hosting on Cloudflare Pages. Serves knowledge.beercanlabs.ai behind Cloudflare
-  Access.
+description: >-
+  Managed static site hosting on Cloudflare Pages. Serves knowledge.beercanlabs.ai
+  (project beercanlabs-knowledge) behind Cloudflare Access. This host is not used for
+  knowledge.dalesackrider.com, which has its own Pages project and factory sign-in.
 catalogStatus: incomplete
 lifecycleStatus: preferred
 owner:
@@ -18,9 +20,10 @@ tags:
 serviceRole: instance
 provisioningModel: reference-only
 notes:
-  verification: Deploy workflow read from BeerCanLabs/knowledge .github/workflows/deploy.yml (wrangler
-    pages deploy, project beercanlabs-knowledge). HTTPS probe on 2026-11-15 returned server cloudflare
-    and a 302 to the beercanlabs Cloudflare Access login.
+  verification: >-
+    BeerCanLabs/knowledge buildspec.yml deploys the root bundle to project beercanlabs-knowledge.
+    HTTPS GET https://knowledge.beercanlabs.ai/ on 2026-12-04 (America/Phoenix) returned 302 to
+    the beercanlabs Cloudflare Access login.
   correction: The knowledge site is on Cloudflare Pages, not GitHub Pages (the repository has no GitHub
     Pages site).
   incomplete: Cloudflare Pages project settings, build config and custom-domain records were not read

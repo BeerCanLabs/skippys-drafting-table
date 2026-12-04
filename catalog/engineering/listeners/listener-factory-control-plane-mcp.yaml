@@ -1,0 +1,13 @@
+schemaVersion: '1.0'
+uid: 01M8ZY05PG-ZB4N
+type: listener
+name: Principal and cartridge MCP
+owner:
+  kind: product_component
+  ref: 01M7GWXKXW-EJWB
+protocol: HTTP
+port: 8088
+endpoint: /mcp
+authenticationModel: oauth
+catalogStatus: incomplete
+description: Streamable HTTP Model Context Protocol surface for operators and IDEs (/mcp) and active agent runs (/mcp/run). Public address is the api.dalesackrider.com neck, proxied by the Web Console.

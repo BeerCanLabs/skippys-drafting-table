@@ -1,7 +1,10 @@
 schemaVersion: '1.0'
 uid: 01M7GWTG2T-M2Q0
 type: network_service
-name: AWS Application Load Balancer - factory-prod
+name: ALB factory-prod (auth, api, factory)
+aliases:
+- AWS Application Load Balancer - factory-prod
+- factory-prod ALB
 description: Internet-facing ALB that is the AWS origin behind the Cloudflare edge for Agent Factory and
   Closing Climb hostnames.
 catalogStatus: incomplete
@@ -30,16 +33,49 @@ capabilities:
 - 01KSWVZSZ5-M0FR
 - 01KT0XNZEY-RVTG
 provisioningModel: reference-only
+listeners:
+- name: factory.dalesackrider.com
+  protocol: HTTPS
+  port: 443
+  description: Browser console and UX heads. Host-header rule priority 12 forwards to the Web Console.
+- name: auth.dalesackrider.com
+  protocol: HTTPS
+  port: 443
+  description: Factory sign-in and OAuth 2.1 / OIDC front door. Host-header rule priority 12 forwards to the Web Console, which proxies login and OIDC to the Control Plane.
+- name: api.dalesackrider.com
+  protocol: HTTPS
+  port: 443
+  description: Public API and MCP neck (FACTORY_PUBLIC_BASE_URL). Host-header rule priority 12 forwards to the Web Console, which proxies /api/v1, /mcp, OAuth, and webhooks to the Control Plane.
+- name: factory-dashboard.dalesackrider.com
+  protocol: HTTPS
+  port: 443
+  description: Legacy console alias and current FACTORY_LOGIN_BASE_URL until agent-factory #669. Host-header rule priority 10 forwards to the Web Console.
+- name: garrison.dalesackrider.com
+  protocol: HTTPS
+  port: 443
+  description: Agent Garrison UI. Host-header rule priority 20 forwards to the garrison target group.
+- name: cc.dalesackrider.com
+  protocol: HTTPS
+  port: 443
+  description: Closing Climb. Host-header rule priority 30 forwards to the closing-climb-prod target group.
+- name: default HTTPS
+  protocol: HTTPS
+  port: 443
+  description: Default action (and a dummy ECS-validation path at priority 99) forwards to the control-plane target group, including agent-factory.beercanlabs.com.
+- name: HTTP to HTTPS redirect
+  protocol: HTTP
+  port: 80
+  description: Default action redirects to HTTPS 443.
 notes:
-  verification: Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).
+  verification: Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).
   listeners: HTTP 80 (default action 301 redirect to HTTPS 443, verified 2026-11-29) and HTTPS 443.
   routing: >-
     Host rules on the HTTPS listener: prio 10 factory-dashboard.dalesackrider.com -> console;
     prio 12 factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com -> console;
     prio 20 garrison.dalesackrider.com -> garrison; prio 30 cc.dalesackrider.com -> closing-climb-prod;
     default and a dummy ECS-validation path -> control-plane (factory-prod-cp).
-  certificates: ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com (certificate inventory last reviewed 2026-11-15, not re-read on 2026-11-29).
-  edge: 'factory-dashboard, factory, auth, api, and garrison hostnames answered through Cloudflare (server: cloudflare) on 2026-11-29. Cloudflare DNS origin records were not read.'
+  certificates: ACM certificates attached to the HTTPS listener, re-read on 2026-12-04 — *.dalesackrider.com, submind-aws.dalesackrider.com, and agent-factory.beercanlabs.com (default).
+  edge: 'factory-dashboard, factory, auth, api, garrison, and agent-factory.beercanlabs.com answered through Cloudflare (server: cloudflare) on 2026-12-04. Public DNS was not read from Route53 (this account has only the private zone factory.internal); origin records were not read from Cloudflare.'
   provisioning: Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend);
     module not yet packaged as a DRAFT deployablePackage.
   incomplete: Security group rules and WAF association were not reviewed.

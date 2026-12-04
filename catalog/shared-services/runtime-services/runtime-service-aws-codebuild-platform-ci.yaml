@@ -1,0 +1,26 @@
+schemaVersion: '1.0'
+uid: 01M8ZY05PM-S5FQ
+type: runtime_service
+name: AWS CodeBuild - platform CI and deploy fallback
+description: 'CodeBuild projects used as CI and deploy fallback when GitHub Actions minutes are not used: submind-aws-ci, submind-aws-deploy-fallback, knowledge-ci, and agentic-sdlc-ci. These are separate from the factory-agent-builder, factory-skills-builder, and factory-skill-checker admission projects.'
+catalogStatus: incomplete
+lifecycleStatus: preferred
+owner:
+  team: platform-ai-team
+  contact: platform-ai@example.com
+tags:
+- aws
+- codebuild
+- ci
+- agent-factory
+deliveryModel: paas
+vendor: Amazon Web Services
+productName: AWS CodeBuild
+productVersion: managed
+patchingOwner: aws-managed
+authenticationModel: iam
+primaryTechnologyComponent: 01M7KQAQCD-ZS7E
+provisioningModel: reference-only
+notes:
+  verification: aws codebuild list-projects on 2026-12-04 (America/Phoenix) in account ending 2296 (us-east-1) returned knowledge-ci, submind-aws-ci, submind-aws-deploy-fallback, and agentic-sdlc-ci, in addition to the admission builders. knowledge-ci is defined by BeerCanLabs/knowledge buildspec.yml (validates and, on main, deploys both knowledge sites). submind-aws-ci and submind-aws-deploy-fallback are documented in BeerCanLabs/submind-aws docs/CODEBUILD_CI.md and docs/CODEBUILD_FALLBACK.md.
+  incomplete: Per-project IAM policies, VPC attachment, and build timeout/concurrency limits were not reviewed.

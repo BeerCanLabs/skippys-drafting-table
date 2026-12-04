@@ -1,0 +1,18 @@
+schemaVersion: '1.0'
+uid: 01M8ZY05PK-YSRA
+type: system
+name: Buzz group-chat relay (buzz.dalesackrider.com)
+aliases:
+- Buzz relay
+description: Self-hosted Buzz Tier 2 group-chat relay for the factory, reached at wss://buzz.dalesackrider.com. It runs on the AWS Lightsail instance buzz-relay (Ubuntu, us-east-1), not on factory-prod ECS.
+catalogStatus: incomplete
+lifecycleStatus: preferred
+owner:
+  team: platform-ai-team
+  contact: platform-ai@example.com
+tags:
+- buzz
+- a2a
+- agent-factory
+notes:
+  verification: 'Verified 2026-12-04 (America/Phoenix): Lightsail instance buzz-relay is running; the running gatekeeper-ingress task (factory-prod-gatekeeper-ingress:155) sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com; HTTPS GET https://buzz.dalesackrider.com/ returned 200 and was not fronted by Cloudflare. Terraform is in BeerCanLabs/submind-aws infra/buzz-lightsail.'

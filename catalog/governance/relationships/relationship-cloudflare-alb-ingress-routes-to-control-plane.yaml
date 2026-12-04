@@ -1,18 +1,16 @@
 schemaVersion: '1.0'
 uid: 01M7KQAQCD-9JK7
 type: relationship
-name: AWS ALB factory-prod → Control Plane
+name: AWS ALB factory-prod → Control Plane (default host, including agent-factory.beercanlabs.com)
 source: 01M7GWTG2T-M2Q0
 target: 01M7GWXKXW-EJWB
-label: routes ingress to
+targetInterface: Headless Neck REST & OpenAPI 3.1
+targetListener: 01M8ZY05PG-8EA7
+label: routes the default host to
 technology: HTTPS :443 → HTTP :8088 (health :8089)
 direction: synchronous
-flow: outbound
 catalogStatus: complete
 tags:
-  - agent-factory
-  - ingress
-notes: >-
-  Default HTTPS TLS 1.3 ALB target forwarding Cloudflare-verified Access sessions, rewritten
-  Bearer fk_ API calls, signature-verified webhooks (/api/v1/hooks/*), OAuth 2.1 AS routes,
-  and MCP requests from ALB :443 to Control Plane :8088 while probing :8089.
+- agent-factory
+- ingress
+notes: Default HTTPS listener action and the dummy ECS-validation path (priority 99) forward to the control-plane target group (factory-prod-cp). agent-factory.beercanlabs.com uses this default (HTTPS GET on 2026-12-04, America/Phoenix, returned 302 to the beercanlabs Cloudflare Access login). The factory, auth, api, and factory-dashboard hosts are not this rule; they go to the Web Console under priorities 10 and 12.

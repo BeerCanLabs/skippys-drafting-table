@@ -1,0 +1,16 @@
+schemaVersion: '1.0'
+uid: 01M8ZY05PJ-Y0RP
+type: relationship
+name: Gatekeeper Ingress → Buzz group-chat relay
+source: 01M7GWXKXW-7W49
+target: 01M8ZY05PK-YSRA
+targetListener: 01M8ZY05PF-Y3MR
+label: connects to
+technology: WebSocket over TLS (wss://buzz.dalesackrider.com)
+direction: event
+catalogStatus: complete
+tags:
+- agent-factory
+- buzz
+- a2a
+notes: The running gatekeeper-ingress task factory-prod-gatekeeper-ingress:155 sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com (verified 2026-12-04, America/Phoenix). The relay is the self-hosted Lightsail instance buzz-relay, not an ECS service.

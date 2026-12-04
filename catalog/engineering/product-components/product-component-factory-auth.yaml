@@ -5,9 +5,11 @@ name: Auth & Token Authority
 aliases:
   - Agent Factory Auth & Token Authority
 description: >-
-  Cryptographic identity and token package (@beercanlabs/factory-auth): verifies Cloudflare
-  Access RS256 assertions against team certs/AUD, mints and validates scoped fk_ API keys,
-  OAuth 2.1 fk_at_/fk_rt_ tokens, and short-lived HS256 FACTORY_RUN_TOKEN cartridge run tokens.
+  Cryptographic identity and token package (@beercanlabs/factory-auth): presents the factory
+  sign-in and OAuth 2.1 / OIDC authorization server on auth.dalesackrider.com (proxied through
+  the Web Console), still verifies Cloudflare Access RS256 assertions where Access remains in
+  front (garrison.dalesackrider.com and agent-factory.beercanlabs.com), and mints scoped fk_
+  API keys, OAuth 2.1 tokens, and short-lived FACTORY_RUN_TOKEN cartridge run tokens.
 repoUrl: https://github.com/BeerCanLabs/agent-factory
 owner:
   team: platform-ai-team
@@ -24,4 +26,8 @@ tags:
   - cloudflare-access
 notes:
   source: packages/auth in BeerCanLabs/agent-factory; bundled into control-plane and gatekeeper containers.
+  verification: >-
+    HTTPS GET probes on 2026-12-04 (America/Phoenix): auth.dalesackrider.com/login,
+    /.well-known/openid-configuration, and /jwks returned 200. FACTORY_OIDC_ISSUER and
+    FACTORY_OIDC_AUDIENCE are empty on the running control-plane task.
   incomplete: Component-level maturity requirement evidence is tracked at the SDP level (01M15NEKT7-S14J).

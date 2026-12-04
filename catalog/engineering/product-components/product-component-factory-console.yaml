@@ -1,8 +1,9 @@
 schemaVersion: '1.0'
 uid: 01M7GWXKXW-VPCD
 type: product_component
-name: Web Console
+name: Web Console (factory, auth, api)
 aliases:
+  - Web Console
   - Agent Factory Console
 description: >-
   First-party factory web shell (@beercanlabs/factory-console 0.2.0) on :3000. It serves the operations
@@ -34,12 +35,19 @@ interfaces:
       /login. An internal liveness listener on FACTORY_CONSOLE_INTERNAL_HEALTH_PORT (3001) answers
       GET /healthz only.
 notes:
-  verification: Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).
-  deployment: 'ECS service console on factory-prod: FARGATE, task definition factory-prod-console:161
-    (image factory-console:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 3000,
-    internal health port 3001, no container secrets, assignPublicIp ENABLED. GARRISON_UPSTREAM=http://garrison.factory.internal:3000.
-    ALB host rules (prio 10 and 12) send factory-dashboard.dalesackrider.com, factory.dalesackrider.com,
-    auth.dalesackrider.com, and api.dalesackrider.com here. HTTPS probes of those four hosts on 2026-11-29
-    returned 302 to /login (Cloudflare orange-cloud).'
-  source: packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 5573403.
-  incomplete: Overworld, Web Chat, and Connect are not registered in FACTORY_HEADS and are not served by this image.
+  verification: Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).
+  deployment: >-
+    ECS service console on factory-prod: FARGATE, task definition factory-prod-console:165
+    (image factory-console:0198d34, registered 2026-11-30 1:24 PM America/Phoenix), 512 CPU/1024 MB,
+    port 3000, internal health port 3001, no container secrets, assignPublicIp ENABLED.
+    GARRISON_UPSTREAM=http://garrison.factory.internal:3000. ALB host rules priority 10 and 12 send
+    factory-dashboard.dalesackrider.com (legacy alias), factory.dalesackrider.com (console and UX heads),
+    auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) here.
+    HTTPS GET probes of those four hosts on 2026-12-04 (America/Phoenix) returned 302 to /login
+    (Cloudflare orange-cloud).
+  source: packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 0198d34
+    (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb).
+  incomplete: >-
+    The running console task has no FACTORY_HEADS environment variable. Overworld (01M8NH524D-ZM6Y)
+    was not confirmed as a served factory-prod head in this check. Web Chat and Connect are mentioned
+    only as future head-switcher types; no packages were found.

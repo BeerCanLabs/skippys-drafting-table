@@ -26,11 +26,15 @@ interfaces:
     path: /
     authenticationModel: other
     description: Internal mailbox listener on :8090 (Cloud Map gatekeeper-ingress.factory.internal), holding Discord Gateway presence and forwarding inbound events to the Control Plane.
+
 notes:
-  verification: Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).
-  deployment: 'ECS service gatekeeper-ingress on factory-prod: FARGATE, task definition factory-prod-gatekeeper-ingress:151
-    (image factory-gatekeeper-ingress:5573403, registered 2026-11-29 18:41 MST), 256 CPU/512 MB, port 8090, 2 Secrets
-    Manager references, no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.'
-  source: packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 5573403. The
+  verification: Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).
+  deployment: >-
+    ECS service gatekeeper-ingress on factory-prod: FARGATE, task definition factory-prod-gatekeeper-ingress:155
+    (image factory-gatekeeper-ingress:0198d34, registered 2026-11-30 1:24 PM America/Phoenix), 256 CPU/512 MB,
+    port 8090, Secrets Manager references including the Buzz invite, no load balancer, assignPublicIp ENABLED,
+    registered in Cloud Map factory.internal. The running task sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com.
+  source: >-
+    packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 0198d34. The
     role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments
     and agent-factory DESIGN_AUTHORITY S1.

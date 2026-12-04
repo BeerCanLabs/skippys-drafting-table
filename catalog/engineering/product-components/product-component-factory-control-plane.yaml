@@ -48,15 +48,23 @@ interfaces:
     path: /api/v1/hooks/*
     authenticationModel: api-key
     description: Signature-verified webhook ingress (including GitHub App fleet events) triggering agent wakes.
+
 notes:
-  verification: Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix).
-  deployment: 'ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:238
-    (image factory-control-plane:5573403, registered 2026-11-29 18:41 MST), 1024 CPU/2048 MB, ports 8088 and 8089,
-    assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references,
-    ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB.
-    Registered in Cloud Map factory.internal as control-plane.factory.internal:8088.'
-  login: 'FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com; FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com; FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the 5573403 image. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty; Access team domain is beercanlabs.cloudflareaccess.com.'
+  verification: Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, 2026-11-29, and 2026-12-04 (America/Phoenix).
+  deployment: >-
+    ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:243
+    (image factory-control-plane:0198d34, registered 2026-11-30 3:28 PM America/Phoenix), 1024 CPU/2048 MB,
+    ports 8088 and 8089, assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1),
+    6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger).
+    Default target of the factory-prod ALB (including agent-factory.beercanlabs.com). Registered in
+    Cloud Map as control-plane.factory.internal:8088.
+  login: >-
+    FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com;
+    FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com;
+    FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. The same values are set on the running
+    :243 task. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty. Sign-in for the factory,
+    auth, api, and factory-dashboard hosts is the factory /login path, not Cloudflare Access.
   source: >-
     packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper}
-    in BeerCanLabs/agent-factory. Live task image 5573403 at the 2026-11-29 check; repo HEAD 2db231b (canonical
-    user sessions, #740/#742) is not the running image.
+    in BeerCanLabs/agent-factory. Live task image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb)
+    at the 2026-12-04 check. agent-factory main is ahead at ae514b532876 and is not the running image.

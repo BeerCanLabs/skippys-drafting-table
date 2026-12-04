@@ -2,7 +2,11 @@ schemaVersion: '1.0'
 uid: 01M7GWXKXW-70GF
 type: product_registration
 name: BeerCanLabs Knowledge Base
-description: BeerCanLabs company knowledge base in Open Knowledge Format, served at knowledge.beercanlabs.ai.
+description: >-
+  BeerCanLabs company knowledge base in Open Knowledge Format, served at
+  knowledge.beercanlabs.ai. It holds generic BeerCanLabs concepts only. Deployment-specific
+  knowledge (named agents, hosts, and personal setup) lives at knowledge.dalesackrider.com
+  (see product registration dalesackrider.com Knowledge Base).
 catalogStatus: incomplete
 owner:
   team: platform-ai-team
@@ -16,8 +20,12 @@ repository:
   url: https://github.com/BeerCanLabs/knowledge
   defaultBranch: main
 notes:
-  sdpStatus: No .draft/sdp.yaml in the repository (checked at 02757f5). An SDP is needed before this registration
+  sdpStatus: No .draft/sdp.yaml in the repository. An SDP is needed before this registration
     can be complete.
-  deployment: Deployed to Cloudflare Pages project beercanlabs-knowledge by .github/workflows/deploy.yml
-    (host 01M7GWTG2S-G6RH), behind Cloudflare Access (01M7GWTG2T-VA2G).
+  deployment: >-
+    The repository root bundle deploys to Cloudflare Pages project beercanlabs-knowledge.
+    CodeBuild project knowledge-ci (BeerCanLabs/knowledge buildspec.yml) validates both
+    bundles and, on main, deploys this site and the dalesackrider.com site. HTTPS GET
+    https://knowledge.beercanlabs.ai/ on 2026-12-04 (America/Phoenix) returned 302 to the
+    beercanlabs Cloudflare Access login. It does not use auth.dalesackrider.com.
   correction: The brief said GitHub Pages; the repository has no GitHub Pages site.
