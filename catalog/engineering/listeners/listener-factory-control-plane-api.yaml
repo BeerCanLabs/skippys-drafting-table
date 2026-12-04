@@ -1,0 +1,15 @@
+schemaVersion: '1.0'
+uid: 01M8ZY05PG-8EA7
+type: listener
+name: Headless Neck REST /api/v1
+owner:
+  kind: product_component
+  ref: 01M7GWXKXW-EJWB
+protocol: REST
+port: 8088
+endpoint: /api/v1
+authenticationModel: oauth
+catalogStatus: incomplete
+description: Control Plane fleet, agent, run, skill, budget, and topology API. Public clients reach this neck at api.dalesackrider.com; the Web Console proxies /api/v1/* to control-plane.factory.internal:8088. FACTORY_PUBLIC_BASE_URL on the running task is https://api.dalesackrider.com.
+notes:
+  verification: Running control-plane task factory-prod-control-plane:243 on 2026-12-04 (America/Phoenix) sets FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET https://api.dalesackrider.com/.well-known/oauth-protected-resource returned 200.

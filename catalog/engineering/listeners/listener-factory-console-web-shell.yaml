@@ -1,0 +1,15 @@
+schemaVersion: '1.0'
+uid: 01M8ZY05PG-PPFZ
+type: listener
+name: factory, auth, api, and legacy factory-dashboard front door
+owner:
+  kind: product_component
+  ref: 01M7GWXKXW-VPCD
+protocol: HTTP
+port: 3000
+endpoint: /
+authenticationModel: oauth
+catalogStatus: incomplete
+description: Public Web Console shell the factory-prod ALB forwards to for factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), api.dalesackrider.com (API and MCP neck, proxied to the Control Plane), and the legacy alias factory-dashboard.dalesackrider.com. The console listens on :3000 and proxies /api/v1, /login, OAuth, and /mcp to the Control Plane, and /garrison to Agent Garrison.
+notes:
+  verification: Live AWS ALB factory-prod HTTPS rules and HTTPS GET probes on 2026-12-04 (America/Phoenix). Priority 12 sends factory, auth, and api to the console target group; priority 10 sends the legacy factory-dashboard alias to the same target group.

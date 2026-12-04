@@ -1,16 +1,17 @@
 schemaVersion: '1.0'
 uid: 01M7KQAQCD-3CBS
 type: relationship
-name: AWS ALB factory-prod → Web Console
+name: AWS ALB factory-prod → Web Console (factory-dashboard.dalesackrider.com, legacy alias)
 source: 01M7GWTG2T-M2Q0
 target: 01M7GWXKXW-VPCD
+targetInterface: Factory web shell
+targetListener: 01M8ZY05PG-PPFZ
 label: routes ingress to
 technology: HTTPS :443 → HTTP :3000
 direction: synchronous
-flow: outbound
 catalogStatus: complete
 tags:
-  - agent-factory
-  - console
-  - ingress
-notes: Host-header ALB listener rule (prio 10, factory-dashboard.dalesackrider.com) forwarding Cloudflare-fronted dashboard traffic to Console :3000.
+- agent-factory
+- console
+- ingress
+notes: 'ALB HTTPS host-header rule priority 10. factory-dashboard.dalesackrider.com is the legacy console alias and remains FACTORY_LOGIN_BASE_URL until agent-factory #669. HTTPS GET / on 2026-12-04 (America/Phoenix) returned 302 to /login (Cloudflare orange-cloud).'

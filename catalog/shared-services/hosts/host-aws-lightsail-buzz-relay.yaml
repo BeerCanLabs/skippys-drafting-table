@@ -1,0 +1,20 @@
+schemaVersion: '1.0'
+uid: 01M8ZY05PK-Q6H6
+type: host
+name: AWS Lightsail VM (buzz-relay)
+description: Ubuntu Lightsail instance buzz-relay in us-east-1 that hosts the self-hosted Buzz relay at buzz.dalesackrider.com.
+catalogStatus: incomplete
+lifecycleStatus: preferred
+owner:
+  team: platform-ai-team
+  contact: platform-ai@example.com
+tags:
+- host
+- aws
+- lightsail
+- buzz
+serviceRole: instance
+provisioningModel: reference-only
+notes:
+  verification: 'aws lightsail get-instances on 2026-12-04 (America/Phoenix) in account ending 2296 (us-east-1): instance buzz-relay, blueprint Ubuntu, state running. Provisioned from BeerCanLabs/submind-aws infra/buzz-lightsail.'
+  incomplete: Instance size, static IP attachment, and TLS termination were not reviewed.

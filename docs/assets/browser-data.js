@@ -17954,6 +17954,502 @@ window.DRAFT_BROWSER_DATA = {
       ]
     },
     {
+      "id": "01M8ZY05PF-Y3MR",
+      "uid": "01M8ZY05PF-Y3MR",
+      "name": "buzz.dalesackrider.com relay",
+      "aliases": [],
+      "type": "listener",
+      "typeLabel": "Listener",
+      "filterType": "listener",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Self-hosted Buzz group-chat relay WebSocket at wss://buzz.dalesackrider.com, reached by Gatekeeper Ingress.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "other",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "kind": "external_system",
+        "ref": "01M8ZY05PK-YSRA"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/listeners/listener-buzz-relay-wss.yaml",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {},
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M8ZY05PK-YSRA",
+          "path": "owner.ref"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PF-Y3MR\",\n  \"type\": \"listener\",\n  \"name\": \"buzz.dalesackrider.com relay\",\n  \"owner\": {\n    \"kind\": \"external_system\",\n    \"ref\": \"01M8ZY05PK-YSRA\"\n  },\n  \"protocol\": \"WebSocket\",\n  \"port\": 443,\n  \"endpoint\": \"/\",\n  \"authenticationModel\": \"other\",\n  \"catalogStatus\": \"incomplete\",\n  \"description\": \"Self-hosted Buzz group-chat relay WebSocket at wss://buzz.dalesackrider.com, reached by Gatekeeper Ingress.\",\n  \"_source\": \"catalog/engineering/listeners/listener-buzz-relay-wss.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
+      "id": "01M8ZY05PG-PPFZ",
+      "uid": "01M8ZY05PG-PPFZ",
+      "name": "factory, auth, api, and legacy factory-dashboard front door",
+      "aliases": [],
+      "type": "listener",
+      "typeLabel": "Listener",
+      "filterType": "listener",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Public Web Console shell the factory-prod ALB forwards to for factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), api.dalesackrider.com (API and MCP neck, proxied to the Control Plane), and the legacy alias factory-dashboard.dalesackrider.com. The console listens on :3000 and proxies /api/v1, /login, OAuth, and /mcp to the Control Plane, and /garrison to Agent Garrison.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "oauth",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "kind": "product_component",
+        "ref": "01M7GWXKXW-VPCD"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/listeners/listener-factory-console-web-shell.yaml",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "Live AWS ALB factory-prod HTTPS rules and HTTPS GET probes on 2026-12-04 (America/Phoenix). Priority 12 sends factory, auth, and api to the console target group; priority 10 sends the legacy factory-dashboard alias to the same target group."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWXKXW-VPCD",
+          "path": "owner.ref"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PG-PPFZ\",\n  \"type\": \"listener\",\n  \"name\": \"factory, auth, api, and legacy factory-dashboard front door\",\n  \"owner\": {\n    \"kind\": \"product_component\",\n    \"ref\": \"01M7GWXKXW-VPCD\"\n  },\n  \"protocol\": \"HTTP\",\n  \"port\": 3000,\n  \"endpoint\": \"/\",\n  \"authenticationModel\": \"oauth\",\n  \"catalogStatus\": \"incomplete\",\n  \"description\": \"Public Web Console shell the factory-prod ALB forwards to for factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), api.dalesackrider.com (API and MCP neck, proxied to the Control Plane), and the legacy alias factory-dashboard.dalesackrider.com. The console listens on :3000 and proxies /api/v1, /login, OAuth, and /mcp to the Control Plane, and /garrison to Agent Garrison.\",\n  \"notes\": {\n    \"verification\": \"Live AWS ALB factory-prod HTTPS rules and HTTPS GET probes on 2026-12-04 (America/Phoenix). Priority 12 sends factory, auth, and api to the console target group; priority 10 sends the legacy factory-dashboard alias to the same target group.\"\n  },\n  \"_source\": \"catalog/engineering/listeners/listener-factory-console-web-shell.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
+      "id": "01M8ZY05PG-8EA7",
+      "uid": "01M8ZY05PG-8EA7",
+      "name": "Headless Neck REST /api/v1",
+      "aliases": [],
+      "type": "listener",
+      "typeLabel": "Listener",
+      "filterType": "listener",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Control Plane fleet, agent, run, skill, budget, and topology API. Public clients reach this neck at api.dalesackrider.com; the Web Console proxies /api/v1/* to control-plane.factory.internal:8088. FACTORY_PUBLIC_BASE_URL on the running task is https://api.dalesackrider.com.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "oauth",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "kind": "product_component",
+        "ref": "01M7GWXKXW-EJWB"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/listeners/listener-factory-control-plane-api.yaml",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "Running control-plane task factory-prod-control-plane:243 on 2026-12-04 (America/Phoenix) sets FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET https://api.dalesackrider.com/.well-known/oauth-protected-resource returned 200."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWXKXW-EJWB",
+          "path": "owner.ref"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PG-8EA7\",\n  \"type\": \"listener\",\n  \"name\": \"Headless Neck REST /api/v1\",\n  \"owner\": {\n    \"kind\": \"product_component\",\n    \"ref\": \"01M7GWXKXW-EJWB\"\n  },\n  \"protocol\": \"REST\",\n  \"port\": 8088,\n  \"endpoint\": \"/api/v1\",\n  \"authenticationModel\": \"oauth\",\n  \"catalogStatus\": \"incomplete\",\n  \"description\": \"Control Plane fleet, agent, run, skill, budget, and topology API. Public clients reach this neck at api.dalesackrider.com; the Web Console proxies /api/v1/* to control-plane.factory.internal:8088. FACTORY_PUBLIC_BASE_URL on the running task is https://api.dalesackrider.com.\",\n  \"notes\": {\n    \"verification\": \"Running control-plane task factory-prod-control-plane:243 on 2026-12-04 (America/Phoenix) sets FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET https://api.dalesackrider.com/.well-known/oauth-protected-resource returned 200.\"\n  },\n  \"_source\": \"catalog/engineering/listeners/listener-factory-control-plane-api.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
+      "id": "01M8ZY05PG-ZB4N",
+      "uid": "01M8ZY05PG-ZB4N",
+      "name": "Principal and cartridge MCP",
+      "aliases": [],
+      "type": "listener",
+      "typeLabel": "Listener",
+      "filterType": "listener",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Streamable HTTP Model Context Protocol surface for operators and IDEs (/mcp) and active agent runs (/mcp/run). Public address is the api.dalesackrider.com neck, proxied by the Web Console.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "oauth",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "kind": "product_component",
+        "ref": "01M7GWXKXW-EJWB"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/listeners/listener-factory-control-plane-mcp.yaml",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {},
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWXKXW-EJWB",
+          "path": "owner.ref"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PG-ZB4N\",\n  \"type\": \"listener\",\n  \"name\": \"Principal and cartridge MCP\",\n  \"owner\": {\n    \"kind\": \"product_component\",\n    \"ref\": \"01M7GWXKXW-EJWB\"\n  },\n  \"protocol\": \"HTTP\",\n  \"port\": 8088,\n  \"endpoint\": \"/mcp\",\n  \"authenticationModel\": \"oauth\",\n  \"catalogStatus\": \"incomplete\",\n  \"description\": \"Streamable HTTP Model Context Protocol surface for operators and IDEs (/mcp) and active agent runs (/mcp/run). Public address is the api.dalesackrider.com neck, proxied by the Web Console.\",\n  \"_source\": \"catalog/engineering/listeners/listener-factory-control-plane-mcp.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
+      "id": "01M8ZY05PG-VS64",
+      "uid": "01M8ZY05PG-VS64",
+      "name": "auth.dalesackrider.com login and OIDC",
+      "aliases": [],
+      "type": "listener",
+      "typeLabel": "Listener",
+      "filterType": "listener",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Factory sign-in and OAuth 2.1 / OIDC authorization server, presented on auth.dalesackrider.com (login, /authorize, /token, /jwks, and discovery). The ALB sends that host to the Web Console, which proxies these paths to the Control Plane. factory.dalesackrider.com and auth.dalesackrider.com are the allowed login origins. factory-dashboard.dalesackrider.com remains FACTORY_LOGIN_BASE_URL until agent-factory #669.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "oauth",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "kind": "product_component",
+        "ref": "01M7GWXKXW-EJWB"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/listeners/listener-factory-control-plane-oidc.yaml",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "HTTPS GET probes on 2026-12-04 (America/Phoenix): auth.dalesackrider.com/ returned 302 to /login; /login, /.well-known/openid-configuration, and /jwks returned 200. The running control-plane task keeps FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE empty."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWXKXW-EJWB",
+          "path": "owner.ref"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PG-VS64\",\n  \"type\": \"listener\",\n  \"name\": \"auth.dalesackrider.com login and OIDC\",\n  \"owner\": {\n    \"kind\": \"product_component\",\n    \"ref\": \"01M7GWXKXW-EJWB\"\n  },\n  \"protocol\": \"REST\",\n  \"port\": 8088,\n  \"endpoint\": \"/.well-known/openid-configuration\",\n  \"authenticationModel\": \"oauth\",\n  \"catalogStatus\": \"incomplete\",\n  \"description\": \"Factory sign-in and OAuth 2.1 / OIDC authorization server, presented on auth.dalesackrider.com (login, /authorize, /token, /jwks, and discovery). The ALB sends that host to the Web Console, which proxies these paths to the Control Plane. factory.dalesackrider.com and auth.dalesackrider.com are the allowed login origins. factory-dashboard.dalesackrider.com remains FACTORY_LOGIN_BASE_URL until agent-factory #669.\",\n  \"notes\": {\n    \"verification\": \"HTTPS GET probes on 2026-12-04 (America/Phoenix): auth.dalesackrider.com/ returned 302 to /login; /login, /.well-known/openid-configuration, and /jwks returned 200. The running control-plane task keeps FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE empty.\"\n  },\n  \"_source\": \"catalog/engineering/listeners/listener-factory-control-plane-oidc.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
       "id": "01M8NH524D-EQ8E",
       "uid": "01M8NH524D-EQ8E",
       "name": "AWS Data Exports S3 prefix",
@@ -18054,6 +18550,106 @@ window.DRAFT_BROWSER_DATA = {
       "inboundRelationships": []
     },
     {
+      "id": "01M8ZY05PG-7GYJ",
+      "uid": "01M8ZY05PG-7GYJ",
+      "name": "garrison.dalesackrider.com web UI",
+      "aliases": [],
+      "type": "listener",
+      "typeLabel": "Listener",
+      "filterType": "listener",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Agent Garrison 3D UI on :3000. The factory-prod ALB host rule priority 20 sends garrison.dalesackrider.com here. The Web Console also proxies /garrison to garrison.factory.internal:3000.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "oauth",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "kind": "product_component",
+        "ref": "01M7GWXKXW-Z0Z4"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/listeners/listener-garrison-web-ui.yaml",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "HTTPS GET https://garrison.dalesackrider.com/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login. ECS service garrison is still factory-prod-garrison:45."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWXKXW-Z0Z4",
+          "path": "owner.ref"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PG-7GYJ\",\n  \"type\": \"listener\",\n  \"name\": \"garrison.dalesackrider.com web UI\",\n  \"owner\": {\n    \"kind\": \"product_component\",\n    \"ref\": \"01M7GWXKXW-Z0Z4\"\n  },\n  \"protocol\": \"HTTP\",\n  \"port\": 3000,\n  \"endpoint\": \"/\",\n  \"authenticationModel\": \"oauth\",\n  \"catalogStatus\": \"incomplete\",\n  \"description\": \"Agent Garrison 3D UI on :3000. The factory-prod ALB host rule priority 20 sends garrison.dalesackrider.com here. The Web Console also proxies /garrison to garrison.factory.internal:3000.\",\n  \"notes\": {\n    \"verification\": \"HTTPS GET https://garrison.dalesackrider.com/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login. ECS service garrison is still factory-prod-garrison:45.\"\n  },\n  \"_source\": \"catalog/engineering/listeners/listener-garrison-web-ui.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
       "id": "01M7QCY010-ZYH3",
       "uid": "01M7QCY010-ZYH3",
       "name": "Auth & Token Authority",
@@ -18066,7 +18662,7 @@ window.DRAFT_BROWSER_DATA = {
       "category": "",
       "deliveryModel": "",
       "domain": "",
-      "description": "Cryptographic identity and token package (@beercanlabs/factory-auth): verifies Cloudflare Access RS256 assertions against team certs/AUD, mints and validates scoped fk_ API keys, OAuth 2.1 fk_at_/fk_rt_ tokens, and short-lived HS256 FACTORY_RUN_TOKEN cartridge run tokens.",
+      "description": "Cryptographic identity and token package (@beercanlabs/factory-auth): presents the factory sign-in and OAuth 2.1 / OIDC authorization server on auth.dalesackrider.com (proxied through the Web Console), still verifies Cloudflare Access RS256 assertions where Access remains in front (garrison.dalesackrider.com and agent-factory.beercanlabs.com), and mints scoped fk_ API keys, OAuth 2.1 tokens, and short-lived FACTORY_RUN_TOKEN cartridge run tokens.",
       "version": "",
       "catalogStatus": "incomplete",
       "lifecycleStatus": "preferred",
@@ -18113,6 +18709,7 @@ window.DRAFT_BROWSER_DATA = {
       "internalComponents": [],
       "notes": {
         "source": "packages/auth in BeerCanLabs/agent-factory; bundled into control-plane and gatekeeper containers.",
+        "verification": "HTTPS GET probes on 2026-12-04 (America/Phoenix): auth.dalesackrider.com/login, /.well-known/openid-configuration, and /jwks returned 200. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running control-plane task.",
         "incomplete": "Component-level maturity requirement evidence is tracked at the SDP level (01M15NEKT7-S14J)."
       },
       "requirements": [],
@@ -18169,7 +18766,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7QCY010-ZYH3\",\n  \"type\": \"product_component\",\n  \"name\": \"Auth & Token Authority\",\n  \"aliases\": [\n    \"Agent Factory Auth & Token Authority\"\n  ],\n  \"description\": \"Cryptographic identity and token package (@beercanlabs/factory-auth): verifies Cloudflare Access RS256 assertions against team certs/AUD, mints and validates scoped fk_ API keys, OAuth 2.1 fk_at_/fk_rt_ tokens, and short-lived HS256 FACTORY_RUN_TOKEN cartridge run tokens.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"library\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"tags\": [\n    \"agent-factory\",\n    \"auth\",\n    \"oauth21\",\n    \"cloudflare-access\"\n  ],\n  \"notes\": {\n    \"source\": \"packages/auth in BeerCanLabs/agent-factory; bundled into control-plane and gatekeeper containers.\",\n    \"incomplete\": \"Component-level maturity requirement evidence is tracked at the SDP level (01M15NEKT7-S14J).\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-auth.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7QCY010-ZYH3\",\n  \"type\": \"product_component\",\n  \"name\": \"Auth & Token Authority\",\n  \"aliases\": [\n    \"Agent Factory Auth & Token Authority\"\n  ],\n  \"description\": \"Cryptographic identity and token package (@beercanlabs/factory-auth): presents the factory sign-in and OAuth 2.1 / OIDC authorization server on auth.dalesackrider.com (proxied through the Web Console), still verifies Cloudflare Access RS256 assertions where Access remains in front (garrison.dalesackrider.com and agent-factory.beercanlabs.com), and mints scoped fk_ API keys, OAuth 2.1 tokens, and short-lived FACTORY_RUN_TOKEN cartridge run tokens.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"library\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"tags\": [\n    \"agent-factory\",\n    \"auth\",\n    \"oauth21\",\n    \"cloudflare-access\"\n  ],\n  \"notes\": {\n    \"source\": \"packages/auth in BeerCanLabs/agent-factory; bundled into control-plane and gatekeeper containers.\",\n    \"verification\": \"HTTPS GET probes on 2026-12-04 (America/Phoenix): auth.dalesackrider.com/login, /.well-known/openid-configuration, and /jwks returned 200. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running control-plane task.\",\n    \"incomplete\": \"Component-level maturity requirement evidence is tracked at the SDP level (01M15NEKT7-S14J).\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-auth.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -18847,8 +19444,9 @@ window.DRAFT_BROWSER_DATA = {
     {
       "id": "01M7GWXKXW-VPCD",
       "uid": "01M7GWXKXW-VPCD",
-      "name": "Web Console",
+      "name": "Web Console (factory, auth, api)",
       "aliases": [
+        "Web Console",
         "Agent Factory Console"
       ],
       "type": "product_component",
@@ -18902,10 +19500,10 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).",
-        "deployment": "ECS service console on factory-prod: FARGATE, task definition factory-prod-console:161 (image factory-console:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 3000, internal health port 3001, no container secrets, assignPublicIp ENABLED. GARRISON_UPSTREAM=http://garrison.factory.internal:3000. ALB host rules (prio 10 and 12) send factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com here. HTTPS probes of those four hosts on 2026-11-29 returned 302 to /login (Cloudflare orange-cloud).",
-        "source": "packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 5573403.",
-        "incomplete": "Overworld, Web Chat, and Connect are not registered in FACTORY_HEADS and are not served by this image."
+        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).",
+        "deployment": "ECS service console on factory-prod: FARGATE, task definition factory-prod-console:165 (image factory-console:0198d34, registered 2026-11-30 1:24 PM America/Phoenix), 512 CPU/1024 MB, port 3000, internal health port 3001, no container secrets, assignPublicIp ENABLED. GARRISON_UPSTREAM=http://garrison.factory.internal:3000. ALB host rules priority 10 and 12 send factory-dashboard.dalesackrider.com (legacy alias), factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) here. HTTPS GET probes of those four hosts on 2026-12-04 (America/Phoenix) returned 302 to /login (Cloudflare orange-cloud).",
+        "source": "packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb).",
+        "incomplete": "The running console task has no FACTORY_HEADS environment variable. Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head in this check. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found."
       },
       "requirements": [],
       "implementations": [],
@@ -18913,7 +19511,17 @@ window.DRAFT_BROWSER_DATA = {
       "inherits": "",
       "scalingUnits": [],
       "networkZones": [],
-      "ownedListeners": [],
+      "ownedListeners": [
+        {
+          "uid": "01M8ZY05PG-PPFZ",
+          "name": "factory, auth, api, and legacy factory-dashboard front door",
+          "protocol": "HTTP",
+          "port": 3000,
+          "endpoint": "/",
+          "authenticationModel": "oauth",
+          "catalogStatus": "incomplete"
+        }
+      ],
       "sdpConnections": [],
       "serviceGroups": [],
       "groupExposure": [],
@@ -18949,8 +19557,24 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
+          "source": "01M8ZY05PG-PPFZ",
+          "path": "owner.ref"
+        },
+        {
           "source": "01M15NEKT7-S14J",
           "path": "serviceGroups[2].deployableObjects[0].ref"
+        },
+        {
+          "source": "01M8ZY05PH-M0NW",
+          "path": "target"
+        },
+        {
+          "source": "01M8ZY05PH-7C3Q",
+          "path": "target"
+        },
+        {
+          "source": "01M8ZY05PH-GS69",
+          "path": "target"
         },
         {
           "source": "01M7KQAQCD-3CBS",
@@ -18965,7 +19589,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-VPCD\",\n  \"type\": \"product_component\",\n  \"name\": \"Web Console\",\n  \"aliases\": [\n    \"Agent Factory Console\"\n  ],\n  \"description\": \"First-party factory web shell (@beercanlabs/factory-console 0.2.0) on :3000. It serves the operations Console, proxies /garrison to Agent Garrison, and transparently proxies /api/v1, /login, OAuth 2.1 Authorization Server endpoints, and MCP surfaces to the Control Plane, forwarding the browser Host as x-forwarded-host so sign-in can finish on the host it started on.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"dashboard\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Factory web shell\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Public HTTP surface on :3000 for the Console SPA and first-party head switcher (Console and Garrison). Also presents proxied Control Plane /api/v1, /login, OAuth, and MCP paths, and a /garrison HTTP/WebSocket proxy to GARRISON_UPSTREAM. Unauthenticated HTML navigations go to /login. An internal liveness listener on FACTORY_CONSOLE_INTERNAL_HEALTH_PORT (3001) answers GET /healthz only.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).\",\n    \"deployment\": \"ECS service console on factory-prod: FARGATE, task definition factory-prod-console:161 (image factory-console:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 3000, internal health port 3001, no container secrets, assignPublicIp ENABLED. GARRISON_UPSTREAM=http://garrison.factory.internal:3000. ALB host rules (prio 10 and 12) send factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com here. HTTPS probes of those four hosts on 2026-11-29 returned 302 to /login (Cloudflare orange-cloud).\",\n    \"source\": \"packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 5573403.\",\n    \"incomplete\": \"Overworld, Web Chat, and Connect are not registered in FACTORY_HEADS and are not served by this image.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-console.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-VPCD\",\n  \"type\": \"product_component\",\n  \"name\": \"Web Console (factory, auth, api)\",\n  \"aliases\": [\n    \"Web Console\",\n    \"Agent Factory Console\"\n  ],\n  \"description\": \"First-party factory web shell (@beercanlabs/factory-console 0.2.0) on :3000. It serves the operations Console, proxies /garrison to Agent Garrison, and transparently proxies /api/v1, /login, OAuth 2.1 Authorization Server endpoints, and MCP surfaces to the Control Plane, forwarding the browser Host as x-forwarded-host so sign-in can finish on the host it started on.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"dashboard\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Factory web shell\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Public HTTP surface on :3000 for the Console SPA and first-party head switcher (Console and Garrison). Also presents proxied Control Plane /api/v1, /login, OAuth, and MCP paths, and a /garrison HTTP/WebSocket proxy to GARRISON_UPSTREAM. Unauthenticated HTML navigations go to /login. An internal liveness listener on FACTORY_CONSOLE_INTERNAL_HEALTH_PORT (3001) answers GET /healthz only.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).\",\n    \"deployment\": \"ECS service console on factory-prod: FARGATE, task definition factory-prod-console:165 (image factory-console:0198d34, registered 2026-11-30 1:24 PM America/Phoenix), 512 CPU/1024 MB, port 3000, internal health port 3001, no container secrets, assignPublicIp ENABLED. GARRISON_UPSTREAM=http://garrison.factory.internal:3000. ALB host rules priority 10 and 12 send factory-dashboard.dalesackrider.com (legacy alias), factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) here. HTTPS GET probes of those four hosts on 2026-12-04 (America/Phoenix) returned 302 to /login (Cloudflare orange-cloud).\",\n    \"source\": \"packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb).\",\n    \"incomplete\": \"The running console task has no FACTORY_HEADS environment variable. Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head in this check. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-console.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -18980,7 +19604,7 @@ window.DRAFT_BROWSER_DATA = {
         },
         {
           "uid": "K3K6BX46KE-5MV9",
-          "name": "Web Console \u2192 AWS ECS Fargate Runtime - factory-prod",
+          "name": "Web Console (factory, auth, api) \u2192 AWS ECS Fargate Runtime - factory-prod",
           "label": "runs on",
           "technology": "",
           "direction": "",
@@ -18991,16 +19615,52 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "inboundRelationships": [
         {
+          "uid": "01M8ZY05PH-M0NW",
+          "name": "AWS ALB factory-prod \u2192 Web Console (api.dalesackrider.com)",
+          "label": "routes api.dalesackrider.com (API and MCP neck) to",
+          "technology": "HTTPS :443 \u2192 HTTP :3000",
+          "direction": "synchronous",
+          "targetUid": "01M7GWXKXW-VPCD",
+          "targetName": "Web Console (factory, auth, api)",
+          "capabilities": [],
+          "sourceUid": "01M7GWTG2T-M2Q0",
+          "sourceName": "ALB factory-prod (auth, api, factory)"
+        },
+        {
+          "uid": "01M8ZY05PH-7C3Q",
+          "name": "AWS ALB factory-prod \u2192 Web Console (auth.dalesackrider.com)",
+          "label": "routes auth.dalesackrider.com (login and OIDC) to",
+          "technology": "HTTPS :443 \u2192 HTTP :3000",
+          "direction": "synchronous",
+          "targetUid": "01M7GWXKXW-VPCD",
+          "targetName": "Web Console (factory, auth, api)",
+          "capabilities": [],
+          "sourceUid": "01M7GWTG2T-M2Q0",
+          "sourceName": "ALB factory-prod (auth, api, factory)"
+        },
+        {
+          "uid": "01M8ZY05PH-GS69",
+          "name": "AWS ALB factory-prod \u2192 Web Console (factory.dalesackrider.com)",
+          "label": "routes factory.dalesackrider.com to",
+          "technology": "HTTPS :443 \u2192 HTTP :3000",
+          "direction": "synchronous",
+          "targetUid": "01M7GWXKXW-VPCD",
+          "targetName": "Web Console (factory, auth, api)",
+          "capabilities": [],
+          "sourceUid": "01M7GWTG2T-M2Q0",
+          "sourceName": "ALB factory-prod (auth, api, factory)"
+        },
+        {
           "uid": "01M7KQAQCD-3CBS",
-          "name": "AWS ALB factory-prod \u2192 Web Console",
+          "name": "AWS ALB factory-prod \u2192 Web Console (factory-dashboard.dalesackrider.com, legacy alias)",
           "label": "routes ingress to",
           "technology": "HTTPS :443 \u2192 HTTP :3000",
           "direction": "synchronous",
           "targetUid": "01M7GWXKXW-VPCD",
-          "targetName": "Web Console",
+          "targetName": "Web Console (factory, auth, api)",
           "capabilities": [],
           "sourceUid": "01M7GWTG2T-M2Q0",
-          "sourceName": "AWS Application Load Balancer - factory-prod"
+          "sourceName": "ALB factory-prod (auth, api, factory)"
         }
       ]
     },
@@ -19065,10 +19725,10 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix).",
-        "deployment": "ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:238 (image factory-control-plane:5573403, registered 2026-11-29 18:41 MST), 1024 CPU/2048 MB, ports 8088 and 8089, assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB. Registered in Cloud Map factory.internal as control-plane.factory.internal:8088.",
-        "login": "FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com; FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com; FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the 5573403 image. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty; Access team domain is beercanlabs.cloudflareaccess.com.",
-        "source": "packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory. Live task image 5573403 at the 2026-11-29 check; repo HEAD 2db231b (canonical user sessions, #740/#742) is not the running image."
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, 2026-11-29, and 2026-12-04 (America/Phoenix).",
+        "deployment": "ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:243 (image factory-control-plane:0198d34, registered 2026-11-30 3:28 PM America/Phoenix), 1024 CPU/2048 MB, ports 8088 and 8089, assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB (including agent-factory.beercanlabs.com). Registered in Cloud Map as control-plane.factory.internal:8088.",
+        "login": "FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com; FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com; FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. The same values are set on the running :243 task. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty. Sign-in for the factory, auth, api, and factory-dashboard hosts is the factory /login path, not Cloudflare Access.",
+        "source": "packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory. Live task image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb) at the 2026-12-04 check. agent-factory main is ahead at ae514b532876 and is not the running image."
       },
       "requirements": [],
       "implementations": [],
@@ -19076,7 +19736,35 @@ window.DRAFT_BROWSER_DATA = {
       "inherits": "",
       "scalingUnits": [],
       "networkZones": [],
-      "ownedListeners": [],
+      "ownedListeners": [
+        {
+          "uid": "01M8ZY05PG-ZB4N",
+          "name": "Principal and cartridge MCP",
+          "protocol": "HTTP",
+          "port": 8088,
+          "endpoint": "/mcp",
+          "authenticationModel": "oauth",
+          "catalogStatus": "incomplete"
+        },
+        {
+          "uid": "01M8ZY05PG-VS64",
+          "name": "auth.dalesackrider.com login and OIDC",
+          "protocol": "REST",
+          "port": 8088,
+          "endpoint": "/.well-known/openid-configuration",
+          "authenticationModel": "oauth",
+          "catalogStatus": "incomplete"
+        },
+        {
+          "uid": "01M8ZY05PG-8EA7",
+          "name": "Headless Neck REST /api/v1",
+          "protocol": "REST",
+          "port": 8088,
+          "endpoint": "/api/v1",
+          "authenticationModel": "oauth",
+          "catalogStatus": "incomplete"
+        }
+      ],
       "sdpConnections": [],
       "serviceGroups": [],
       "groupExposure": [],
@@ -19111,6 +19799,18 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "referencedBy": [
+        {
+          "source": "01M8ZY05PG-8EA7",
+          "path": "owner.ref"
+        },
+        {
+          "source": "01M8ZY05PG-ZB4N",
+          "path": "owner.ref"
+        },
+        {
+          "source": "01M8ZY05PG-VS64",
+          "path": "owner.ref"
+        },
         {
           "source": "01M7KQAQCD-01CD",
           "path": "runtimeSpec.dependencies[1].ref"
@@ -19220,7 +19920,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-EJWB\",\n  \"type\": \"product_component\",\n  \"name\": \"Control Plane\",\n  \"aliases\": [\n    \"Agent Factory Control Plane\"\n  ],\n  \"description\": \"Factory Headless Neck and kernel mailbox (:8088/:8089): exposes typed REST (/api/v1/*), Principal/Agent/Run MCP (/mcp*), and an embedded OAuth 2.1 Authorization Server (PKCE, RFC 9728 PRM, consent screen, fk_at_/fk_rt_ tokens), while hosting the deterministic Cast services (Keymaster, Property Manager, Auditor/Ledger, Accountant/Budget, Bouncer, Timekeeper, Registrar, Inspector, Secrets-Bind) to wake disposable ECS agent tasks and append the single-writer hash-chained ledger.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"control-plane\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\",\n    \"kernel\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Headless Neck REST & OpenAPI 3.1\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/*\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Typed fleet, agent, run, skill, budget, approval, model, and Overworld topology (GET /api/v1/topology) operations defined by @beercanlabs/factory-contract and consumed by Console, CLI, and Garrison.\"\n    },\n    {\n      \"name\": \"Principal & Cartridge MCP Surface\",\n      \"protocol\": \"other\",\n      \"path\": \"/mcp and /mcp/run\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Streamable HTTP Model Context Protocol endpoints exposing curated domain toolsets to operators/IDEs (/mcp) and active agent runs (/mcp/run).\"\n    },\n    {\n      \"name\": \"Embedded OAuth 2.1 Authorization Server\",\n      \"protocol\": \"REST\",\n      \"path\": \"/.well-known/oauth-*, /authorize, /token, /register\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"RFC 9728 Protected Resource Metadata, dynamic client registration, PKCE authorization, and refresh rotation for external MCP clients.\"\n    },\n    {\n      \"name\": \"Inbound Webhook Receiver\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/hooks/*\",\n      \"authenticationModel\": \"api-key\",\n      \"description\": \"Signature-verified webhook ingress (including GitHub App fleet events) triggering agent wakes.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix).\",\n    \"deployment\": \"ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:238 (image factory-control-plane:5573403, registered 2026-11-29 18:41 MST), 1024 CPU/2048 MB, ports 8088 and 8089, assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB. Registered in Cloud Map factory.internal as control-plane.factory.internal:8088.\",\n    \"login\": \"FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com; FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com; FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the 5573403 image. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty; Access team domain is beercanlabs.cloudflareaccess.com.\",\n    \"source\": \"packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory. Live task image 5573403 at the 2026-11-29 check; repo HEAD 2db231b (canonical user sessions, #740/#742) is not the running image.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-control-plane.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-EJWB\",\n  \"type\": \"product_component\",\n  \"name\": \"Control Plane\",\n  \"aliases\": [\n    \"Agent Factory Control Plane\"\n  ],\n  \"description\": \"Factory Headless Neck and kernel mailbox (:8088/:8089): exposes typed REST (/api/v1/*), Principal/Agent/Run MCP (/mcp*), and an embedded OAuth 2.1 Authorization Server (PKCE, RFC 9728 PRM, consent screen, fk_at_/fk_rt_ tokens), while hosting the deterministic Cast services (Keymaster, Property Manager, Auditor/Ledger, Accountant/Budget, Bouncer, Timekeeper, Registrar, Inspector, Secrets-Bind) to wake disposable ECS agent tasks and append the single-writer hash-chained ledger.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"control-plane\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\",\n    \"kernel\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Headless Neck REST & OpenAPI 3.1\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/*\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Typed fleet, agent, run, skill, budget, approval, model, and Overworld topology (GET /api/v1/topology) operations defined by @beercanlabs/factory-contract and consumed by Console, CLI, and Garrison.\"\n    },\n    {\n      \"name\": \"Principal & Cartridge MCP Surface\",\n      \"protocol\": \"other\",\n      \"path\": \"/mcp and /mcp/run\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Streamable HTTP Model Context Protocol endpoints exposing curated domain toolsets to operators/IDEs (/mcp) and active agent runs (/mcp/run).\"\n    },\n    {\n      \"name\": \"Embedded OAuth 2.1 Authorization Server\",\n      \"protocol\": \"REST\",\n      \"path\": \"/.well-known/oauth-*, /authorize, /token, /register\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"RFC 9728 Protected Resource Metadata, dynamic client registration, PKCE authorization, and refresh rotation for external MCP clients.\"\n    },\n    {\n      \"name\": \"Inbound Webhook Receiver\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/hooks/*\",\n      \"authenticationModel\": \"api-key\",\n      \"description\": \"Signature-verified webhook ingress (including GitHub App fleet events) triggering agent wakes.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, 2026-11-29, and 2026-12-04 (America/Phoenix).\",\n    \"deployment\": \"ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:243 (image factory-control-plane:0198d34, registered 2026-11-30 3:28 PM America/Phoenix), 1024 CPU/2048 MB, ports 8088 and 8089, assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB (including agent-factory.beercanlabs.com). Registered in Cloud Map as control-plane.factory.internal:8088.\",\n    \"login\": \"FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com; FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com; FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. The same values are set on the running :243 task. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty. Sign-in for the factory, auth, api, and factory-dashboard hosts is the factory /login path, not Cloudflare Access.\",\n    \"source\": \"packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory. Live task image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb) at the 2026-12-04 check. agent-factory main is ahead at ae514b532876 and is not the running image.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-control-plane.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -19369,15 +20069,15 @@ window.DRAFT_BROWSER_DATA = {
         },
         {
           "uid": "01M7KQAQCD-9JK7",
-          "name": "AWS ALB factory-prod \u2192 Control Plane",
-          "label": "routes ingress to",
+          "name": "AWS ALB factory-prod \u2192 Control Plane (default host, including agent-factory.beercanlabs.com)",
+          "label": "routes the default host to",
           "technology": "HTTPS :443 \u2192 HTTP :8088 (health :8089)",
           "direction": "synchronous",
           "targetUid": "01M7GWXKXW-EJWB",
           "targetName": "Control Plane",
           "capabilities": [],
           "sourceUid": "01M7GWTG2T-M2Q0",
-          "sourceName": "AWS Application Load Balancer - factory-prod"
+          "sourceName": "ALB factory-prod (auth, api, factory)"
         },
         {
           "uid": "01M7KQAQCD-GQNC",
@@ -19389,7 +20089,7 @@ window.DRAFT_BROWSER_DATA = {
           "targetName": "Control Plane",
           "capabilities": [],
           "sourceUid": "01M7GWXKXW-VPCD",
-          "sourceName": "Web Console"
+          "sourceName": "Web Console (factory, auth, api)"
         },
         {
           "uid": "01M7QAES9Q-RQK5",
@@ -19721,10 +20421,10 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-11-18 and was not re-read on 2026-11-29.",
-        "deployment": "ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:153 (image factory-gatekeeper-egress:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.",
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, 2026-11-29, and 2026-12-04 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-12-04.",
+        "deployment": "ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:158 (image factory-gatekeeper-egress:0198d34, registered 2026-11-30 3:28 PM America/Phoenix), 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal. The running task sets FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com.",
         "routes": "Configured in submind-aws config/deploy.env: models (AWS Bedrock Converse), anthropic, openai, xai, closing-climb (https://cc.dalesackrider.com), cloudflare (https://api.cloudflare.com/client/v4), print (https://print.dalesackrider.com -> 01M7GTBMQS-YYDW), and tavily (https://api.tavily.com), plus Keymaster-backed OAuth/GitHub App token injection.",
-        "source": "packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory.",
+        "source": "packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory; image tag 0198d34.",
         "incomplete": "Per-agent runtime route/model policy bindings are live control-plane data and were not read."
       },
       "requirements": [],
@@ -19821,7 +20521,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-BPBV\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Egress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Egress\"\n  ],\n  \"description\": \"Outbound zero-trust gatekeeper and Executive enforcement proxy (:8081) for agent tasks: evaluates policy, kill-switch, Accountant budgets, and Bouncer holds before translating factory model calls to AWS Bedrock Converse or injecting upstream credentials (LLM APIs, Keymaster-managed OAuth / GitHub App tokens, and adopter-configured HTTP routes) so agent containers hold only their short-lived run token.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"executive\",\n    \"egress\",\n    \"secrets-injection\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Gatekeeper Egress\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"other\",\n      \"description\": \"Internal mailbox listener on :8081 (Cloud Map gatekeeper-egress.factory.internal) for run-token authenticated egress, credential injection, and model/MCP proxy metering.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-11-18 and was not re-read on 2026-11-29.\",\n    \"deployment\": \"ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:153 (image factory-gatekeeper-egress:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.\",\n    \"routes\": \"Configured in submind-aws config/deploy.env: models (AWS Bedrock Converse), anthropic, openai, xai, closing-climb (https://cc.dalesackrider.com), cloudflare (https://api.cloudflare.com/client/v4), print (https://print.dalesackrider.com -> 01M7GTBMQS-YYDW), and tavily (https://api.tavily.com), plus Keymaster-backed OAuth/GitHub App token injection.\",\n    \"source\": \"packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory.\",\n    \"incomplete\": \"Per-agent runtime route/model policy bindings are live control-plane data and were not read.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-egress.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-BPBV\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Egress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Egress\"\n  ],\n  \"description\": \"Outbound zero-trust gatekeeper and Executive enforcement proxy (:8081) for agent tasks: evaluates policy, kill-switch, Accountant budgets, and Bouncer holds before translating factory model calls to AWS Bedrock Converse or injecting upstream credentials (LLM APIs, Keymaster-managed OAuth / GitHub App tokens, and adopter-configured HTTP routes) so agent containers hold only their short-lived run token.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"executive\",\n    \"egress\",\n    \"secrets-injection\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Gatekeeper Egress\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"other\",\n      \"description\": \"Internal mailbox listener on :8081 (Cloud Map gatekeeper-egress.factory.internal) for run-token authenticated egress, credential injection, and model/MCP proxy metering.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, 2026-11-29, and 2026-12-04 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-12-04.\",\n    \"deployment\": \"ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:158 (image factory-gatekeeper-egress:0198d34, registered 2026-11-30 3:28 PM America/Phoenix), 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal. The running task sets FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com.\",\n    \"routes\": \"Configured in submind-aws config/deploy.env: models (AWS Bedrock Converse), anthropic, openai, xai, closing-climb (https://cc.dalesackrider.com), cloudflare (https://api.cloudflare.com/client/v4), print (https://print.dalesackrider.com -> 01M7GTBMQS-YYDW), and tavily (https://api.tavily.com), plus Keymaster-backed OAuth/GitHub App token injection.\",\n    \"source\": \"packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory; image tag 0198d34.\",\n    \"incomplete\": \"Per-agent runtime route/model policy bindings are live control-plane data and were not read.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-egress.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -20013,9 +20713,9 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).",
-        "deployment": "ECS service gatekeeper-ingress on factory-prod: FARGATE, task definition factory-prod-gatekeeper-ingress:151 (image factory-gatekeeper-ingress:5573403, registered 2026-11-29 18:41 MST), 256 CPU/512 MB, port 8090, 2 Secrets Manager references, no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.",
-        "source": "packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 5573403. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1."
+        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).",
+        "deployment": "ECS service gatekeeper-ingress on factory-prod: FARGATE, task definition factory-prod-gatekeeper-ingress:155 (image factory-gatekeeper-ingress:0198d34, registered 2026-11-30 1:24 PM America/Phoenix), 256 CPU/512 MB, port 8090, Secrets Manager references including the Buzz invite, no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal. The running task sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com.",
+        "source": "packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 0198d34. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1."
       },
       "requirements": [],
       "implementations": [],
@@ -20067,6 +20767,10 @@ window.DRAFT_BROWSER_DATA = {
           "path": "target"
         },
         {
+          "source": "01M8ZY05PJ-Y0RP",
+          "path": "source"
+        },
+        {
           "source": "01M7KQAQCD-PND8",
           "path": "source"
         },
@@ -20079,9 +20783,19 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-7W49\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Ingress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Ingress\"\n  ],\n  \"description\": \"Holds agent Discord presence and forwards inbound events to the control plane, so agent containers never hold the bot tokens.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"ingress\",\n    \"discord\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Gatekeeper Ingress\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"other\",\n      \"description\": \"Internal mailbox listener on :8090 (Cloud Map gatekeeper-ingress.factory.internal), holding Discord Gateway presence and forwarding inbound events to the Control Plane.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).\",\n    \"deployment\": \"ECS service gatekeeper-ingress on factory-prod: FARGATE, task definition factory-prod-gatekeeper-ingress:151 (image factory-gatekeeper-ingress:5573403, registered 2026-11-29 18:41 MST), 256 CPU/512 MB, port 8090, 2 Secrets Manager references, no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.\",\n    \"source\": \"packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 5573403. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-ingress.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-7W49\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Ingress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Ingress\"\n  ],\n  \"description\": \"Holds agent Discord presence and forwards inbound events to the control plane, so agent containers never hold the bot tokens.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"ingress\",\n    \"discord\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Gatekeeper Ingress\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"other\",\n      \"description\": \"Internal mailbox listener on :8090 (Cloud Map gatekeeper-ingress.factory.internal), holding Discord Gateway presence and forwarding inbound events to the Control Plane.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).\",\n    \"deployment\": \"ECS service gatekeeper-ingress on factory-prod: FARGATE, task definition factory-prod-gatekeeper-ingress:155 (image factory-gatekeeper-ingress:0198d34, registered 2026-11-30 1:24 PM America/Phoenix), 256 CPU/512 MB, port 8090, Secrets Manager references including the Buzz invite, no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal. The running task sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com.\",\n    \"source\": \"packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 0198d34. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-ingress.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
+        {
+          "uid": "01M8ZY05PJ-Y0RP",
+          "name": "Gatekeeper Ingress \u2192 Buzz group-chat relay",
+          "label": "connects to",
+          "technology": "WebSocket over TLS (wss://buzz.dalesackrider.com)",
+          "direction": "event",
+          "targetUid": "01M8ZY05PK-YSRA",
+          "targetName": "Buzz group-chat relay (buzz.dalesackrider.com)",
+          "capabilities": []
+        },
         {
           "uid": "01M7KQAQCD-PND8",
           "name": "Gatekeeper Ingress \u2192 Discord Bot API & Gateway (Gateway WebSocket)",
@@ -21887,8 +22601,8 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18 and re-verified on 2026-11-29 (America/Phoenix). Image digest pinning was last confirmed in submind-aws config/deploy.env (commit 9bd2499) on 2026-11-18 and was not re-read on 2026-11-29.",
-        "deployment": "ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45 (still current on 2026-11-29; last registered 2026-11-16 13:33 MST), 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, assignPublicIp ENABLED, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (prio 20). HTTPS probe on 2026-11-29 returned 302 to the beercanlabs Cloudflare Access team login. Also reachable through the Web Console /garrison proxy.",
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18, 2026-11-29, and 2026-12-04 (America/Phoenix). Image digest pinning was last confirmed in submind-aws config/deploy.env on 2026-11-18 and was not re-read on 2026-12-04.",
+        "deployment": "ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45 (still current on 2026-12-04; last registered 2026-11-16 1:33 PM America/Phoenix), 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, assignPublicIp ENABLED, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (priority 20). HTTPS GET on 2026-12-04 returned 302 to the beercanlabs Cloudflare Access login. Also reachable through the Web Console /garrison proxy.",
         "source": "apps/{garrison-server,garrison-web} and packages/garrison-schema in BeerCanLabs/agent-garrison (pinned by SHA-256 image digest in submind-aws config/deploy.env).",
         "incomplete": "Component-level maturity and security requirement evidence is not yet recorded on this object."
       },
@@ -21898,7 +22612,17 @@ window.DRAFT_BROWSER_DATA = {
       "inherits": "",
       "scalingUnits": [],
       "networkZones": [],
-      "ownedListeners": [],
+      "ownedListeners": [
+        {
+          "uid": "01M8ZY05PG-7GYJ",
+          "name": "garrison.dalesackrider.com web UI",
+          "protocol": "HTTP",
+          "port": 3000,
+          "endpoint": "/",
+          "authenticationModel": "oauth",
+          "catalogStatus": "incomplete"
+        }
+      ],
       "sdpConnections": [],
       "serviceGroups": [],
       "groupExposure": [],
@@ -21934,6 +22658,10 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
+          "source": "01M8ZY05PG-7GYJ",
+          "path": "owner.ref"
+        },
+        {
           "source": "01M7QAES9Q-DEND",
           "path": "target"
         },
@@ -21946,7 +22674,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-Z0Z4\",\n  \"type\": \"product_component\",\n  \"name\": \"Agent Garrison\",\n  \"description\": \"3D command-and-control web client (:3000) for the Agent Factory fleet. A hot-swappable head consuming the Control Plane Headless Neck, not part of the kernel.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-garrison\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"tags\": [\n    \"agent-factory\",\n    \"garrison\",\n    \"client\",\n    \"hot-swappable-head\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"interfaces\": [\n    {\n      \"name\": \"Garrison 3D web UI\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"3D command-and-control UI on :3000, reached at garrison.dalesackrider.com (Cloudflare Access) and via the Console /garrison proxy (GARRISON_UPSTREAM=http://garrison.factory.internal:3000).\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18 and re-verified on 2026-11-29 (America/Phoenix). Image digest pinning was last confirmed in submind-aws config/deploy.env (commit 9bd2499) on 2026-11-18 and was not re-read on 2026-11-29.\",\n    \"deployment\": \"ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45 (still current on 2026-11-29; last registered 2026-11-16 13:33 MST), 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, assignPublicIp ENABLED, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (prio 20). HTTPS probe on 2026-11-29 returned 302 to the beercanlabs Cloudflare Access team login. Also reachable through the Web Console /garrison proxy.\",\n    \"source\": \"apps/{garrison-server,garrison-web} and packages/garrison-schema in BeerCanLabs/agent-garrison (pinned by SHA-256 image digest in submind-aws config/deploy.env).\",\n    \"incomplete\": \"Component-level maturity and security requirement evidence is not yet recorded on this object.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-garrison.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-Z0Z4\",\n  \"type\": \"product_component\",\n  \"name\": \"Agent Garrison\",\n  \"description\": \"3D command-and-control web client (:3000) for the Agent Factory fleet. A hot-swappable head consuming the Control Plane Headless Neck, not part of the kernel.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-garrison\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"tags\": [\n    \"agent-factory\",\n    \"garrison\",\n    \"client\",\n    \"hot-swappable-head\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"interfaces\": [\n    {\n      \"name\": \"Garrison 3D web UI\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"3D command-and-control UI on :3000, reached at garrison.dalesackrider.com (Cloudflare Access) and via the Console /garrison proxy (GARRISON_UPSTREAM=http://garrison.factory.internal:3000).\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18, 2026-11-29, and 2026-12-04 (America/Phoenix). Image digest pinning was last confirmed in submind-aws config/deploy.env on 2026-11-18 and was not re-read on 2026-12-04.\",\n    \"deployment\": \"ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45 (still current on 2026-12-04; last registered 2026-11-16 1:33 PM America/Phoenix), 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, assignPublicIp ENABLED, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (priority 20). HTTPS GET on 2026-12-04 returned 302 to the beercanlabs Cloudflare Access login. Also reachable through the Web Console /garrison proxy.\",\n    \"source\": \"apps/{garrison-server,garrison-web} and packages/garrison-schema in BeerCanLabs/agent-garrison (pinned by SHA-256 image digest in submind-aws config/deploy.env).\",\n    \"incomplete\": \"Component-level maturity and security requirement evidence is not yet recorded on this object.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-garrison.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -21973,15 +22701,15 @@ window.DRAFT_BROWSER_DATA = {
       "inboundRelationships": [
         {
           "uid": "01M7QAES9Q-DEND",
-          "name": "AWS ALB factory-prod \u2192 Agent Garrison",
-          "label": "routes ingress to",
+          "name": "AWS ALB factory-prod \u2192 Agent Garrison (garrison.dalesackrider.com)",
+          "label": "routes garrison.dalesackrider.com to",
           "technology": "HTTPS :443 \u2192 HTTP :3000",
           "direction": "synchronous",
           "targetUid": "01M7GWXKXW-Z0Z4",
           "targetName": "Agent Garrison",
           "capabilities": [],
           "sourceUid": "01M7GWTG2T-M2Q0",
-          "sourceName": "AWS Application Load Balancer - factory-prod"
+          "sourceName": "ALB factory-prod (auth, api, factory)"
         }
       ]
     },
@@ -22044,7 +22772,7 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "deployment": "Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J, last re-verified 2026-11-29 (America/Phoenix) against running images tagged 5573403. The repository .draft/sdp.yaml is the cloud-agnostic kernel pattern and should not be copied as the drafting-table SDP. Overworld (01M8NH524D-ZM6Y) exists in the repo but is not a served production head."
+        "deployment": "Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J, last re-verified 2026-12-04 (America/Phoenix) against running images tagged 0198d34 (control-plane:243, console:165, gatekeeper-egress:158, gatekeeper-ingress:155). The public front door is factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com, with factory-dashboard.dalesackrider.com as a legacy alias. The repository .draft/sdp.yaml is the cloud-agnostic kernel pattern and should not be copied as the drafting-table SDP. Overworld (01M8NH524D-ZM6Y) exists in the repo but was not confirmed as a served production head (the running console task has no FACTORY_HEADS)."
       },
       "requirements": [],
       "implementations": [],
@@ -22082,7 +22810,7 @@ window.DRAFT_BROWSER_DATA = {
       "hasRiskRef": false,
       "outboundRefs": [],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M1N137Q5-AFAC\",\n  \"type\": \"product_registration\",\n  \"name\": \"BeerCanLabs Agent Factory\",\n  \"description\": \"Central product registration for the BeerCanLabs Agent Factory headless autonomous agent hosting platform (Headless Neck REST/MCP + OAuth 2.1 AS, Hot-Swappable Heads, 10 Cast kernel services, Dual-Mode Cartridge & Shared Runtime hosting, and Zero-Trust Gatekeeper perimeter).\",\n  \"version\": \"2.0.0\",\n  \"catalogStatus\": \"complete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"tags\": [\n    \"agent-factory\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"repository\": {\n    \"provider\": \"github\",\n    \"owner\": \"BeerCanLabs\",\n    \"name\": \"agent-factory\",\n    \"url\": \"https://github.com/BeerCanLabs/agent-factory\",\n    \"defaultBranch\": \"main\"\n  },\n  \"sdpManifest\": {\n    \"mode\": \"git\",\n    \"path\": \".draft/sdp.yaml\",\n    \"branch\": \"main\"\n  },\n  \"notes\": {\n    \"deployment\": \"Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J, last re-verified 2026-11-29 (America/Phoenix) against running images tagged 5573403. The repository .draft/sdp.yaml is the cloud-agnostic kernel pattern and should not be copied as the drafting-table SDP. Overworld (01M8NH524D-ZM6Y) exists in the repo but is not a served production head.\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-agent-factory.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M1N137Q5-AFAC\",\n  \"type\": \"product_registration\",\n  \"name\": \"BeerCanLabs Agent Factory\",\n  \"description\": \"Central product registration for the BeerCanLabs Agent Factory headless autonomous agent hosting platform (Headless Neck REST/MCP + OAuth 2.1 AS, Hot-Swappable Heads, 10 Cast kernel services, Dual-Mode Cartridge & Shared Runtime hosting, and Zero-Trust Gatekeeper perimeter).\",\n  \"version\": \"2.0.0\",\n  \"catalogStatus\": \"complete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"tags\": [\n    \"agent-factory\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"repository\": {\n    \"provider\": \"github\",\n    \"owner\": \"BeerCanLabs\",\n    \"name\": \"agent-factory\",\n    \"url\": \"https://github.com/BeerCanLabs/agent-factory\",\n    \"defaultBranch\": \"main\"\n  },\n  \"sdpManifest\": {\n    \"mode\": \"git\",\n    \"path\": \".draft/sdp.yaml\",\n    \"branch\": \"main\"\n  },\n  \"notes\": {\n    \"deployment\": \"Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J, last re-verified 2026-12-04 (America/Phoenix) against running images tagged 0198d34 (control-plane:243, console:165, gatekeeper-egress:158, gatekeeper-ingress:155). The public front door is factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com, with factory-dashboard.dalesackrider.com as a legacy alias. The repository .draft/sdp.yaml is the cloud-agnostic kernel pattern and should not be copied as the drafting-table SDP. Overworld (01M8NH524D-ZM6Y) exists in the repo but was not confirmed as a served production head (the running console task has no FACTORY_HEADS).\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-agent-factory.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -22477,6 +23205,107 @@ window.DRAFT_BROWSER_DATA = {
       "inboundRelationships": []
     },
     {
+      "id": "01M8ZY05PH-BS0Q",
+      "uid": "01M8ZY05PH-BS0Q",
+      "name": "dalesackrider.com Knowledge Base",
+      "aliases": [],
+      "type": "product_registration",
+      "typeLabel": "Product Registration",
+      "filterType": "product_registration",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Deployment-specific knowledge base for Dale Sackrider's Agent Factory landing zone (named agents, hosts, and personal setup), served at knowledge.dalesackrider.com. This is not BeerCanLabs company knowledge; that lives at knowledge.beercanlabs.ai.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/product-registrations/product-reg-dalesackrider-knowledge.yaml",
+      "tags": [
+        "knowledge",
+        "static-site",
+        "cloudflare-pages",
+        "dalesackrider"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "sdpStatus": "No .draft/sdp.yaml in the dalesackrider/ bundle. An SDP is needed before this registration can be complete.",
+        "deployment": "The dalesackrider/ folder in BeerCanLabs/knowledge deploys to Cloudflare Pages project dalesackrider-knowledge via CodeBuild project knowledge-ci (buildspec.yml). Sign-in is an OAuth public client of auth.dalesackrider.com (documented in dalesackrider/deployment/hosts-and-auth.md). HTTPS GET on 2026-12-04 (America/Phoenix) returned 302 to https://auth.dalesackrider.com/authorize."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PH-BS0Q\",\n  \"type\": \"product_registration\",\n  \"name\": \"dalesackrider.com Knowledge Base\",\n  \"description\": \"Deployment-specific knowledge base for Dale Sackrider's Agent Factory landing zone (named agents, hosts, and personal setup), served at knowledge.dalesackrider.com. This is not BeerCanLabs company knowledge; that lives at knowledge.beercanlabs.ai.\",\n  \"catalogStatus\": \"incomplete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"knowledge\",\n    \"static-site\",\n    \"cloudflare-pages\",\n    \"dalesackrider\"\n  ],\n  \"repository\": {\n    \"provider\": \"github\",\n    \"url\": \"https://github.com/BeerCanLabs/knowledge\",\n    \"defaultBranch\": \"main\"\n  },\n  \"notes\": {\n    \"sdpStatus\": \"No .draft/sdp.yaml in the dalesackrider/ bundle. An SDP is needed before this registration can be complete.\",\n    \"deployment\": \"The dalesackrider/ folder in BeerCanLabs/knowledge deploys to Cloudflare Pages project dalesackrider-knowledge via CodeBuild project knowledge-ci (buildspec.yml). Sign-in is an OAuth public client of auth.dalesackrider.com (documented in dalesackrider/deployment/hosts-and-auth.md). HTTPS GET on 2026-12-04 (America/Phoenix) returned 302 to https://auth.dalesackrider.com/authorize.\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-dalesackrider-knowledge.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
       "id": "01M7GWXKXW-70GF",
       "uid": "01M7GWXKXW-70GF",
       "name": "BeerCanLabs Knowledge Base",
@@ -22487,7 +23316,7 @@ window.DRAFT_BROWSER_DATA = {
       "category": "",
       "deliveryModel": "",
       "domain": "",
-      "description": "BeerCanLabs company knowledge base in Open Knowledge Format, served at knowledge.beercanlabs.ai.",
+      "description": "BeerCanLabs company knowledge base in Open Knowledge Format, served at knowledge.beercanlabs.ai. It holds generic BeerCanLabs concepts only. Deployment-specific knowledge (named agents, hosts, and personal setup) lives at knowledge.dalesackrider.com (see product registration dalesackrider.com Knowledge Base).",
       "version": "",
       "catalogStatus": "incomplete",
       "lifecycleStatus": "unknown",
@@ -22532,8 +23361,8 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "sdpStatus": "No .draft/sdp.yaml in the repository (checked at 02757f5). An SDP is needed before this registration can be complete.",
-        "deployment": "Deployed to Cloudflare Pages project beercanlabs-knowledge by .github/workflows/deploy.yml (host 01M7GWTG2S-G6RH), behind Cloudflare Access (01M7GWTG2T-VA2G).",
+        "sdpStatus": "No .draft/sdp.yaml in the repository. An SDP is needed before this registration can be complete.",
+        "deployment": "The repository root bundle deploys to Cloudflare Pages project beercanlabs-knowledge. CodeBuild project knowledge-ci (BeerCanLabs/knowledge buildspec.yml) validates both bundles and, on main, deploys this site and the dalesackrider.com site. HTTPS GET https://knowledge.beercanlabs.ai/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login. It does not use auth.dalesackrider.com.",
         "correction": "The brief said GitHub Pages; the repository has no GitHub Pages site."
       },
       "requirements": [],
@@ -22572,7 +23401,7 @@ window.DRAFT_BROWSER_DATA = {
       "hasRiskRef": false,
       "outboundRefs": [],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-70GF\",\n  \"type\": \"product_registration\",\n  \"name\": \"BeerCanLabs Knowledge Base\",\n  \"description\": \"BeerCanLabs company knowledge base in Open Knowledge Format, served at knowledge.beercanlabs.ai.\",\n  \"catalogStatus\": \"incomplete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"knowledge\",\n    \"static-site\",\n    \"cloudflare-pages\"\n  ],\n  \"repository\": {\n    \"provider\": \"github\",\n    \"url\": \"https://github.com/BeerCanLabs/knowledge\",\n    \"defaultBranch\": \"main\"\n  },\n  \"notes\": {\n    \"sdpStatus\": \"No .draft/sdp.yaml in the repository (checked at 02757f5). An SDP is needed before this registration can be complete.\",\n    \"deployment\": \"Deployed to Cloudflare Pages project beercanlabs-knowledge by .github/workflows/deploy.yml (host 01M7GWTG2S-G6RH), behind Cloudflare Access (01M7GWTG2T-VA2G).\",\n    \"correction\": \"The brief said GitHub Pages; the repository has no GitHub Pages site.\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-knowledge.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-70GF\",\n  \"type\": \"product_registration\",\n  \"name\": \"BeerCanLabs Knowledge Base\",\n  \"description\": \"BeerCanLabs company knowledge base in Open Knowledge Format, served at knowledge.beercanlabs.ai. It holds generic BeerCanLabs concepts only. Deployment-specific knowledge (named agents, hosts, and personal setup) lives at knowledge.dalesackrider.com (see product registration dalesackrider.com Knowledge Base).\",\n  \"catalogStatus\": \"incomplete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"knowledge\",\n    \"static-site\",\n    \"cloudflare-pages\"\n  ],\n  \"repository\": {\n    \"provider\": \"github\",\n    \"url\": \"https://github.com/BeerCanLabs/knowledge\",\n    \"defaultBranch\": \"main\"\n  },\n  \"notes\": {\n    \"sdpStatus\": \"No .draft/sdp.yaml in the repository. An SDP is needed before this registration can be complete.\",\n    \"deployment\": \"The repository root bundle deploys to Cloudflare Pages project beercanlabs-knowledge. CodeBuild project knowledge-ci (BeerCanLabs/knowledge buildspec.yml) validates both bundles and, on main, deploys this site and the dalesackrider.com site. HTTPS GET https://knowledge.beercanlabs.ai/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login. It does not use auth.dalesackrider.com.\",\n    \"correction\": \"The brief said GitHub Pages; the repository has no GitHub Pages site.\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-knowledge.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -22785,7 +23614,7 @@ window.DRAFT_BROWSER_DATA = {
       "deliveryModel": "",
       "domain": "",
       "description": "Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "catalogStatus": "incomplete",
       "lifecycleStatus": "preferred",
       "status": "",
@@ -22902,7 +23731,7 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only on 2026-11-15 and 2026-11-18, and re-verified on 2026-11-29 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory service images are tagged 5573403 (task definitions registered 2026-11-29 18:41 MST) except garrison (factory-prod-garrison:45, image digest from 2026-11-16). Repo HEAD is 2db231b and is not yet the running image.",
+        "verification": "Verified read-only on 2026-11-15, 2026-11-18, and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory kernel and console images are tagged 0198d34 (control-plane:243 and gatekeeper-egress:158 registered 2026-11-30 3:28 PM America/Phoenix; console:165 and gatekeeper-ingress:155 registered 2026-11-30 1:24 PM America/Phoenix). garrison remains factory-prod-garrison:45 (registered 2026-11-16 1:33 PM America/Phoenix). agent-factory main (ae514b532876) is ahead of the running image.",
         "deploymentTargets": "AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).",
         "availabilityRequirement": "Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.",
         "dataClassification": "Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).",
@@ -22910,15 +23739,15 @@ window.DRAFT_BROWSER_DATA = {
           "scope": "platform-wide",
           "description": "Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory."
         },
-        "externalDependencies": "Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR). The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.",
-        "interServiceConnections": "The ALB routes the default host to the control plane; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com to the Web Console (which proxies /api/v1, /login, OAuth, and MCP to the control plane and /garrison to garrison.factory.internal:3000); garrison.dalesackrider.com to Agent Garrison; and cc.dalesackrider.com to Closing Climb. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.",
+        "externalDependencies": "Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); CodeBuild platform CI and deploy fallback (01M8ZY05PM-S5FQ); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR); Buzz relay at buzz.dalesackrider.com (01M8ZY05PK-YSRA) on Lightsail host buzz-relay. The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.",
+        "interServiceConnections": "The ALB host rules are the public front door: factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) share priority 12 to the Web Console; factory-dashboard.dalesackrider.com is the legacy alias at priority 10, still FACTORY_LOGIN_BASE_URL until agent-factory #669; garrison.dalesackrider.com goes to Agent Garrison (priority 20, still Cloudflare Access); cc.dalesackrider.com goes to Closing Climb (priority 30); the default host, including agent-factory.beercanlabs.com, goes to the Control Plane (still Cloudflare Access). The Web Console proxies /api/v1, /login, OAuth, and MCP to the Control Plane and /garrison to garrison.factory.internal:3000. Gatekeeper Ingress holds a WebSocket to the self-hosted Buzz relay at wss://buzz.dalesackrider.com. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.",
         "secretsManagement": "AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).",
         "iacAutomation": "Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).",
-        "loginAndIdentity": "Running control-plane task factory-prod-control-plane:238 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the deployed 5573403 control-plane image. HTTPS probes on 2026-11-29: those four factory shell hosts return 302 to /login (Cloudflare orange-cloud); garrison.dalesackrider.com returns 302 to the beercanlabs Cloudflare Access team login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task; FACTORY_ACCESS_TEAM_DOMAIN is beercanlabs.cloudflareaccess.com.",
+        "loginAndIdentity": "Running control-plane task factory-prod-control-plane:243 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET probes on 2026-12-04 (America/Phoenix): the four factory shell hosts return 302 to /login; auth.dalesackrider.com serves /login, /.well-known/openid-configuration, and /jwks with 200; knowledge.dalesackrider.com returns 302 to https://auth.dalesackrider.com/authorize; garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task.",
         "observability": "CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.",
         "patternDeviations": "Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).",
         "productRegistration": "Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).",
-        "incomplete": "Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. Overworld (01M8NH524D-ZM6Y) exists in the agent-factory repo but is not a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. Repo HEAD 2db231b (canonical user sessions across surfaces, #740/#742) is not the running image (5573403). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are not yet authored for the pre-existing Control Plane, Console, Gatekeeper, and Garrison interfaces, so relationship-target-listener remains a baselined warning on those existing relationships."
+        "incomplete": "Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. The running console task (factory-prod-console:165, image 0198d34) has no FACTORY_HEADS environment variable; Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. agent-factory main (ae514b532876) is ahead of the running image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are now authored for the Web Console front door, Control Plane /api/v1, /mcp, and OIDC discovery, and Garrison. Gatekeeper Ingress and Egress still need listener objects. FACTORY_DEFAULT_MODEL is empty on the running control-plane and gatekeeper-egress tasks; the live FACTORY_MODEL_CATALOG is Bedrock Converse only (including claude-haiku-4-5-bedrock and claude-sonnet-4-6-bedrock). Which catalog entry is the factory default was not determined from the task environment. Public DNS records were not read (Route53 in this account has only the private zone factory.internal)."
       },
       "requirements": [],
       "implementations": [],
@@ -22930,7 +23759,7 @@ window.DRAFT_BROWSER_DATA = {
           "id": "edge",
           "name": "Edge & Identity-Aware Ingress",
           "tier": "frontend",
-          "description": "Cloudflare edge proxy, Cloudflare Access, and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0)."
+          "description": "Cloudflare edge proxy and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs. Public front-door hosts are factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck), plus the legacy alias factory-dashboard.dalesackrider.com. Cloudflare Access still fronts garrison.dalesackrider.com and agent-factory.beercanlabs.com (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0)."
         },
         {
           "id": "mailbox",
@@ -22988,8 +23817,8 @@ window.DRAFT_BROWSER_DATA = {
           "port": "",
           "label": "calls",
           "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
+          "targetInterface": "Headless Neck REST & OpenAPI 3.1",
+          "targetListener": "Headless Neck REST /api/v1 (REST 8088 /api/v1)"
         },
         {
           "from": "01M7GWXKXW-EJWB",
@@ -23338,6 +24167,10 @@ window.DRAFT_BROWSER_DATA = {
           "name": "Control Plane & Cast kernel",
           "deploymentTarget": "aws-us-east-1",
           "substrate": "01M7GWTG2S-AC3R",
+          "exposedThrough": [
+            "01M7GTBMQS-YRGF",
+            "01M7GWTG2T-M2Q0"
+          ],
           "deployableObjects": [
             {
               "ref": "01M7GWXKXW-EJWB",
@@ -23414,9 +24247,13 @@ window.DRAFT_BROWSER_DATA = {
           ]
         },
         {
-          "name": "Factory web console",
+          "name": "Factory web console (factory, auth, api)",
           "deploymentTarget": "aws-us-east-1",
           "substrate": "01M7GWTG2S-AC3R",
+          "exposedThrough": [
+            "01M7GTBMQS-YRGF",
+            "01M7GWTG2T-M2Q0"
+          ],
           "deployableObjects": [
             {
               "ref": "01M7GWXKXW-VPCD",
@@ -23504,8 +24341,11 @@ window.DRAFT_BROWSER_DATA = {
       "groupExposure": [
         {
           "name": "Control Plane & Cast kernel",
-          "state": "",
-          "devices": []
+          "state": "devices",
+          "devices": [
+            "Cloudflare Global Anycast Edge Proxy Service",
+            "ALB factory-prod (auth, api, factory)"
+          ]
         },
         {
           "name": "Gatekeeper zero-trust perimeter",
@@ -23513,9 +24353,12 @@ window.DRAFT_BROWSER_DATA = {
           "devices": []
         },
         {
-          "name": "Factory web console",
-          "state": "",
-          "devices": []
+          "name": "Factory web console (factory, auth, api)",
+          "state": "devices",
+          "devices": [
+            "Cloudflare Global Anycast Edge Proxy Service",
+            "ALB factory-prod (auth, api, factory)"
+          ]
         },
         {
           "name": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
@@ -23552,7 +24395,7 @@ window.DRAFT_BROWSER_DATA = {
               "notes": "Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1."
             },
             {
-              "serviceGroup": "Factory web console",
+              "serviceGroup": "Factory web console (factory, auth, api)",
               "replicaCount": 1,
               "notes": "Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com."
             },
@@ -23673,6 +24516,14 @@ window.DRAFT_BROWSER_DATA = {
           "path": "serviceGroups[0].substrate"
         },
         {
+          "target": "01M7GTBMQS-YRGF",
+          "path": "serviceGroups[0].exposedThrough[0]"
+        },
+        {
+          "target": "01M7GWTG2T-M2Q0",
+          "path": "serviceGroups[0].exposedThrough[1]"
+        },
+        {
           "target": "01M7GWXKXW-EJWB",
           "path": "serviceGroups[0].deployableObjects[0].ref"
         },
@@ -23731,6 +24582,14 @@ window.DRAFT_BROWSER_DATA = {
         {
           "target": "01M7GWTG2S-AC3R",
           "path": "serviceGroups[2].substrate"
+        },
+        {
+          "target": "01M7GTBMQS-YRGF",
+          "path": "serviceGroups[2].exposedThrough[0]"
+        },
+        {
+          "target": "01M7GWTG2T-M2Q0",
+          "path": "serviceGroups[2].exposedThrough[1]"
         },
         {
           "target": "01M7GWXKXW-VPCD",
@@ -23943,7 +24802,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "linkedObject"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M15NEKT7-S14J\",\n  \"type\": \"software_deployment_pattern\",\n  \"name\": \"BeerCanLabs Agent Factory Deployment Pattern\",\n  \"aliases\": [\n    \"Skippy's Submind Agent Factory Deployment Pattern\",\n    \"BeerCanLabs Agent Factory\"\n  ],\n  \"description\": \"Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).\",\n  \"version\": \"2.0.0\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"software-deployment-pattern\",\n    \"agent-factory\",\n    \"aws\",\n    \"ecs-fargate\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"networkZones\": [\n    {\n      \"id\": \"edge\",\n      \"name\": \"Edge & Identity-Aware Ingress\",\n      \"tier\": \"frontend\",\n      \"description\": \"Cloudflare edge proxy, Cloudflare Access, and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"mailbox\",\n      \"name\": \"Mailbox, Headless Neck & Console Services\",\n      \"tier\": \"application\",\n      \"description\": \"Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal).\"\n    },\n    {\n      \"id\": \"agents\",\n      \"name\": \"Zero-Egress Agent Cartridge Compute\",\n      \"tier\": \"application\",\n      \"description\": \"Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \\u2014 see decision record 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"data\",\n      \"name\": \"Durable Mind, WORM Ledger, Config & Skill Storage\",\n      \"tier\": \"data\",\n      \"description\": \"Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds.\"\n    },\n    {\n      \"id\": \"operator\",\n      \"name\": \"Operator workstations\",\n      \"description\": \"Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone.\"\n    }\n  ],\n  \"serviceGroups\": [\n    {\n      \"name\": \"Control Plane & Cast kernel\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-EJWB\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZYH3\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-1NAQ\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-KSCT\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-PF3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-YM3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-8E7R\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-CDPG\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-HVC7\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-VTXC\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Gatekeeper zero-trust perimeter\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-7W49\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7GWXKXW-BPBV\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-M2ZX\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory web console\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-VPCD\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"presentation\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-4ZJF\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-83KN\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-MX3M\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory durable stores\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7QAES9Q-10ZE\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-M4R9\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-5W8P\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-W76J\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-FFCP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M8NH524D-9QMP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Operator & benchmark clients\",\n      \"deploymentTarget\": \"operator-workstation\",\n      \"substrate\": \"01M8NAJG0S-K39E\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7KQAQCD-01CD\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"presentation\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZX4T\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"utility\"\n        }\n      ]\n    }\n  ],\n  \"tierVariants\": [\n    {\n      \"tier\": \"01M7KQAQCC-T9DS\",\n      \"deploymentTarget\": {\n        \"provider\": \"aws\",\n        \"region\": \"us-east-1\"\n      },\n      \"serviceGroupVariants\": [\n        {\n          \"serviceGroup\": \"Control Plane & Cast kernel\",\n          \"replicaCount\": 1,\n          \"notes\": \"Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1).\"\n        },\n        {\n          \"serviceGroup\": \"Gatekeeper zero-trust perimeter\",\n          \"replicaCount\": 1,\n          \"notes\": \"Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1.\"\n        },\n        {\n          \"serviceGroup\": \"Factory web console\",\n          \"replicaCount\": 1,\n          \"notes\": \"Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com.\"\n        },\n        {\n          \"serviceGroup\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n          \"autoscaling\": {\n            \"enabled\": true,\n            \"min\": 0,\n            \"max\": 50\n          },\n          \"notes\": \"Disposable scale-to-zero ECS Fargate RunTask execution per wake.\"\n        }\n      ]\n    },\n    {\n      \"tier\": \"01M7KQAQCC-EG06\",\n      \"deploymentTarget\": {\n        \"provider\": \"other\"\n      },\n      \"notes\": \"Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification.\"\n    }\n  ],\n  \"decisionRecords\": [\n    {\n      \"ref\": \"01M7GTBMQS-SZBH\",\n      \"key\": \"edgeProxyDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"deploymentTargets\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"patternDeviations\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"interServiceConnections\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"externalDependencies\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-EEZ3\",\n      \"key\": \"accessControlModelDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-YE24\",\n      \"key\": \"secretsManagementDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"dataClassification\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"queryParameterizationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-083M\",\n      \"key\": \"cryptographyStandardDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"availabilityRequirement\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"failureDomain\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-KB8Q\",\n      \"key\": \"errorHandlingLoggingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"iacAutomationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"productRegistrationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"aiGatewayRoutingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"modelInferenceSpecDecision\"\n    }\n  ],\n  \"requirementImplementations\": [\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-expand-contract-migrations\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-parameterized-queries\",\n      \"status\": \"satisfied\",\n      \"notes\": \"Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-no-gate-suppressions\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-rollback-mechanism\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-composable-iac\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-ephemeral-preview-environments\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-json-structured-logging\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-slo-error-budget\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-zero-downtime-deployment\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-automated-security-gates\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-third-party-component-security\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only on 2026-11-15 and 2026-11-18, and re-verified on 2026-11-29 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory service images are tagged 5573403 (task definitions registered 2026-11-29 18:41 MST) except garrison (factory-prod-garrison:45, image digest from 2026-11-16). Repo HEAD is 2db231b and is not yet the running image.\",\n    \"deploymentTargets\": \"AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).\",\n    \"availabilityRequirement\": \"Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.\",\n    \"dataClassification\": \"Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).\",\n    \"failureDomain\": {\n      \"scope\": \"platform-wide\",\n      \"description\": \"Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory.\"\n    },\n    \"externalDependencies\": \"Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR). The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.\",\n    \"interServiceConnections\": \"The ALB routes the default host to the control plane; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com to the Web Console (which proxies /api/v1, /login, OAuth, and MCP to the control plane and /garrison to garrison.factory.internal:3000); garrison.dalesackrider.com to Agent Garrison; and cc.dalesackrider.com to Closing Climb. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.\",\n    \"secretsManagement\": \"AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).\",\n    \"iacAutomation\": \"Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).\",\n    \"loginAndIdentity\": \"Running control-plane task factory-prod-control-plane:238 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the deployed 5573403 control-plane image. HTTPS probes on 2026-11-29: those four factory shell hosts return 302 to /login (Cloudflare orange-cloud); garrison.dalesackrider.com returns 302 to the beercanlabs Cloudflare Access team login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task; FACTORY_ACCESS_TEAM_DOMAIN is beercanlabs.cloudflareaccess.com.\",\n    \"observability\": \"CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.\",\n    \"patternDeviations\": \"Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).\",\n    \"productRegistration\": \"Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).\",\n    \"incomplete\": \"Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. Overworld (01M8NH524D-ZM6Y) exists in the agent-factory repo but is not a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. Repo HEAD 2db231b (canonical user sessions across surfaces, #740/#742) is not the running image (5573403). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are not yet authored for the pre-existing Control Plane, Console, Gatekeeper, and Garrison interfaces, so relationship-target-listener remains a baselined warning on those existing relationships.\"\n  },\n  \"_source\": \"catalog/engineering/software-deployment-patterns/sdp-agent-factory.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M15NEKT7-S14J\",\n  \"type\": \"software_deployment_pattern\",\n  \"name\": \"BeerCanLabs Agent Factory Deployment Pattern\",\n  \"aliases\": [\n    \"Skippy's Submind Agent Factory Deployment Pattern\",\n    \"BeerCanLabs Agent Factory\"\n  ],\n  \"description\": \"Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).\",\n  \"version\": \"2.1.0\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"software-deployment-pattern\",\n    \"agent-factory\",\n    \"aws\",\n    \"ecs-fargate\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"networkZones\": [\n    {\n      \"id\": \"edge\",\n      \"name\": \"Edge & Identity-Aware Ingress\",\n      \"tier\": \"frontend\",\n      \"description\": \"Cloudflare edge proxy and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs. Public front-door hosts are factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck), plus the legacy alias factory-dashboard.dalesackrider.com. Cloudflare Access still fronts garrison.dalesackrider.com and agent-factory.beercanlabs.com (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"mailbox\",\n      \"name\": \"Mailbox, Headless Neck & Console Services\",\n      \"tier\": \"application\",\n      \"description\": \"Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal).\"\n    },\n    {\n      \"id\": \"agents\",\n      \"name\": \"Zero-Egress Agent Cartridge Compute\",\n      \"tier\": \"application\",\n      \"description\": \"Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \\u2014 see decision record 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"data\",\n      \"name\": \"Durable Mind, WORM Ledger, Config & Skill Storage\",\n      \"tier\": \"data\",\n      \"description\": \"Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds.\"\n    },\n    {\n      \"id\": \"operator\",\n      \"name\": \"Operator workstations\",\n      \"description\": \"Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone.\"\n    }\n  ],\n  \"serviceGroups\": [\n    {\n      \"name\": \"Control Plane & Cast kernel\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"exposedThrough\": [\n        \"01M7GTBMQS-YRGF\",\n        \"01M7GWTG2T-M2Q0\"\n      ],\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-EJWB\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZYH3\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-1NAQ\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-KSCT\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-PF3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-YM3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-8E7R\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-CDPG\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-HVC7\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-VTXC\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Gatekeeper zero-trust perimeter\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-7W49\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7GWXKXW-BPBV\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-M2ZX\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory web console (factory, auth, api)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"exposedThrough\": [\n        \"01M7GTBMQS-YRGF\",\n        \"01M7GWTG2T-M2Q0\"\n      ],\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-VPCD\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"presentation\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-4ZJF\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-83KN\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-MX3M\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory durable stores\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7QAES9Q-10ZE\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-M4R9\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-5W8P\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-W76J\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-FFCP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M8NH524D-9QMP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Operator & benchmark clients\",\n      \"deploymentTarget\": \"operator-workstation\",\n      \"substrate\": \"01M8NAJG0S-K39E\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7KQAQCD-01CD\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"presentation\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZX4T\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"utility\"\n        }\n      ]\n    }\n  ],\n  \"tierVariants\": [\n    {\n      \"tier\": \"01M7KQAQCC-T9DS\",\n      \"deploymentTarget\": {\n        \"provider\": \"aws\",\n        \"region\": \"us-east-1\"\n      },\n      \"serviceGroupVariants\": [\n        {\n          \"serviceGroup\": \"Control Plane & Cast kernel\",\n          \"replicaCount\": 1,\n          \"notes\": \"Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1).\"\n        },\n        {\n          \"serviceGroup\": \"Gatekeeper zero-trust perimeter\",\n          \"replicaCount\": 1,\n          \"notes\": \"Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1.\"\n        },\n        {\n          \"serviceGroup\": \"Factory web console (factory, auth, api)\",\n          \"replicaCount\": 1,\n          \"notes\": \"Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com.\"\n        },\n        {\n          \"serviceGroup\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n          \"autoscaling\": {\n            \"enabled\": true,\n            \"min\": 0,\n            \"max\": 50\n          },\n          \"notes\": \"Disposable scale-to-zero ECS Fargate RunTask execution per wake.\"\n        }\n      ]\n    },\n    {\n      \"tier\": \"01M7KQAQCC-EG06\",\n      \"deploymentTarget\": {\n        \"provider\": \"other\"\n      },\n      \"notes\": \"Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification.\"\n    }\n  ],\n  \"decisionRecords\": [\n    {\n      \"ref\": \"01M7GTBMQS-SZBH\",\n      \"key\": \"edgeProxyDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"deploymentTargets\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"patternDeviations\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"interServiceConnections\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"externalDependencies\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-EEZ3\",\n      \"key\": \"accessControlModelDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-YE24\",\n      \"key\": \"secretsManagementDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"dataClassification\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"queryParameterizationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-083M\",\n      \"key\": \"cryptographyStandardDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"availabilityRequirement\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"failureDomain\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-KB8Q\",\n      \"key\": \"errorHandlingLoggingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"iacAutomationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"productRegistrationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"aiGatewayRoutingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"modelInferenceSpecDecision\"\n    }\n  ],\n  \"requirementImplementations\": [\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-expand-contract-migrations\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-parameterized-queries\",\n      \"status\": \"satisfied\",\n      \"notes\": \"Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-no-gate-suppressions\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-rollback-mechanism\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-composable-iac\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-ephemeral-preview-environments\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-json-structured-logging\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-slo-error-budget\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-zero-downtime-deployment\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-automated-security-gates\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-third-party-component-security\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only on 2026-11-15, 2026-11-18, and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory kernel and console images are tagged 0198d34 (control-plane:243 and gatekeeper-egress:158 registered 2026-11-30 3:28 PM America/Phoenix; console:165 and gatekeeper-ingress:155 registered 2026-11-30 1:24 PM America/Phoenix). garrison remains factory-prod-garrison:45 (registered 2026-11-16 1:33 PM America/Phoenix). agent-factory main (ae514b532876) is ahead of the running image.\",\n    \"deploymentTargets\": \"AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).\",\n    \"availabilityRequirement\": \"Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.\",\n    \"dataClassification\": \"Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).\",\n    \"failureDomain\": {\n      \"scope\": \"platform-wide\",\n      \"description\": \"Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory.\"\n    },\n    \"externalDependencies\": \"Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); CodeBuild platform CI and deploy fallback (01M8ZY05PM-S5FQ); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR); Buzz relay at buzz.dalesackrider.com (01M8ZY05PK-YSRA) on Lightsail host buzz-relay. The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.\",\n    \"interServiceConnections\": \"The ALB host rules are the public front door: factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) share priority 12 to the Web Console; factory-dashboard.dalesackrider.com is the legacy alias at priority 10, still FACTORY_LOGIN_BASE_URL until agent-factory #669; garrison.dalesackrider.com goes to Agent Garrison (priority 20, still Cloudflare Access); cc.dalesackrider.com goes to Closing Climb (priority 30); the default host, including agent-factory.beercanlabs.com, goes to the Control Plane (still Cloudflare Access). The Web Console proxies /api/v1, /login, OAuth, and MCP to the Control Plane and /garrison to garrison.factory.internal:3000. Gatekeeper Ingress holds a WebSocket to the self-hosted Buzz relay at wss://buzz.dalesackrider.com. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.\",\n    \"secretsManagement\": \"AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).\",\n    \"iacAutomation\": \"Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).\",\n    \"loginAndIdentity\": \"Running control-plane task factory-prod-control-plane:243 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET probes on 2026-12-04 (America/Phoenix): the four factory shell hosts return 302 to /login; auth.dalesackrider.com serves /login, /.well-known/openid-configuration, and /jwks with 200; knowledge.dalesackrider.com returns 302 to https://auth.dalesackrider.com/authorize; garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task.\",\n    \"observability\": \"CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.\",\n    \"patternDeviations\": \"Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).\",\n    \"productRegistration\": \"Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).\",\n    \"incomplete\": \"Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. The running console task (factory-prod-console:165, image 0198d34) has no FACTORY_HEADS environment variable; Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. agent-factory main (ae514b532876) is ahead of the running image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are now authored for the Web Console front door, Control Plane /api/v1, /mcp, and OIDC discovery, and Garrison. Gatekeeper Ingress and Egress still need listener objects. FACTORY_DEFAULT_MODEL is empty on the running control-plane and gatekeeper-egress tasks; the live FACTORY_MODEL_CATALOG is Bedrock Converse only (including claude-haiku-4-5-bedrock and claude-sonnet-4-6-bedrock). Which catalog entry is the factory default was not determined from the task environment. Public DNS records were not read (Route53 in this account has only the private zone factory.internal).\"\n  },\n  \"_source\": \"catalog/engineering/software-deployment-patterns/sdp-agent-factory.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": [],
@@ -24874,7 +25733,7 @@ window.DRAFT_BROWSER_DATA = {
       "affectedComponent": "",
       "impact": "",
       "mitigationPath": "",
-      "decisionRationale": "Decision: one factory model API (M1). Agents call models through gatekeeper-egress in the OpenAI Chat Completions format or\nconfigured LLM routes, never call a provider directly and never hold provider credentials (E1, E5, S1). Every model call\ngoes through a gatekeeper-egress route so tokens and cost are metered and ledgered; CONNECT tunnels are not accepted for\nmodel calls (E5). gatekeeper-egress (with packages/executive) enforces routes, models, Accountant budgets, the kill switch\nand Bouncer approvals before forwarding (E4), and exposes POST /internal/vendor-models to the control plane so vendor model\ndiscovery never leaks provider keys (S1). gatekeeper-egress therefore acts as this deployment's AI gateway; no separate\nai_gateway catalog object exists.\nAWS binding: the models route translates calls to Bedrock Converse, signed by the gatekeeper-egress task role, which has\nbedrock:InvokeModel on foundation models and this account's inference profiles (iam.tf). Direct provider routes configured in\nsubmind-aws config/deploy.env also proxy Anthropic (api.anthropic.com), OpenAI (api.openai.com), and xAI (api.x.ai) using\nGatekeeper-injected secrets or Keymaster-managed subscriptions (M5).\nRemediated IAM bypass (GAP-249 / GAP-263): on 2026-11-15, runtime-created AgentTaskRole-* roles carried BedrockConverseAccess\nand AgentBedrockModelInvocation, allowing direct Bedrock calls over the bedrock-runtime VPC endpoint. Fixed in agent-factory\n88a9847 and verified by submind-aws deploy perimeter simulation (#157, a113fc4). Re-verified live on 2026-11-18:\nAgentTaskRole-higgins carries only MindPersistenceAccess (zero Bedrock policies), and retired AgentTaskRole-<uuid> roles have\nzero policies attached. Legacy repository notes on GAP-027/GAP-041 remain tracked in DESIGN_AUTHORITY.md.\nModel specification: the owner chooses approved, primary and secondary models, and an admin sets per-agent budgets, as\nfactory configuration rather than code (M2, M3, E7). Cartridges name no model. Unpriced models are refused.\nThe Terraform default model_catalog offers claude-sonnet-4-5, claude-haiku-4-5, claude-sonnet-4-6 and claude-opus-4-6 on\nBedrock. The live catalog and per-agent policies are runtime factory data and were not read.\n\nSources:\n- BeerCanLabs/agent-factory @540a656: DESIGN_AUTHORITY.md 6.3.1 E1/E4/E5/E7, 6.9 M1-M5; landing-zones/aws/README.md, iam.tf, variables.tf; packages/property-manager/src/aws/iam.ts (commit 88a9847)\n- BeerCanLabs/submind-aws @785e44c: OPERATIONS.md, config/deploy.env, scripts/aws-deploy.sh (#157)\n- Live AWS, read-only, account 566332862296, us-east-1, 2026-11-15 and 2026-11-18: iam list-role-policies/list-attached-role-policies on AgentTaskRole-*, ec2 describe-vpc-endpoints and describe-security-groups\n",
+      "decisionRationale": "Decision: one factory model API (M1). Agents call models through gatekeeper-egress in the OpenAI Chat Completions format or\nconfigured LLM routes, never call a provider directly and never hold provider credentials (E1, E5, S1). Every model call\ngoes through a gatekeeper-egress route so tokens and cost are metered and ledgered; CONNECT tunnels are not accepted for\nmodel calls (E5). gatekeeper-egress (with packages/executive) enforces routes, models, Accountant budgets, the kill switch\nand Bouncer approvals before forwarding (E4), and exposes POST /internal/vendor-models to the control plane so vendor model\ndiscovery never leaks provider keys (S1). gatekeeper-egress therefore acts as this deployment's AI gateway; no separate\nai_gateway catalog object exists.\nAWS binding: the models route translates calls to Bedrock Converse, signed by the gatekeeper-egress task role, which has\nbedrock:InvokeModel on foundation models and this account's inference profiles (iam.tf). Direct provider routes configured in\nsubmind-aws config/deploy.env also proxy Anthropic (api.anthropic.com), OpenAI (api.openai.com), and xAI (api.x.ai) using\nGatekeeper-injected secrets or Keymaster-managed subscriptions (M5).\nRemediated IAM bypass (GAP-249 / GAP-263): on 2026-11-15, runtime-created AgentTaskRole-* roles carried BedrockConverseAccess\nand AgentBedrockModelInvocation, allowing direct Bedrock calls over the bedrock-runtime VPC endpoint. Fixed in agent-factory\n88a9847 and verified by submind-aws deploy perimeter simulation (#157, a113fc4). Re-verified live on 2026-11-18:\nAgentTaskRole-higgins carries only MindPersistenceAccess (zero Bedrock policies), and retired AgentTaskRole-<uuid> roles have\nzero policies attached. Legacy repository notes on GAP-027/GAP-041 remain tracked in DESIGN_AUTHORITY.md.\nModel specification: the owner chooses approved, primary and secondary models, and an admin sets per-agent budgets, as\nfactory configuration rather than code (M2, M3, E7). Cartridges name no model. Unpriced models are refused.\nThe live FACTORY_MODEL_CATALOG on factory-prod-control-plane:243 and factory-prod-gatekeeper-egress:158\n(read 2026-12-04, America/Phoenix) is Bedrock Converse only. Entries include claude-haiku-4-5-bedrock,\nclaude-haiku-5-5-bedrock, claude-sonnet-4-6-bedrock, claude-sonnet-5-5-bedrock, and several other\nBedrock models. FACTORY_DEFAULT_MODEL is empty on both tasks, so which catalog entry is the factory\ndefault was not determined from the task environment. Per-agent policies were not read.\n\nSources:\n- BeerCanLabs/agent-factory @540a656: DESIGN_AUTHORITY.md 6.3.1 E1/E4/E5/E7, 6.9 M1-M5; landing-zones/aws/README.md, iam.tf, variables.tf; packages/property-manager/src/aws/iam.ts (commit 88a9847)\n- BeerCanLabs/submind-aws @785e44c: OPERATIONS.md, config/deploy.env, scripts/aws-deploy.sh (#157)\n- Live AWS, read-only, account 566332862296, us-east-1, 2026-11-15 and 2026-11-18: iam list-role-policies/list-attached-role-policies on AgentTaskRole-*, ec2 describe-vpc-endpoints and describe-security-groups\n",
       "relatedDecisionRecords": [],
       "linkedObject": "01M15NEKT7-S14J",
       "primaryObjectType": "",
@@ -24902,7 +25761,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "decisionRecords[16].ref"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GYV3B6-H03D\",\n  \"type\": \"decision_record\",\n  \"name\": \"AWS Agent Factory: Model Access and AI Gateway Routing\",\n  \"description\": \"Every model call goes through gatekeeper-egress (the factory model API and provider routes), where it is metered, budgeted and policy-gated. Direct Bedrock IAM policies were removed from AgentTaskRole-* roles (GAP-249/GAP-263). Model choice and budgets are factory policy, not code.\",\n  \"version\": \"1.1.0\",\n  \"category\": \"decision\",\n  \"status\": \"accepted\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"agent-factory\",\n    \"aws\",\n    \"submind\",\n    \"ai-gateway\",\n    \"models\",\n    \"bedrock\"\n  ],\n  \"linkedObject\": \"01M15NEKT7-S14J\",\n  \"decisionRationale\": \"Decision: one factory model API (M1). Agents call models through gatekeeper-egress in the OpenAI Chat Completions format or\\nconfigured LLM routes, never call a provider directly and never hold provider credentials (E1, E5, S1). Every model call\\ngoes through a gatekeeper-egress route so tokens and cost are metered and ledgered; CONNECT tunnels are not accepted for\\nmodel calls (E5). gatekeeper-egress (with packages/executive) enforces routes, models, Accountant budgets, the kill switch\\nand Bouncer approvals before forwarding (E4), and exposes POST /internal/vendor-models to the control plane so vendor model\\ndiscovery never leaks provider keys (S1). gatekeeper-egress therefore acts as this deployment's AI gateway; no separate\\nai_gateway catalog object exists.\\nAWS binding: the models route translates calls to Bedrock Converse, signed by the gatekeeper-egress task role, which has\\nbedrock:InvokeModel on foundation models and this account's inference profiles (iam.tf). Direct provider routes configured in\\nsubmind-aws config/deploy.env also proxy Anthropic (api.anthropic.com), OpenAI (api.openai.com), and xAI (api.x.ai) using\\nGatekeeper-injected secrets or Keymaster-managed subscriptions (M5).\\nRemediated IAM bypass (GAP-249 / GAP-263): on 2026-11-15, runtime-created AgentTaskRole-* roles carried BedrockConverseAccess\\nand AgentBedrockModelInvocation, allowing direct Bedrock calls over the bedrock-runtime VPC endpoint. Fixed in agent-factory\\n88a9847 and verified by submind-aws deploy perimeter simulation (#157, a113fc4). Re-verified live on 2026-11-18:\\nAgentTaskRole-higgins carries only MindPersistenceAccess (zero Bedrock policies), and retired AgentTaskRole-<uuid> roles have\\nzero policies attached. Legacy repository notes on GAP-027/GAP-041 remain tracked in DESIGN_AUTHORITY.md.\\nModel specification: the owner chooses approved, primary and secondary models, and an admin sets per-agent budgets, as\\nfactory configuration rather than code (M2, M3, E7). Cartridges name no model. Unpriced models are refused.\\nThe Terraform default model_catalog offers claude-sonnet-4-5, claude-haiku-4-5, claude-sonnet-4-6 and claude-opus-4-6 on\\nBedrock. The live catalog and per-agent policies are runtime factory data and were not read.\\n\\nSources:\\n- BeerCanLabs/agent-factory @540a656: DESIGN_AUTHORITY.md 6.3.1 E1/E4/E5/E7, 6.9 M1-M5; landing-zones/aws/README.md, iam.tf, variables.tf; packages/property-manager/src/aws/iam.ts (commit 88a9847)\\n- BeerCanLabs/submind-aws @785e44c: OPERATIONS.md, config/deploy.env, scripts/aws-deploy.sh (#157)\\n- Live AWS, read-only, account 566332862296, us-east-1, 2026-11-15 and 2026-11-18: iam list-role-policies/list-attached-role-policies on AgentTaskRole-*, ec2 describe-vpc-endpoints and describe-security-groups\\n\",\n  \"_source\": \"catalog/governance/decision-records/dr-aws-agent-factory-models.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GYV3B6-H03D\",\n  \"type\": \"decision_record\",\n  \"name\": \"AWS Agent Factory: Model Access and AI Gateway Routing\",\n  \"description\": \"Every model call goes through gatekeeper-egress (the factory model API and provider routes), where it is metered, budgeted and policy-gated. Direct Bedrock IAM policies were removed from AgentTaskRole-* roles (GAP-249/GAP-263). Model choice and budgets are factory policy, not code.\",\n  \"version\": \"1.1.0\",\n  \"category\": \"decision\",\n  \"status\": \"accepted\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"agent-factory\",\n    \"aws\",\n    \"submind\",\n    \"ai-gateway\",\n    \"models\",\n    \"bedrock\"\n  ],\n  \"linkedObject\": \"01M15NEKT7-S14J\",\n  \"decisionRationale\": \"Decision: one factory model API (M1). Agents call models through gatekeeper-egress in the OpenAI Chat Completions format or\\nconfigured LLM routes, never call a provider directly and never hold provider credentials (E1, E5, S1). Every model call\\ngoes through a gatekeeper-egress route so tokens and cost are metered and ledgered; CONNECT tunnels are not accepted for\\nmodel calls (E5). gatekeeper-egress (with packages/executive) enforces routes, models, Accountant budgets, the kill switch\\nand Bouncer approvals before forwarding (E4), and exposes POST /internal/vendor-models to the control plane so vendor model\\ndiscovery never leaks provider keys (S1). gatekeeper-egress therefore acts as this deployment's AI gateway; no separate\\nai_gateway catalog object exists.\\nAWS binding: the models route translates calls to Bedrock Converse, signed by the gatekeeper-egress task role, which has\\nbedrock:InvokeModel on foundation models and this account's inference profiles (iam.tf). Direct provider routes configured in\\nsubmind-aws config/deploy.env also proxy Anthropic (api.anthropic.com), OpenAI (api.openai.com), and xAI (api.x.ai) using\\nGatekeeper-injected secrets or Keymaster-managed subscriptions (M5).\\nRemediated IAM bypass (GAP-249 / GAP-263): on 2026-11-15, runtime-created AgentTaskRole-* roles carried BedrockConverseAccess\\nand AgentBedrockModelInvocation, allowing direct Bedrock calls over the bedrock-runtime VPC endpoint. Fixed in agent-factory\\n88a9847 and verified by submind-aws deploy perimeter simulation (#157, a113fc4). Re-verified live on 2026-11-18:\\nAgentTaskRole-higgins carries only MindPersistenceAccess (zero Bedrock policies), and retired AgentTaskRole-<uuid> roles have\\nzero policies attached. Legacy repository notes on GAP-027/GAP-041 remain tracked in DESIGN_AUTHORITY.md.\\nModel specification: the owner chooses approved, primary and secondary models, and an admin sets per-agent budgets, as\\nfactory configuration rather than code (M2, M3, E7). Cartridges name no model. Unpriced models are refused.\\nThe live FACTORY_MODEL_CATALOG on factory-prod-control-plane:243 and factory-prod-gatekeeper-egress:158\\n(read 2026-12-04, America/Phoenix) is Bedrock Converse only. Entries include claude-haiku-4-5-bedrock,\\nclaude-haiku-5-5-bedrock, claude-sonnet-4-6-bedrock, claude-sonnet-5-5-bedrock, and several other\\nBedrock models. FACTORY_DEFAULT_MODEL is empty on both tasks, so which catalog entry is the factory\\ndefault was not determined from the task environment. Per-agent policies were not read.\\n\\nSources:\\n- BeerCanLabs/agent-factory @540a656: DESIGN_AUTHORITY.md 6.3.1 E1/E4/E5/E7, 6.9 M1-M5; landing-zones/aws/README.md, iam.tf, variables.tf; packages/property-manager/src/aws/iam.ts (commit 88a9847)\\n- BeerCanLabs/submind-aws @785e44c: OPERATIONS.md, config/deploy.env, scripts/aws-deploy.sh (#157)\\n- Live AWS, read-only, account 566332862296, us-east-1, 2026-11-15 and 2026-11-18: iam list-role-policies/list-attached-role-policies on AgentTaskRole-*, ec2 describe-vpc-endpoints and describe-security-groups\\n\",\n  \"_source\": \"catalog/governance/decision-records/dr-aws-agent-factory-models.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -25563,9 +26422,323 @@ window.DRAFT_BROWSER_DATA = {
       "inboundRelationships": []
     },
     {
+      "id": "01M8ZY05PH-M0NW",
+      "uid": "01M8ZY05PH-M0NW",
+      "name": "AWS ALB factory-prod \u2192 Web Console (api.dalesackrider.com)",
+      "aliases": [],
+      "type": "relationship",
+      "typeLabel": "Relationship",
+      "filterType": "relationship",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "",
+      "version": "",
+      "catalogStatus": "complete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {},
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/governance/relationships/relationship-alb-routes-api-host-to-console.yaml",
+      "tags": [
+        "agent-factory",
+        "console",
+        "ingress",
+        "front-door",
+        "headless-neck"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": "ALB HTTPS host-header rule priority 12. api.dalesackrider.com is the public headless neck (FACTORY_PUBLIC_BASE_URL). The console proxies /api/v1/*, /mcp, OAuth, and webhooks to the Control Plane. HTTPS GET /.well-known/oauth-protected-resource returned 200 on 2026-12-04 (America/Phoenix).",
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWTG2T-M2Q0",
+          "path": "source"
+        },
+        {
+          "target": "01M7GWXKXW-VPCD",
+          "path": "target"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PH-M0NW\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Web Console (api.dalesackrider.com)\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-VPCD\",\n  \"targetInterface\": \"Factory web shell\",\n  \"targetListener\": \"01M8ZY05PG-PPFZ\",\n  \"label\": \"routes api.dalesackrider.com (API and MCP neck) to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :3000\",\n  \"direction\": \"synchronous\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"ingress\",\n    \"front-door\",\n    \"headless-neck\"\n  ],\n  \"notes\": \"ALB HTTPS host-header rule priority 12. api.dalesackrider.com is the public headless neck (FACTORY_PUBLIC_BASE_URL). The console proxies /api/v1/*, /mcp, OAuth, and webhooks to the Control Plane. HTTPS GET /.well-known/oauth-protected-resource returned 200 on 2026-12-04 (America/Phoenix).\",\n  \"_source\": \"catalog/governance/relationships/relationship-alb-routes-api-host-to-console.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
+      "id": "01M8ZY05PH-7C3Q",
+      "uid": "01M8ZY05PH-7C3Q",
+      "name": "AWS ALB factory-prod \u2192 Web Console (auth.dalesackrider.com)",
+      "aliases": [],
+      "type": "relationship",
+      "typeLabel": "Relationship",
+      "filterType": "relationship",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "",
+      "version": "",
+      "catalogStatus": "complete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {},
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/governance/relationships/relationship-alb-routes-auth-host-to-console.yaml",
+      "tags": [
+        "agent-factory",
+        "console",
+        "ingress",
+        "front-door",
+        "oidc"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": "ALB HTTPS host-header rule priority 12. auth.dalesackrider.com is the factory front door for sign-in and OAuth 2.1 / OIDC. The console proxies discovery, /jwks, /authorize, /token, and /login to the Control Plane. HTTPS GET probes on 2026-12-04 (America/Phoenix): / returned 302 to /login; /login, /.well-known/openid-configuration, and /jwks returned 200.",
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWTG2T-M2Q0",
+          "path": "source"
+        },
+        {
+          "target": "01M7GWXKXW-VPCD",
+          "path": "target"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PH-7C3Q\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Web Console (auth.dalesackrider.com)\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-VPCD\",\n  \"targetInterface\": \"Factory web shell\",\n  \"targetListener\": \"01M8ZY05PG-PPFZ\",\n  \"label\": \"routes auth.dalesackrider.com (login and OIDC) to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :3000\",\n  \"direction\": \"synchronous\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"ingress\",\n    \"front-door\",\n    \"oidc\"\n  ],\n  \"notes\": \"ALB HTTPS host-header rule priority 12. auth.dalesackrider.com is the factory front door for sign-in and OAuth 2.1 / OIDC. The console proxies discovery, /jwks, /authorize, /token, and /login to the Control Plane. HTTPS GET probes on 2026-12-04 (America/Phoenix): / returned 302 to /login; /login, /.well-known/openid-configuration, and /jwks returned 200.\",\n  \"_source\": \"catalog/governance/relationships/relationship-alb-routes-auth-host-to-console.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
+      "id": "01M8ZY05PH-GS69",
+      "uid": "01M8ZY05PH-GS69",
+      "name": "AWS ALB factory-prod \u2192 Web Console (factory.dalesackrider.com)",
+      "aliases": [],
+      "type": "relationship",
+      "typeLabel": "Relationship",
+      "filterType": "relationship",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "",
+      "version": "",
+      "catalogStatus": "complete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {},
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/governance/relationships/relationship-alb-routes-factory-host-to-console.yaml",
+      "tags": [
+        "agent-factory",
+        "console",
+        "ingress",
+        "front-door"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": "ALB HTTPS host-header rule priority 12. factory.dalesackrider.com is the browser console and UX-heads host. HTTPS GET / on 2026-12-04 (America/Phoenix) returned 302 to /login (Cloudflare orange-cloud).",
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWTG2T-M2Q0",
+          "path": "source"
+        },
+        {
+          "target": "01M7GWXKXW-VPCD",
+          "path": "target"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PH-GS69\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Web Console (factory.dalesackrider.com)\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-VPCD\",\n  \"targetInterface\": \"Factory web shell\",\n  \"targetListener\": \"01M8ZY05PG-PPFZ\",\n  \"label\": \"routes factory.dalesackrider.com to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :3000\",\n  \"direction\": \"synchronous\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"ingress\",\n    \"front-door\"\n  ],\n  \"notes\": \"ALB HTTPS host-header rule priority 12. factory.dalesackrider.com is the browser console and UX-heads host. HTTPS GET / on 2026-12-04 (America/Phoenix) returned 302 to /login (Cloudflare orange-cloud).\",\n  \"_source\": \"catalog/governance/relationships/relationship-alb-routes-factory-host-to-console.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
       "id": "01M7QAES9Q-DEND",
       "uid": "01M7QAES9Q-DEND",
-      "name": "AWS ALB factory-prod \u2192 Agent Garrison",
+      "name": "AWS ALB factory-prod \u2192 Agent Garrison (garrison.dalesackrider.com)",
       "aliases": [],
       "type": "relationship",
       "typeLabel": "Relationship",
@@ -25614,7 +26787,7 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "ardCategory": "",
       "internalComponents": [],
-      "notes": "Host-header ALB listener rule (prio 20, garrison.dalesackrider.com) forwarding Cloudflare Access-gated traffic to Agent Garrison :3000.",
+      "notes": "ALB HTTPS host-header rule priority 20. HTTPS GET https://garrison.dalesackrider.com/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login.",
       "requirements": [],
       "implementations": [],
       "appliesTo": {},
@@ -25660,7 +26833,7 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7QAES9Q-DEND\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Agent Garrison\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-Z0Z4\",\n  \"label\": \"routes ingress to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :3000\",\n  \"direction\": \"synchronous\",\n  \"flow\": \"outbound\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"garrison\",\n    \"ingress\"\n  ],\n  \"notes\": \"Host-header ALB listener rule (prio 20, garrison.dalesackrider.com) forwarding Cloudflare Access-gated traffic to Agent Garrison :3000.\",\n  \"_source\": \"catalog/governance/relationships/relationship-alb-routes-to-garrison.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7QAES9Q-DEND\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Agent Garrison (garrison.dalesackrider.com)\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-Z0Z4\",\n  \"targetInterface\": \"Garrison 3D web UI\",\n  \"targetListener\": \"01M8ZY05PG-7GYJ\",\n  \"label\": \"routes garrison.dalesackrider.com to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :3000\",\n  \"direction\": \"synchronous\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"garrison\",\n    \"ingress\"\n  ],\n  \"notes\": \"ALB HTTPS host-header rule priority 20. HTTPS GET https://garrison.dalesackrider.com/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login.\",\n  \"_source\": \"catalog/governance/relationships/relationship-alb-routes-to-garrison.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -25771,7 +26944,7 @@ window.DRAFT_BROWSER_DATA = {
     {
       "id": "01M7KQAQCD-3CBS",
       "uid": "01M7KQAQCD-3CBS",
-      "name": "AWS ALB factory-prod \u2192 Web Console",
+      "name": "AWS ALB factory-prod \u2192 Web Console (factory-dashboard.dalesackrider.com, legacy alias)",
       "aliases": [],
       "type": "relationship",
       "typeLabel": "Relationship",
@@ -25820,7 +26993,7 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "ardCategory": "",
       "internalComponents": [],
-      "notes": "Host-header ALB listener rule (prio 10, factory-dashboard.dalesackrider.com) forwarding Cloudflare-fronted dashboard traffic to Console :3000.",
+      "notes": "ALB HTTPS host-header rule priority 10. factory-dashboard.dalesackrider.com is the legacy console alias and remains FACTORY_LOGIN_BASE_URL until agent-factory #669. HTTPS GET / on 2026-12-04 (America/Phoenix) returned 302 to /login (Cloudflare orange-cloud).",
       "requirements": [],
       "implementations": [],
       "appliesTo": {},
@@ -25866,7 +27039,7 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-3CBS\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Web Console\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-VPCD\",\n  \"label\": \"routes ingress to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :3000\",\n  \"direction\": \"synchronous\",\n  \"flow\": \"outbound\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"ingress\"\n  ],\n  \"notes\": \"Host-header ALB listener rule (prio 10, factory-dashboard.dalesackrider.com) forwarding Cloudflare-fronted dashboard traffic to Console :3000.\",\n  \"_source\": \"catalog/governance/relationships/relationship-cloudflare-alb-ingress-routes-to-console.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-3CBS\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Web Console (factory-dashboard.dalesackrider.com, legacy alias)\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-VPCD\",\n  \"targetInterface\": \"Factory web shell\",\n  \"targetListener\": \"01M8ZY05PG-PPFZ\",\n  \"label\": \"routes ingress to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :3000\",\n  \"direction\": \"synchronous\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"ingress\"\n  ],\n  \"notes\": \"ALB HTTPS host-header rule priority 10. factory-dashboard.dalesackrider.com is the legacy console alias and remains FACTORY_LOGIN_BASE_URL until agent-factory #669. HTTPS GET / on 2026-12-04 (America/Phoenix) returned 302 to /login (Cloudflare orange-cloud).\",\n  \"_source\": \"catalog/governance/relationships/relationship-cloudflare-alb-ingress-routes-to-console.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -25874,7 +27047,7 @@ window.DRAFT_BROWSER_DATA = {
     {
       "id": "01M7KQAQCD-9JK7",
       "uid": "01M7KQAQCD-9JK7",
-      "name": "AWS ALB factory-prod \u2192 Control Plane",
+      "name": "AWS ALB factory-prod \u2192 Control Plane (default host, including agent-factory.beercanlabs.com)",
       "aliases": [],
       "type": "relationship",
       "typeLabel": "Relationship",
@@ -25922,7 +27095,7 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "ardCategory": "",
       "internalComponents": [],
-      "notes": "Default HTTPS TLS 1.3 ALB target forwarding Cloudflare-verified Access sessions, rewritten Bearer fk_ API calls, signature-verified webhooks (/api/v1/hooks/*), OAuth 2.1 AS routes, and MCP requests from ALB :443 to Control Plane :8088 while probing :8089.",
+      "notes": "Default HTTPS listener action and the dummy ECS-validation path (priority 99) forward to the control-plane target group (factory-prod-cp). agent-factory.beercanlabs.com uses this default (HTTPS GET on 2026-12-04, America/Phoenix, returned 302 to the beercanlabs Cloudflare Access login). The factory, auth, api, and factory-dashboard hosts are not this rule; they go to the Web Console under priorities 10 and 12.",
       "requirements": [],
       "implementations": [],
       "appliesTo": {},
@@ -25968,7 +27141,7 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-9JK7\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Control Plane\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-EJWB\",\n  \"label\": \"routes ingress to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :8088 (health :8089)\",\n  \"direction\": \"synchronous\",\n  \"flow\": \"outbound\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"ingress\"\n  ],\n  \"notes\": \"Default HTTPS TLS 1.3 ALB target forwarding Cloudflare-verified Access sessions, rewritten Bearer fk_ API calls, signature-verified webhooks (/api/v1/hooks/*), OAuth 2.1 AS routes, and MCP requests from ALB :443 to Control Plane :8088 while probing :8089.\",\n  \"_source\": \"catalog/governance/relationships/relationship-cloudflare-alb-ingress-routes-to-control-plane.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-9JK7\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Control Plane (default host, including agent-factory.beercanlabs.com)\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-EJWB\",\n  \"targetInterface\": \"Headless Neck REST & OpenAPI 3.1\",\n  \"targetListener\": \"01M8ZY05PG-8EA7\",\n  \"label\": \"routes the default host to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :8088 (health :8089)\",\n  \"direction\": \"synchronous\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"ingress\"\n  ],\n  \"notes\": \"Default HTTPS listener action and the dummy ECS-validation path (priority 99) forward to the control-plane target group (factory-prod-cp). agent-factory.beercanlabs.com uses this default (HTTPS GET on 2026-12-04, America/Phoenix, returned 302 to the beercanlabs Cloudflare Access login). The factory, auth, api, and factory-dashboard hosts are not this rule; they go to the Web Console under priorities 10 and 12.\",\n  \"_source\": \"catalog/governance/relationships/relationship-cloudflare-alb-ingress-routes-to-control-plane.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -26070,7 +27243,7 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-GQNC\",\n  \"type\": \"relationship\",\n  \"name\": \"Web Console \\u2192 Control Plane\",\n  \"source\": \"01M7GWXKXW-VPCD\",\n  \"target\": \"01M7GWXKXW-EJWB\",\n  \"label\": \"calls\",\n  \"technology\": \"HTTP (:8088)\",\n  \"direction\": \"synchronous\",\n  \"flow\": \"outbound\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"headless-neck\"\n  ],\n  \"notes\": \"Zero-secret pass-through proxy forwarding caller cf-access-jwt-assertion or Bearer credentials over Cloud Map (factory.internal) to /api/v1/*, /login, OAuth 2.1 AS, and /mcp*.\",\n  \"_source\": \"catalog/governance/relationships/relationship-console-proxies-to-control-plane.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-GQNC\",\n  \"type\": \"relationship\",\n  \"name\": \"Web Console \\u2192 Control Plane\",\n  \"source\": \"01M7GWXKXW-VPCD\",\n  \"target\": \"01M7GWXKXW-EJWB\",\n  \"targetInterface\": \"Headless Neck REST & OpenAPI 3.1\",\n  \"targetListener\": \"01M8ZY05PG-8EA7\",\n  \"label\": \"calls\",\n  \"technology\": \"HTTP (:8088)\",\n  \"direction\": \"synchronous\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"headless-neck\"\n  ],\n  \"notes\": \"Zero-secret pass-through proxy forwarding caller cf-access-jwt-assertion or Bearer credentials over Cloud Map (factory.internal) to /api/v1/*, /login, OAuth 2.1 AS, and /mcp*.\",\n  \"_source\": \"catalog/governance/relationships/relationship-console-proxies-to-control-plane.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -28530,6 +29703,109 @@ window.DRAFT_BROWSER_DATA = {
       "inboundRelationships": []
     },
     {
+      "id": "01M8ZY05PJ-Y0RP",
+      "uid": "01M8ZY05PJ-Y0RP",
+      "name": "Gatekeeper Ingress \u2192 Buzz group-chat relay",
+      "aliases": [],
+      "type": "relationship",
+      "typeLabel": "Relationship",
+      "filterType": "relationship",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "",
+      "version": "",
+      "catalogStatus": "complete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {},
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/governance/relationships/relationship-gatekeeper-ingress-connects-to-buzz-relay.yaml",
+      "tags": [
+        "agent-factory",
+        "buzz",
+        "a2a"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": "The running gatekeeper-ingress task factory-prod-gatekeeper-ingress:155 sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com (verified 2026-12-04, America/Phoenix). The relay is the self-hosted Lightsail instance buzz-relay, not an ECS service.",
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWXKXW-7W49",
+          "path": "source"
+        },
+        {
+          "target": "01M8ZY05PK-YSRA",
+          "path": "target"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PJ-Y0RP\",\n  \"type\": \"relationship\",\n  \"name\": \"Gatekeeper Ingress \\u2192 Buzz group-chat relay\",\n  \"source\": \"01M7GWXKXW-7W49\",\n  \"target\": \"01M8ZY05PK-YSRA\",\n  \"targetListener\": \"01M8ZY05PF-Y3MR\",\n  \"label\": \"connects to\",\n  \"technology\": \"WebSocket over TLS (wss://buzz.dalesackrider.com)\",\n  \"direction\": \"event\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"buzz\",\n    \"a2a\"\n  ],\n  \"notes\": \"The running gatekeeper-ingress task factory-prod-gatekeeper-ingress:155 sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com (verified 2026-12-04, America/Phoenix). The relay is the self-hosted Lightsail instance buzz-relay, not an ECS service.\",\n  \"_source\": \"catalog/governance/relationships/relationship-gatekeeper-ingress-connects-to-buzz-relay.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
       "id": "01M7KQAQCD-PND8",
       "uid": "01M7KQAQCD-PND8",
       "name": "Gatekeeper Ingress \u2192 Discord Bot API & Gateway (Gateway WebSocket)",
@@ -30687,6 +31963,129 @@ window.DRAFT_BROWSER_DATA = {
       "inboundRelationships": []
     },
     {
+      "id": "01M8ZY05PK-YSRA",
+      "uid": "01M8ZY05PK-YSRA",
+      "name": "Buzz group-chat relay (buzz.dalesackrider.com)",
+      "aliases": [
+        "Buzz relay"
+      ],
+      "type": "system",
+      "typeLabel": "System",
+      "filterType": "system",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Self-hosted Buzz Tier 2 group-chat relay for the factory, reached at wss://buzz.dalesackrider.com. It runs on the AWS Lightsail instance buzz-relay (Ubuntu, us-east-1), not on factory-prod ECS.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#1f8a5b",
+      "source": "catalog/governance/systems/system-buzz-relay.yaml",
+      "tags": [
+        "buzz",
+        "a2a",
+        "agent-factory"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "Verified 2026-12-04 (America/Phoenix): Lightsail instance buzz-relay is running; the running gatekeeper-ingress task (factory-prod-gatekeeper-ingress:155) sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com; HTTPS GET https://buzz.dalesackrider.com/ returned 200 and was not fronted by Cloudflare. Terraform is in BeerCanLabs/submind-aws infra/buzz-lightsail."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [],
+      "referencedBy": [
+        {
+          "source": "01M8ZY05PF-Y3MR",
+          "path": "owner.ref"
+        },
+        {
+          "source": "01M8ZY05PJ-Y0RP",
+          "path": "target"
+        }
+      ],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PK-YSRA\",\n  \"type\": \"system\",\n  \"name\": \"Buzz group-chat relay (buzz.dalesackrider.com)\",\n  \"aliases\": [\n    \"Buzz relay\"\n  ],\n  \"description\": \"Self-hosted Buzz Tier 2 group-chat relay for the factory, reached at wss://buzz.dalesackrider.com. It runs on the AWS Lightsail instance buzz-relay (Ubuntu, us-east-1), not on factory-prod ECS.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"buzz\",\n    \"a2a\",\n    \"agent-factory\"\n  ],\n  \"notes\": {\n    \"verification\": \"Verified 2026-12-04 (America/Phoenix): Lightsail instance buzz-relay is running; the running gatekeeper-ingress task (factory-prod-gatekeeper-ingress:155) sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com; HTTPS GET https://buzz.dalesackrider.com/ returned 200 and was not fronted by Cloudflare. Terraform is in BeerCanLabs/submind-aws infra/buzz-lightsail.\"\n  },\n  \"_source\": \"catalog/governance/systems/system-buzz-relay.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": [
+        {
+          "uid": "01M8ZY05PJ-Y0RP",
+          "name": "Gatekeeper Ingress \u2192 Buzz group-chat relay",
+          "label": "connects to",
+          "technology": "WebSocket over TLS (wss://buzz.dalesackrider.com)",
+          "direction": "event",
+          "targetUid": "01M8ZY05PK-YSRA",
+          "targetName": "Buzz group-chat relay (buzz.dalesackrider.com)",
+          "capabilities": [],
+          "sourceUid": "01M7GWXKXW-7W49",
+          "sourceName": "Gatekeeper Ingress"
+        }
+      ]
+    },
+    {
       "id": "01M7GTBMQS-YYDW",
       "uid": "01M7GTBMQS-YYDW",
       "name": "Household Print Queue & Spooler Service",
@@ -32028,6 +33427,209 @@ window.DRAFT_BROWSER_DATA = {
       ]
     },
     {
+      "id": "01M8ZY05PK-Q6H6",
+      "uid": "01M8ZY05PK-Q6H6",
+      "name": "AWS Lightsail VM (buzz-relay)",
+      "aliases": [],
+      "type": "host",
+      "typeLabel": "Host",
+      "filterType": "host",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Ubuntu Lightsail instance buzz-relay in us-east-1 that hosts the self-hosted Buzz relay at buzz.dalesackrider.com.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#1f8a5b",
+      "source": "catalog/shared-services/hosts/host-aws-lightsail-buzz-relay.yaml",
+      "tags": [
+        "host",
+        "aws",
+        "lightsail",
+        "buzz"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "aws lightsail get-instances on 2026-12-04 (America/Phoenix) in account ending 2296 (us-east-1): instance buzz-relay, blueprint Ubuntu, state running. Provisioned from BeerCanLabs/submind-aws infra/buzz-lightsail.",
+        "incomplete": "Instance size, static IP attachment, and TLS termination were not reviewed."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PK-Q6H6\",\n  \"type\": \"host\",\n  \"name\": \"AWS Lightsail VM (buzz-relay)\",\n  \"description\": \"Ubuntu Lightsail instance buzz-relay in us-east-1 that hosts the self-hosted Buzz relay at buzz.dalesackrider.com.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"host\",\n    \"aws\",\n    \"lightsail\",\n    \"buzz\"\n  ],\n  \"serviceRole\": \"instance\",\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"aws lightsail get-instances on 2026-12-04 (America/Phoenix) in account ending 2296 (us-east-1): instance buzz-relay, blueprint Ubuntu, state running. Provisioned from BeerCanLabs/submind-aws infra/buzz-lightsail.\",\n    \"incomplete\": \"Instance size, static IP attachment, and TLS termination were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/hosts/host-aws-lightsail-buzz-relay.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
+      "id": "01M8ZY05PK-XZMA",
+      "uid": "01M8ZY05PK-XZMA",
+      "name": "Cloudflare Pages Static Host (dalesackrider-knowledge)",
+      "aliases": [],
+      "type": "host",
+      "typeLabel": "Host",
+      "filterType": "host",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Managed static site hosting on Cloudflare Pages for knowledge.dalesackrider.com (project dalesackrider-knowledge). Sign-in is the factory front door at auth.dalesackrider.com, not Cloudflare Access.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#1f8a5b",
+      "source": "catalog/shared-services/hosts/host-cloudflare-pages-dalesackrider-knowledge.yaml",
+      "tags": [
+        "host",
+        "cloudflare",
+        "cloudflare-pages",
+        "static-hosting",
+        "knowledge"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "BeerCanLabs/knowledge buildspec.yml deploys the dalesackrider/ bundle to Cloudflare Pages project dalesackrider-knowledge. HTTPS GET https://knowledge.dalesackrider.com/ on 2026-12-04 (America/Phoenix) returned 302 to https://auth.dalesackrider.com/authorize.",
+        "incomplete": "Pages project settings and custom-domain records were not read (no Cloudflare API access used)."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PK-XZMA\",\n  \"type\": \"host\",\n  \"name\": \"Cloudflare Pages Static Host (dalesackrider-knowledge)\",\n  \"description\": \"Managed static site hosting on Cloudflare Pages for knowledge.dalesackrider.com (project dalesackrider-knowledge). Sign-in is the factory front door at auth.dalesackrider.com, not Cloudflare Access.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"host\",\n    \"cloudflare\",\n    \"cloudflare-pages\",\n    \"static-hosting\",\n    \"knowledge\"\n  ],\n  \"serviceRole\": \"instance\",\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"BeerCanLabs/knowledge buildspec.yml deploys the dalesackrider/ bundle to Cloudflare Pages project dalesackrider-knowledge. HTTPS GET https://knowledge.dalesackrider.com/ on 2026-12-04 (America/Phoenix) returned 302 to https://auth.dalesackrider.com/authorize.\",\n    \"incomplete\": \"Pages project settings and custom-domain records were not read (no Cloudflare API access used).\"\n  },\n  \"_source\": \"catalog/shared-services/hosts/host-cloudflare-pages-dalesackrider-knowledge.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
       "id": "01M7GWTG2S-G6RH",
       "uid": "01M7GWTG2S-G6RH",
       "name": "Cloudflare Pages Static Host (beercanlabs-knowledge)",
@@ -32038,7 +33640,7 @@ window.DRAFT_BROWSER_DATA = {
       "category": "",
       "deliveryModel": "",
       "domain": "",
-      "description": "Managed static site hosting on Cloudflare Pages. Serves knowledge.beercanlabs.ai behind Cloudflare Access.",
+      "description": "Managed static site hosting on Cloudflare Pages. Serves knowledge.beercanlabs.ai (project beercanlabs-knowledge) behind Cloudflare Access. This host is not used for knowledge.dalesackrider.com, which has its own Pages project and factory sign-in.",
       "version": "",
       "catalogStatus": "incomplete",
       "lifecycleStatus": "preferred",
@@ -32085,7 +33687,7 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Deploy workflow read from BeerCanLabs/knowledge .github/workflows/deploy.yml (wrangler pages deploy, project beercanlabs-knowledge). HTTPS probe on 2026-11-15 returned server cloudflare and a 302 to the beercanlabs Cloudflare Access login.",
+        "verification": "BeerCanLabs/knowledge buildspec.yml deploys the root bundle to project beercanlabs-knowledge. HTTPS GET https://knowledge.beercanlabs.ai/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login.",
         "correction": "The knowledge site is on Cloudflare Pages, not GitHub Pages (the repository has no GitHub Pages site).",
         "incomplete": "Cloudflare Pages project settings, build config and custom-domain records were not read (no Cloudflare API access used)."
       },
@@ -32125,7 +33727,7 @@ window.DRAFT_BROWSER_DATA = {
       "hasRiskRef": false,
       "outboundRefs": [],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2S-G6RH\",\n  \"type\": \"host\",\n  \"name\": \"Cloudflare Pages Static Host (beercanlabs-knowledge)\",\n  \"description\": \"Managed static site hosting on Cloudflare Pages. Serves knowledge.beercanlabs.ai behind Cloudflare Access.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"host\",\n    \"cloudflare\",\n    \"cloudflare-pages\",\n    \"static-hosting\",\n    \"serverless\"\n  ],\n  \"serviceRole\": \"instance\",\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Deploy workflow read from BeerCanLabs/knowledge .github/workflows/deploy.yml (wrangler pages deploy, project beercanlabs-knowledge). HTTPS probe on 2026-11-15 returned server cloudflare and a 302 to the beercanlabs Cloudflare Access login.\",\n    \"correction\": \"The knowledge site is on Cloudflare Pages, not GitHub Pages (the repository has no GitHub Pages site).\",\n    \"incomplete\": \"Cloudflare Pages project settings, build config and custom-domain records were not read (no Cloudflare API access used).\"\n  },\n  \"_source\": \"catalog/shared-services/hosts/host-cloudflare-pages-knowledge.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2S-G6RH\",\n  \"type\": \"host\",\n  \"name\": \"Cloudflare Pages Static Host (beercanlabs-knowledge)\",\n  \"description\": \"Managed static site hosting on Cloudflare Pages. Serves knowledge.beercanlabs.ai (project beercanlabs-knowledge) behind Cloudflare Access. This host is not used for knowledge.dalesackrider.com, which has its own Pages project and factory sign-in.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"host\",\n    \"cloudflare\",\n    \"cloudflare-pages\",\n    \"static-hosting\",\n    \"serverless\"\n  ],\n  \"serviceRole\": \"instance\",\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"BeerCanLabs/knowledge buildspec.yml deploys the root bundle to project beercanlabs-knowledge. HTTPS GET https://knowledge.beercanlabs.ai/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login.\",\n    \"correction\": \"The knowledge site is on Cloudflare Pages, not GitHub Pages (the repository has no GitHub Pages site).\",\n    \"incomplete\": \"Cloudflare Pages project settings, build config and custom-domain records were not read (no Cloudflare API access used).\"\n  },\n  \"_source\": \"catalog/shared-services/hosts/host-cloudflare-pages-knowledge.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -32742,8 +34344,11 @@ window.DRAFT_BROWSER_DATA = {
     {
       "id": "01M7GWTG2T-M2Q0",
       "uid": "01M7GWTG2T-M2Q0",
-      "name": "AWS Application Load Balancer - factory-prod",
-      "aliases": [],
+      "name": "ALB factory-prod (auth, api, factory)",
+      "aliases": [
+        "AWS Application Load Balancer - factory-prod",
+        "factory-prod ALB"
+      ],
       "type": "network_service",
       "typeLabel": "NetworkService / Paas",
       "filterType": "network_service",
@@ -32801,11 +34406,11 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).",
+        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).",
         "listeners": "HTTP 80 (default action 301 redirect to HTTPS 443, verified 2026-11-29) and HTTPS 443.",
         "routing": "Host rules on the HTTPS listener: prio 10 factory-dashboard.dalesackrider.com -> console; prio 12 factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com -> console; prio 20 garrison.dalesackrider.com -> garrison; prio 30 cc.dalesackrider.com -> closing-climb-prod; default and a dummy ECS-validation path -> control-plane (factory-prod-cp).",
-        "certificates": "ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com (certificate inventory last reviewed 2026-11-15, not re-read on 2026-11-29).",
-        "edge": "factory-dashboard, factory, auth, api, and garrison hostnames answered through Cloudflare (server: cloudflare) on 2026-11-29. Cloudflare DNS origin records were not read.",
+        "certificates": "ACM certificates attached to the HTTPS listener, re-read on 2026-12-04 \u2014 *.dalesackrider.com, submind-aws.dalesackrider.com, and agent-factory.beercanlabs.com (default).",
+        "edge": "factory-dashboard, factory, auth, api, garrison, and agent-factory.beercanlabs.com answered through Cloudflare (server: cloudflare) on 2026-12-04. Public DNS was not read from Route53 (this account has only the private zone factory.internal); origin records were not read from Cloudflare.",
         "provisioning": "Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage.",
         "incomplete": "Security group rules and WAF association were not reviewed."
       },
@@ -32855,6 +34460,26 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].exposedThrough[1]"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[2].exposedThrough[1]"
+        },
+        {
+          "source": "01M8ZY05PH-M0NW",
+          "path": "source"
+        },
+        {
+          "source": "01M8ZY05PH-7C3Q",
+          "path": "source"
+        },
+        {
+          "source": "01M8ZY05PH-GS69",
+          "path": "source"
+        },
+        {
           "source": "01M7QAES9Q-DEND",
           "path": "source"
         },
@@ -32867,13 +34492,43 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-M2Q0\",\n  \"type\": \"network_service\",\n  \"name\": \"AWS Application Load Balancer - factory-prod\",\n  \"description\": \"Internet-facing ALB that is the AWS origin behind the Cloudflare edge for Agent Factory and Closing Climb hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"alb\",\n    \"load-balancer\",\n    \"ingress\",\n    \"agent-factory\",\n    \"closing-climb\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Elastic Load Balancing Application Load Balancer\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"networkFunction\": \"Layer 7 host-based routing and TLS termination for the factory-prod ECS services.\",\n  \"protocols\": [\n    \"HTTPS\",\n    \"HTTP\"\n  ],\n  \"capabilities\": [\n    \"01KSWVZSZ5-M0FR\",\n    \"01KT0XNZEY-RVTG\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).\",\n    \"listeners\": \"HTTP 80 (default action 301 redirect to HTTPS 443, verified 2026-11-29) and HTTPS 443.\",\n    \"routing\": \"Host rules on the HTTPS listener: prio 10 factory-dashboard.dalesackrider.com -> console; prio 12 factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com -> console; prio 20 garrison.dalesackrider.com -> garrison; prio 30 cc.dalesackrider.com -> closing-climb-prod; default and a dummy ECS-validation path -> control-plane (factory-prod-cp).\",\n    \"certificates\": \"ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com (certificate inventory last reviewed 2026-11-15, not re-read on 2026-11-29).\",\n    \"edge\": \"factory-dashboard, factory, auth, api, and garrison hostnames answered through Cloudflare (server: cloudflare) on 2026-11-29. Cloudflare DNS origin records were not read.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage.\",\n    \"incomplete\": \"Security group rules and WAF association were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/network-services/network-service-aws-alb-factory-prod.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-M2Q0\",\n  \"type\": \"network_service\",\n  \"name\": \"ALB factory-prod (auth, api, factory)\",\n  \"aliases\": [\n    \"AWS Application Load Balancer - factory-prod\",\n    \"factory-prod ALB\"\n  ],\n  \"description\": \"Internet-facing ALB that is the AWS origin behind the Cloudflare edge for Agent Factory and Closing Climb hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"alb\",\n    \"load-balancer\",\n    \"ingress\",\n    \"agent-factory\",\n    \"closing-climb\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Elastic Load Balancing Application Load Balancer\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"networkFunction\": \"Layer 7 host-based routing and TLS termination for the factory-prod ECS services.\",\n  \"protocols\": [\n    \"HTTPS\",\n    \"HTTP\"\n  ],\n  \"capabilities\": [\n    \"01KSWVZSZ5-M0FR\",\n    \"01KT0XNZEY-RVTG\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"listeners\": [\n    {\n      \"name\": \"factory.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Browser console and UX heads. Host-header rule priority 12 forwards to the Web Console.\"\n    },\n    {\n      \"name\": \"auth.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Factory sign-in and OAuth 2.1 / OIDC front door. Host-header rule priority 12 forwards to the Web Console, which proxies login and OIDC to the Control Plane.\"\n    },\n    {\n      \"name\": \"api.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Public API and MCP neck (FACTORY_PUBLIC_BASE_URL). Host-header rule priority 12 forwards to the Web Console, which proxies /api/v1, /mcp, OAuth, and webhooks to the Control Plane.\"\n    },\n    {\n      \"name\": \"factory-dashboard.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Legacy console alias and current FACTORY_LOGIN_BASE_URL until agent-factory\"\n    },\n    {\n      \"name\": \"garrison.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Agent Garrison UI. Host-header rule priority 20 forwards to the garrison target group.\"\n    },\n    {\n      \"name\": \"cc.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Closing Climb. Host-header rule priority 30 forwards to the closing-climb-prod target group.\"\n    },\n    {\n      \"name\": \"default HTTPS\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Default action (and a dummy ECS-validation path at priority 99) forwards to the control-plane target group, including agent-factory.beercanlabs.com.\"\n    },\n    {\n      \"name\": \"HTTP to HTTPS redirect\",\n      \"protocol\": \"HTTP\",\n      \"port\": 80,\n      \"description\": \"Default action redirects to HTTPS 443.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).\",\n    \"listeners\": \"HTTP 80 (default action 301 redirect to HTTPS 443, verified 2026-11-29) and HTTPS 443.\",\n    \"routing\": \"Host rules on the HTTPS listener: prio 10 factory-dashboard.dalesackrider.com -> console; prio 12 factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com -> console; prio 20 garrison.dalesackrider.com -> garrison; prio 30 cc.dalesackrider.com -> closing-climb-prod; default and a dummy ECS-validation path -> control-plane (factory-prod-cp).\",\n    \"certificates\": \"ACM certificates attached to the HTTPS listener, re-read on 2026-12-04 \\u2014 *.dalesackrider.com, submind-aws.dalesackrider.com, and agent-factory.beercanlabs.com (default).\",\n    \"edge\": \"factory-dashboard, factory, auth, api, garrison, and agent-factory.beercanlabs.com answered through Cloudflare (server: cloudflare) on 2026-12-04. Public DNS was not read from Route53 (this account has only the private zone factory.internal); origin records were not read from Cloudflare.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage.\",\n    \"incomplete\": \"Security group rules and WAF association were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/network-services/network-service-aws-alb-factory-prod.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
+          "uid": "01M8ZY05PH-M0NW",
+          "name": "AWS ALB factory-prod \u2192 Web Console (api.dalesackrider.com)",
+          "label": "routes api.dalesackrider.com (API and MCP neck) to",
+          "technology": "HTTPS :443 \u2192 HTTP :3000",
+          "direction": "synchronous",
+          "targetUid": "01M7GWXKXW-VPCD",
+          "targetName": "Web Console (factory, auth, api)",
+          "capabilities": []
+        },
+        {
+          "uid": "01M8ZY05PH-7C3Q",
+          "name": "AWS ALB factory-prod \u2192 Web Console (auth.dalesackrider.com)",
+          "label": "routes auth.dalesackrider.com (login and OIDC) to",
+          "technology": "HTTPS :443 \u2192 HTTP :3000",
+          "direction": "synchronous",
+          "targetUid": "01M7GWXKXW-VPCD",
+          "targetName": "Web Console (factory, auth, api)",
+          "capabilities": []
+        },
+        {
+          "uid": "01M8ZY05PH-GS69",
+          "name": "AWS ALB factory-prod \u2192 Web Console (factory.dalesackrider.com)",
+          "label": "routes factory.dalesackrider.com to",
+          "technology": "HTTPS :443 \u2192 HTTP :3000",
+          "direction": "synchronous",
+          "targetUid": "01M7GWXKXW-VPCD",
+          "targetName": "Web Console (factory, auth, api)",
+          "capabilities": []
+        },
+        {
           "uid": "01M7QAES9Q-DEND",
-          "name": "AWS ALB factory-prod \u2192 Agent Garrison",
-          "label": "routes ingress to",
+          "name": "AWS ALB factory-prod \u2192 Agent Garrison (garrison.dalesackrider.com)",
+          "label": "routes garrison.dalesackrider.com to",
           "technology": "HTTPS :443 \u2192 HTTP :3000",
           "direction": "synchronous",
           "targetUid": "01M7GWXKXW-Z0Z4",
@@ -32882,18 +34537,18 @@ window.DRAFT_BROWSER_DATA = {
         },
         {
           "uid": "01M7KQAQCD-3CBS",
-          "name": "AWS ALB factory-prod \u2192 Web Console",
+          "name": "AWS ALB factory-prod \u2192 Web Console (factory-dashboard.dalesackrider.com, legacy alias)",
           "label": "routes ingress to",
           "technology": "HTTPS :443 \u2192 HTTP :3000",
           "direction": "synchronous",
           "targetUid": "01M7GWXKXW-VPCD",
-          "targetName": "Web Console",
+          "targetName": "Web Console (factory, auth, api)",
           "capabilities": []
         },
         {
           "uid": "01M7KQAQCD-9JK7",
-          "name": "AWS ALB factory-prod \u2192 Control Plane",
-          "label": "routes ingress to",
+          "name": "AWS ALB factory-prod \u2192 Control Plane (default host, including agent-factory.beercanlabs.com)",
+          "label": "routes the default host to",
           "technology": "HTTPS :443 \u2192 HTTP :8088 (health :8089)",
           "direction": "synchronous",
           "targetUid": "01M7GWXKXW-EJWB",
@@ -33130,6 +34785,14 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-01CD",
           "path": "runtimeSpec.dependencies[0].ref"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].exposedThrough[0]"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[2].exposedThrough[0]"
         },
         {
           "source": "01M7QAES9Q-RHA3",
@@ -33805,6 +35468,119 @@ window.DRAFT_BROWSER_DATA = {
       ]
     },
     {
+      "id": "01M8ZY05PM-S5FQ",
+      "uid": "01M8ZY05PM-S5FQ",
+      "name": "AWS CodeBuild - platform CI and deploy fallback",
+      "aliases": [],
+      "type": "runtime_service",
+      "typeLabel": "RuntimeService / Paas",
+      "filterType": "runtime_service",
+      "category": "",
+      "deliveryModel": "paas",
+      "domain": "",
+      "description": "CodeBuild projects used as CI and deploy fallback when GitHub Actions minutes are not used: submind-aws-ci, submind-aws-deploy-fallback, knowledge-ci, and agentic-sdlc-ci. These are separate from the factory-agent-builder, factory-skills-builder, and factory-skill-checker admission projects.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "Amazon Web Services",
+      "productName": "AWS CodeBuild",
+      "productVersion": "managed",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "aws-managed",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "iam",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "diamond",
+      "color": "#1f8a5b",
+      "source": "catalog/shared-services/runtime-services/runtime-service-aws-codebuild-platform-ci.yaml",
+      "tags": [
+        "aws",
+        "codebuild",
+        "ci",
+        "agent-factory"
+      ],
+      "ardCategory": "",
+      "internalComponents": [
+        {
+          "ref": "01M7KQAQCD-ZS7E",
+          "role": "function",
+          "configuration": "",
+          "notes": ""
+        }
+      ],
+      "notes": {
+        "verification": "aws codebuild list-projects on 2026-12-04 (America/Phoenix) in account ending 2296 (us-east-1) returned knowledge-ci, submind-aws-ci, submind-aws-deploy-fallback, and agentic-sdlc-ci, in addition to the admission builders. knowledge-ci is defined by BeerCanLabs/knowledge buildspec.yml (validates and, on main, deploys both knowledge sites). submind-aws-ci and submind-aws-deploy-fallback are documented in BeerCanLabs/submind-aws docs/CODEBUILD_CI.md and docs/CODEBUILD_FALLBACK.md.",
+        "incomplete": "Per-project IAM policies, VPC attachment, and build timeout/concurrency limits were not reviewed."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7KQAQCD-ZS7E",
+          "path": "primaryTechnologyComponent"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PM-S5FQ\",\n  \"type\": \"runtime_service\",\n  \"name\": \"AWS CodeBuild - platform CI and deploy fallback\",\n  \"description\": \"CodeBuild projects used as CI and deploy fallback when GitHub Actions minutes are not used: submind-aws-ci, submind-aws-deploy-fallback, knowledge-ci, and agentic-sdlc-ci. These are separate from the factory-agent-builder, factory-skills-builder, and factory-skill-checker admission projects.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"codebuild\",\n    \"ci\",\n    \"agent-factory\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"AWS CodeBuild\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"primaryTechnologyComponent\": \"01M7KQAQCD-ZS7E\",\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"aws codebuild list-projects on 2026-12-04 (America/Phoenix) in account ending 2296 (us-east-1) returned knowledge-ci, submind-aws-ci, submind-aws-deploy-fallback, and agentic-sdlc-ci, in addition to the admission builders. knowledge-ci is defined by BeerCanLabs/knowledge buildspec.yml (validates and, on main, deploys both knowledge sites). submind-aws-ci and submind-aws-deploy-fallback are documented in BeerCanLabs/submind-aws docs/CODEBUILD_CI.md and docs/CODEBUILD_FALLBACK.md.\",\n    \"incomplete\": \"Per-project IAM policies, VPC attachment, and build timeout/concurrency limits were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/runtime-services/runtime-service-aws-codebuild-platform-ci.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    {
       "id": "01M7GWTG2S-AC3R",
       "uid": "01M7GWTG2S-AC3R",
       "name": "AWS ECS Fargate Runtime - factory-prod",
@@ -34152,7 +35928,7 @@ window.DRAFT_BROWSER_DATA = {
         },
         {
           "uid": "K3K6BX46KE-5MV9",
-          "name": "Web Console \u2192 AWS ECS Fargate Runtime - factory-prod",
+          "name": "Web Console (factory, auth, api) \u2192 AWS ECS Fargate Runtime - factory-prod",
           "label": "runs on",
           "technology": "",
           "direction": "",
@@ -34160,7 +35936,7 @@ window.DRAFT_BROWSER_DATA = {
           "targetName": "AWS ECS Fargate Runtime - factory-prod",
           "capabilities": [],
           "sourceUid": "01M7GWXKXW-VPCD",
-          "sourceName": "Web Console"
+          "sourceName": "Web Console (factory, auth, api)"
         },
         {
           "uid": "37Y75386HP-XZ13",
@@ -34874,8 +36650,8 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "HTTPS probes on 2026-11-15: agent-factory.beercanlabs.com, garrison.dalesackrider.com and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access team login; submind-aws.dalesackrider.com returns 401 from Cloudflare. Re-probed 2026-11-29: garrison.dalesackrider.com still 302s to the beercanlabs Access team login; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com 302 to the factory /login path instead (factory-enforced login, consistent with the documented Access bypass on the dashboard host). agent-factory.beercanlabs.com and knowledge.beercanlabs.ai were not re-probed on 2026-11-29.",
-        "definition": "Access applications (factory front door, signature-verified webhooks bypass, API-key bypass) are defined in BeerCanLabs/agent-factory landing-zones/aws/cloudflare.tf. closing-climb-web validates Cloudflare Access OIDC tokens.",
+        "verification": "HTTPS GET probes on 2026-12-04 (America/Phoenix): garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai returned 302 to the beercanlabs Cloudflare Access team login. factory.dalesackrider.com, auth.dalesackrider.com, api.dalesackrider.com, and factory-dashboard.dalesackrider.com returned 302 to the factory /login path instead. knowledge.dalesackrider.com returned 302 to https://auth.dalesackrider.com/authorize and is not behind Cloudflare Access.",
+        "definition": "Access applications (including the remaining Access-gated hosts and signature-verified webhook or API-key bypasses) are defined in BeerCanLabs/agent-factory landing-zones/aws/cloudflare.tf. closing-climb-web validates Cloudflare Access OIDC tokens.",
         "incomplete": "Access policies, identity providers and service tokens were not read (no Cloudflare API access used)."
       },
       "requirements": [],
@@ -34928,7 +36704,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-VA2G\",\n  \"type\": \"runtime_service\",\n  \"name\": \"Cloudflare Access - BeerCanLabs Front Door\",\n  \"description\": \"Cloudflare Zero Trust Access in front of Agent Factory and BeerCanLabs web hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"cloudflare\",\n    \"zero-trust\",\n    \"access\",\n    \"front-door\",\n    \"agent-factory\"\n  ],\n  \"deliveryModel\": \"saas\",\n  \"vendor\": \"Cloudflare\",\n  \"productName\": \"Cloudflare Zero Trust Access\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"vendor-managed\",\n  \"authenticationModel\": \"oauth\",\n  \"capabilities\": [\n    \"01KQQ4Q026-MHJM\",\n    \"01KQQ4Q026-4JR6\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"HTTPS probes on 2026-11-15: agent-factory.beercanlabs.com, garrison.dalesackrider.com and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access team login; submind-aws.dalesackrider.com returns 401 from Cloudflare. Re-probed 2026-11-29: garrison.dalesackrider.com still 302s to the beercanlabs Access team login; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com 302 to the factory /login path instead (factory-enforced login, consistent with the documented Access bypass on the dashboard host). agent-factory.beercanlabs.com and knowledge.beercanlabs.ai were not re-probed on 2026-11-29.\",\n    \"definition\": \"Access applications (factory front door, signature-verified webhooks bypass, API-key bypass) are defined in BeerCanLabs/agent-factory landing-zones/aws/cloudflare.tf. closing-climb-web validates Cloudflare Access OIDC tokens.\",\n    \"incomplete\": \"Access policies, identity providers and service tokens were not read (no Cloudflare API access used).\"\n  },\n  \"_source\": \"catalog/shared-services/runtime-services/runtime-service-cloudflare-access.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-VA2G\",\n  \"type\": \"runtime_service\",\n  \"name\": \"Cloudflare Access - BeerCanLabs Front Door\",\n  \"description\": \"Cloudflare Zero Trust Access in front of Agent Factory and BeerCanLabs web hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"cloudflare\",\n    \"zero-trust\",\n    \"access\",\n    \"front-door\",\n    \"agent-factory\"\n  ],\n  \"deliveryModel\": \"saas\",\n  \"vendor\": \"Cloudflare\",\n  \"productName\": \"Cloudflare Zero Trust Access\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"vendor-managed\",\n  \"authenticationModel\": \"oauth\",\n  \"capabilities\": [\n    \"01KQQ4Q026-MHJM\",\n    \"01KQQ4Q026-4JR6\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"HTTPS GET probes on 2026-12-04 (America/Phoenix): garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai returned 302 to the beercanlabs Cloudflare Access team login. factory.dalesackrider.com, auth.dalesackrider.com, api.dalesackrider.com, and factory-dashboard.dalesackrider.com returned 302 to the factory /login path instead. knowledge.dalesackrider.com returned 302 to https://auth.dalesackrider.com/authorize and is not behind Cloudflare Access.\",\n    \"definition\": \"Access applications (including the remaining Access-gated hosts and signature-verified webhook or API-key bypasses) are defined in BeerCanLabs/agent-factory landing-zones/aws/cloudflare.tf. closing-climb-web validates Cloudflare Access OIDC tokens.\",\n    \"incomplete\": \"Access policies, identity providers and service tokens were not read (no Cloudflare API access used).\"\n  },\n  \"_source\": \"catalog/shared-services/runtime-services/runtime-service-cloudflare-access.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -35049,6 +36825,10 @@ window.DRAFT_BROWSER_DATA = {
       "referencedBy": [
         {
           "source": "01M7KQAQCD-WD0R",
+          "path": "primaryTechnologyComponent"
+        },
+        {
+          "source": "01M8ZY05PM-S5FQ",
           "path": "primaryTechnologyComponent"
         }
       ],
@@ -37144,7 +38924,7 @@ window.DRAFT_BROWSER_DATA = {
     {
       "id": "K3K6BX46KE-5MV9",
       "uid": "K3K6BX46KE-5MV9",
-      "name": "Web Console \u2192 AWS ECS Fargate Runtime - factory-prod",
+      "name": "Web Console (factory, auth, api) \u2192 AWS ECS Fargate Runtime - factory-prod",
       "aliases": [],
       "type": "relationship",
       "typeLabel": "Relationship",
@@ -37235,7 +39015,7 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"K3K6BX46KE-5MV9\",\n  \"type\": \"relationship\",\n  \"name\": \"Web Console \\u2192 AWS ECS Fargate Runtime - factory-prod\",\n  \"source\": \"01M7GWXKXW-VPCD\",\n  \"target\": \"01M7GWTG2S-AC3R\",\n  \"label\": \"runs on\",\n  \"notes\": \"Derived from runsOn field\",\n  \"catalogStatus\": \"complete\",\n  \"_source\": \"derived from catalog/engineering/product-components/product-component-factory-console.yaml [runsOn]\",\n  \"_derived\": true\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"K3K6BX46KE-5MV9\",\n  \"type\": \"relationship\",\n  \"name\": \"Web Console (factory, auth, api) \\u2192 AWS ECS Fargate Runtime - factory-prod\",\n  \"source\": \"01M7GWXKXW-VPCD\",\n  \"target\": \"01M7GWTG2S-AC3R\",\n  \"label\": \"runs on\",\n  \"notes\": \"Derived from runsOn field\",\n  \"catalogStatus\": \"complete\",\n  \"_source\": \"derived from catalog/engineering/product-components/product-component-factory-console.yaml [runsOn]\",\n  \"_derived\": true\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -56878,6 +58658,502 @@ window.DRAFT_BROWSER_DATA = {
         }
       ]
     },
+    "01M8ZY05PF-Y3MR": {
+      "id": "01M8ZY05PF-Y3MR",
+      "uid": "01M8ZY05PF-Y3MR",
+      "name": "buzz.dalesackrider.com relay",
+      "aliases": [],
+      "type": "listener",
+      "typeLabel": "Listener",
+      "filterType": "listener",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Self-hosted Buzz group-chat relay WebSocket at wss://buzz.dalesackrider.com, reached by Gatekeeper Ingress.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "other",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "kind": "external_system",
+        "ref": "01M8ZY05PK-YSRA"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/listeners/listener-buzz-relay-wss.yaml",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {},
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M8ZY05PK-YSRA",
+          "path": "owner.ref"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PF-Y3MR\",\n  \"type\": \"listener\",\n  \"name\": \"buzz.dalesackrider.com relay\",\n  \"owner\": {\n    \"kind\": \"external_system\",\n    \"ref\": \"01M8ZY05PK-YSRA\"\n  },\n  \"protocol\": \"WebSocket\",\n  \"port\": 443,\n  \"endpoint\": \"/\",\n  \"authenticationModel\": \"other\",\n  \"catalogStatus\": \"incomplete\",\n  \"description\": \"Self-hosted Buzz group-chat relay WebSocket at wss://buzz.dalesackrider.com, reached by Gatekeeper Ingress.\",\n  \"_source\": \"catalog/engineering/listeners/listener-buzz-relay-wss.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    "01M8ZY05PG-PPFZ": {
+      "id": "01M8ZY05PG-PPFZ",
+      "uid": "01M8ZY05PG-PPFZ",
+      "name": "factory, auth, api, and legacy factory-dashboard front door",
+      "aliases": [],
+      "type": "listener",
+      "typeLabel": "Listener",
+      "filterType": "listener",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Public Web Console shell the factory-prod ALB forwards to for factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), api.dalesackrider.com (API and MCP neck, proxied to the Control Plane), and the legacy alias factory-dashboard.dalesackrider.com. The console listens on :3000 and proxies /api/v1, /login, OAuth, and /mcp to the Control Plane, and /garrison to Agent Garrison.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "oauth",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "kind": "product_component",
+        "ref": "01M7GWXKXW-VPCD"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/listeners/listener-factory-console-web-shell.yaml",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "Live AWS ALB factory-prod HTTPS rules and HTTPS GET probes on 2026-12-04 (America/Phoenix). Priority 12 sends factory, auth, and api to the console target group; priority 10 sends the legacy factory-dashboard alias to the same target group."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWXKXW-VPCD",
+          "path": "owner.ref"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PG-PPFZ\",\n  \"type\": \"listener\",\n  \"name\": \"factory, auth, api, and legacy factory-dashboard front door\",\n  \"owner\": {\n    \"kind\": \"product_component\",\n    \"ref\": \"01M7GWXKXW-VPCD\"\n  },\n  \"protocol\": \"HTTP\",\n  \"port\": 3000,\n  \"endpoint\": \"/\",\n  \"authenticationModel\": \"oauth\",\n  \"catalogStatus\": \"incomplete\",\n  \"description\": \"Public Web Console shell the factory-prod ALB forwards to for factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), api.dalesackrider.com (API and MCP neck, proxied to the Control Plane), and the legacy alias factory-dashboard.dalesackrider.com. The console listens on :3000 and proxies /api/v1, /login, OAuth, and /mcp to the Control Plane, and /garrison to Agent Garrison.\",\n  \"notes\": {\n    \"verification\": \"Live AWS ALB factory-prod HTTPS rules and HTTPS GET probes on 2026-12-04 (America/Phoenix). Priority 12 sends factory, auth, and api to the console target group; priority 10 sends the legacy factory-dashboard alias to the same target group.\"\n  },\n  \"_source\": \"catalog/engineering/listeners/listener-factory-console-web-shell.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    "01M8ZY05PG-8EA7": {
+      "id": "01M8ZY05PG-8EA7",
+      "uid": "01M8ZY05PG-8EA7",
+      "name": "Headless Neck REST /api/v1",
+      "aliases": [],
+      "type": "listener",
+      "typeLabel": "Listener",
+      "filterType": "listener",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Control Plane fleet, agent, run, skill, budget, and topology API. Public clients reach this neck at api.dalesackrider.com; the Web Console proxies /api/v1/* to control-plane.factory.internal:8088. FACTORY_PUBLIC_BASE_URL on the running task is https://api.dalesackrider.com.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "oauth",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "kind": "product_component",
+        "ref": "01M7GWXKXW-EJWB"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/listeners/listener-factory-control-plane-api.yaml",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "Running control-plane task factory-prod-control-plane:243 on 2026-12-04 (America/Phoenix) sets FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET https://api.dalesackrider.com/.well-known/oauth-protected-resource returned 200."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWXKXW-EJWB",
+          "path": "owner.ref"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PG-8EA7\",\n  \"type\": \"listener\",\n  \"name\": \"Headless Neck REST /api/v1\",\n  \"owner\": {\n    \"kind\": \"product_component\",\n    \"ref\": \"01M7GWXKXW-EJWB\"\n  },\n  \"protocol\": \"REST\",\n  \"port\": 8088,\n  \"endpoint\": \"/api/v1\",\n  \"authenticationModel\": \"oauth\",\n  \"catalogStatus\": \"incomplete\",\n  \"description\": \"Control Plane fleet, agent, run, skill, budget, and topology API. Public clients reach this neck at api.dalesackrider.com; the Web Console proxies /api/v1/* to control-plane.factory.internal:8088. FACTORY_PUBLIC_BASE_URL on the running task is https://api.dalesackrider.com.\",\n  \"notes\": {\n    \"verification\": \"Running control-plane task factory-prod-control-plane:243 on 2026-12-04 (America/Phoenix) sets FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET https://api.dalesackrider.com/.well-known/oauth-protected-resource returned 200.\"\n  },\n  \"_source\": \"catalog/engineering/listeners/listener-factory-control-plane-api.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    "01M8ZY05PG-ZB4N": {
+      "id": "01M8ZY05PG-ZB4N",
+      "uid": "01M8ZY05PG-ZB4N",
+      "name": "Principal and cartridge MCP",
+      "aliases": [],
+      "type": "listener",
+      "typeLabel": "Listener",
+      "filterType": "listener",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Streamable HTTP Model Context Protocol surface for operators and IDEs (/mcp) and active agent runs (/mcp/run). Public address is the api.dalesackrider.com neck, proxied by the Web Console.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "oauth",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "kind": "product_component",
+        "ref": "01M7GWXKXW-EJWB"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/listeners/listener-factory-control-plane-mcp.yaml",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {},
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWXKXW-EJWB",
+          "path": "owner.ref"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PG-ZB4N\",\n  \"type\": \"listener\",\n  \"name\": \"Principal and cartridge MCP\",\n  \"owner\": {\n    \"kind\": \"product_component\",\n    \"ref\": \"01M7GWXKXW-EJWB\"\n  },\n  \"protocol\": \"HTTP\",\n  \"port\": 8088,\n  \"endpoint\": \"/mcp\",\n  \"authenticationModel\": \"oauth\",\n  \"catalogStatus\": \"incomplete\",\n  \"description\": \"Streamable HTTP Model Context Protocol surface for operators and IDEs (/mcp) and active agent runs (/mcp/run). Public address is the api.dalesackrider.com neck, proxied by the Web Console.\",\n  \"_source\": \"catalog/engineering/listeners/listener-factory-control-plane-mcp.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    "01M8ZY05PG-VS64": {
+      "id": "01M8ZY05PG-VS64",
+      "uid": "01M8ZY05PG-VS64",
+      "name": "auth.dalesackrider.com login and OIDC",
+      "aliases": [],
+      "type": "listener",
+      "typeLabel": "Listener",
+      "filterType": "listener",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Factory sign-in and OAuth 2.1 / OIDC authorization server, presented on auth.dalesackrider.com (login, /authorize, /token, /jwks, and discovery). The ALB sends that host to the Web Console, which proxies these paths to the Control Plane. factory.dalesackrider.com and auth.dalesackrider.com are the allowed login origins. factory-dashboard.dalesackrider.com remains FACTORY_LOGIN_BASE_URL until agent-factory #669.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "oauth",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "kind": "product_component",
+        "ref": "01M7GWXKXW-EJWB"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/listeners/listener-factory-control-plane-oidc.yaml",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "HTTPS GET probes on 2026-12-04 (America/Phoenix): auth.dalesackrider.com/ returned 302 to /login; /login, /.well-known/openid-configuration, and /jwks returned 200. The running control-plane task keeps FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE empty."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWXKXW-EJWB",
+          "path": "owner.ref"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PG-VS64\",\n  \"type\": \"listener\",\n  \"name\": \"auth.dalesackrider.com login and OIDC\",\n  \"owner\": {\n    \"kind\": \"product_component\",\n    \"ref\": \"01M7GWXKXW-EJWB\"\n  },\n  \"protocol\": \"REST\",\n  \"port\": 8088,\n  \"endpoint\": \"/.well-known/openid-configuration\",\n  \"authenticationModel\": \"oauth\",\n  \"catalogStatus\": \"incomplete\",\n  \"description\": \"Factory sign-in and OAuth 2.1 / OIDC authorization server, presented on auth.dalesackrider.com (login, /authorize, /token, /jwks, and discovery). The ALB sends that host to the Web Console, which proxies these paths to the Control Plane. factory.dalesackrider.com and auth.dalesackrider.com are the allowed login origins. factory-dashboard.dalesackrider.com remains FACTORY_LOGIN_BASE_URL until agent-factory #669.\",\n  \"notes\": {\n    \"verification\": \"HTTPS GET probes on 2026-12-04 (America/Phoenix): auth.dalesackrider.com/ returned 302 to /login; /login, /.well-known/openid-configuration, and /jwks returned 200. The running control-plane task keeps FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE empty.\"\n  },\n  \"_source\": \"catalog/engineering/listeners/listener-factory-control-plane-oidc.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
     "01M8NH524D-EQ8E": {
       "id": "01M8NH524D-EQ8E",
       "uid": "01M8NH524D-EQ8E",
@@ -56978,6 +59254,106 @@ window.DRAFT_BROWSER_DATA = {
       "outboundRelationships": [],
       "inboundRelationships": []
     },
+    "01M8ZY05PG-7GYJ": {
+      "id": "01M8ZY05PG-7GYJ",
+      "uid": "01M8ZY05PG-7GYJ",
+      "name": "garrison.dalesackrider.com web UI",
+      "aliases": [],
+      "type": "listener",
+      "typeLabel": "Listener",
+      "filterType": "listener",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Agent Garrison 3D UI on :3000. The factory-prod ALB host rule priority 20 sends garrison.dalesackrider.com here. The Web Console also proxies /garrison to garrison.factory.internal:3000.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "oauth",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "kind": "product_component",
+        "ref": "01M7GWXKXW-Z0Z4"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/listeners/listener-garrison-web-ui.yaml",
+      "tags": [],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "HTTPS GET https://garrison.dalesackrider.com/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login. ECS service garrison is still factory-prod-garrison:45."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWXKXW-Z0Z4",
+          "path": "owner.ref"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PG-7GYJ\",\n  \"type\": \"listener\",\n  \"name\": \"garrison.dalesackrider.com web UI\",\n  \"owner\": {\n    \"kind\": \"product_component\",\n    \"ref\": \"01M7GWXKXW-Z0Z4\"\n  },\n  \"protocol\": \"HTTP\",\n  \"port\": 3000,\n  \"endpoint\": \"/\",\n  \"authenticationModel\": \"oauth\",\n  \"catalogStatus\": \"incomplete\",\n  \"description\": \"Agent Garrison 3D UI on :3000. The factory-prod ALB host rule priority 20 sends garrison.dalesackrider.com here. The Web Console also proxies /garrison to garrison.factory.internal:3000.\",\n  \"notes\": {\n    \"verification\": \"HTTPS GET https://garrison.dalesackrider.com/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login. ECS service garrison is still factory-prod-garrison:45.\"\n  },\n  \"_source\": \"catalog/engineering/listeners/listener-garrison-web-ui.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
     "01M7QCY010-ZYH3": {
       "id": "01M7QCY010-ZYH3",
       "uid": "01M7QCY010-ZYH3",
@@ -56991,7 +59367,7 @@ window.DRAFT_BROWSER_DATA = {
       "category": "",
       "deliveryModel": "",
       "domain": "",
-      "description": "Cryptographic identity and token package (@beercanlabs/factory-auth): verifies Cloudflare Access RS256 assertions against team certs/AUD, mints and validates scoped fk_ API keys, OAuth 2.1 fk_at_/fk_rt_ tokens, and short-lived HS256 FACTORY_RUN_TOKEN cartridge run tokens.",
+      "description": "Cryptographic identity and token package (@beercanlabs/factory-auth): presents the factory sign-in and OAuth 2.1 / OIDC authorization server on auth.dalesackrider.com (proxied through the Web Console), still verifies Cloudflare Access RS256 assertions where Access remains in front (garrison.dalesackrider.com and agent-factory.beercanlabs.com), and mints scoped fk_ API keys, OAuth 2.1 tokens, and short-lived FACTORY_RUN_TOKEN cartridge run tokens.",
       "version": "",
       "catalogStatus": "incomplete",
       "lifecycleStatus": "preferred",
@@ -57038,6 +59414,7 @@ window.DRAFT_BROWSER_DATA = {
       "internalComponents": [],
       "notes": {
         "source": "packages/auth in BeerCanLabs/agent-factory; bundled into control-plane and gatekeeper containers.",
+        "verification": "HTTPS GET probes on 2026-12-04 (America/Phoenix): auth.dalesackrider.com/login, /.well-known/openid-configuration, and /jwks returned 200. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running control-plane task.",
         "incomplete": "Component-level maturity requirement evidence is tracked at the SDP level (01M15NEKT7-S14J)."
       },
       "requirements": [],
@@ -57094,7 +59471,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7QCY010-ZYH3\",\n  \"type\": \"product_component\",\n  \"name\": \"Auth & Token Authority\",\n  \"aliases\": [\n    \"Agent Factory Auth & Token Authority\"\n  ],\n  \"description\": \"Cryptographic identity and token package (@beercanlabs/factory-auth): verifies Cloudflare Access RS256 assertions against team certs/AUD, mints and validates scoped fk_ API keys, OAuth 2.1 fk_at_/fk_rt_ tokens, and short-lived HS256 FACTORY_RUN_TOKEN cartridge run tokens.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"library\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"tags\": [\n    \"agent-factory\",\n    \"auth\",\n    \"oauth21\",\n    \"cloudflare-access\"\n  ],\n  \"notes\": {\n    \"source\": \"packages/auth in BeerCanLabs/agent-factory; bundled into control-plane and gatekeeper containers.\",\n    \"incomplete\": \"Component-level maturity requirement evidence is tracked at the SDP level (01M15NEKT7-S14J).\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-auth.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7QCY010-ZYH3\",\n  \"type\": \"product_component\",\n  \"name\": \"Auth & Token Authority\",\n  \"aliases\": [\n    \"Agent Factory Auth & Token Authority\"\n  ],\n  \"description\": \"Cryptographic identity and token package (@beercanlabs/factory-auth): presents the factory sign-in and OAuth 2.1 / OIDC authorization server on auth.dalesackrider.com (proxied through the Web Console), still verifies Cloudflare Access RS256 assertions where Access remains in front (garrison.dalesackrider.com and agent-factory.beercanlabs.com), and mints scoped fk_ API keys, OAuth 2.1 tokens, and short-lived FACTORY_RUN_TOKEN cartridge run tokens.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"library\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"tags\": [\n    \"agent-factory\",\n    \"auth\",\n    \"oauth21\",\n    \"cloudflare-access\"\n  ],\n  \"notes\": {\n    \"source\": \"packages/auth in BeerCanLabs/agent-factory; bundled into control-plane and gatekeeper containers.\",\n    \"verification\": \"HTTPS GET probes on 2026-12-04 (America/Phoenix): auth.dalesackrider.com/login, /.well-known/openid-configuration, and /jwks returned 200. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running control-plane task.\",\n    \"incomplete\": \"Component-level maturity requirement evidence is tracked at the SDP level (01M15NEKT7-S14J).\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-auth.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -57772,8 +60149,9 @@ window.DRAFT_BROWSER_DATA = {
     "01M7GWXKXW-VPCD": {
       "id": "01M7GWXKXW-VPCD",
       "uid": "01M7GWXKXW-VPCD",
-      "name": "Web Console",
+      "name": "Web Console (factory, auth, api)",
       "aliases": [
+        "Web Console",
         "Agent Factory Console"
       ],
       "type": "product_component",
@@ -57827,10 +60205,10 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).",
-        "deployment": "ECS service console on factory-prod: FARGATE, task definition factory-prod-console:161 (image factory-console:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 3000, internal health port 3001, no container secrets, assignPublicIp ENABLED. GARRISON_UPSTREAM=http://garrison.factory.internal:3000. ALB host rules (prio 10 and 12) send factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com here. HTTPS probes of those four hosts on 2026-11-29 returned 302 to /login (Cloudflare orange-cloud).",
-        "source": "packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 5573403.",
-        "incomplete": "Overworld, Web Chat, and Connect are not registered in FACTORY_HEADS and are not served by this image."
+        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).",
+        "deployment": "ECS service console on factory-prod: FARGATE, task definition factory-prod-console:165 (image factory-console:0198d34, registered 2026-11-30 1:24 PM America/Phoenix), 512 CPU/1024 MB, port 3000, internal health port 3001, no container secrets, assignPublicIp ENABLED. GARRISON_UPSTREAM=http://garrison.factory.internal:3000. ALB host rules priority 10 and 12 send factory-dashboard.dalesackrider.com (legacy alias), factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) here. HTTPS GET probes of those four hosts on 2026-12-04 (America/Phoenix) returned 302 to /login (Cloudflare orange-cloud).",
+        "source": "packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb).",
+        "incomplete": "The running console task has no FACTORY_HEADS environment variable. Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head in this check. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found."
       },
       "requirements": [],
       "implementations": [],
@@ -57838,7 +60216,17 @@ window.DRAFT_BROWSER_DATA = {
       "inherits": "",
       "scalingUnits": [],
       "networkZones": [],
-      "ownedListeners": [],
+      "ownedListeners": [
+        {
+          "uid": "01M8ZY05PG-PPFZ",
+          "name": "factory, auth, api, and legacy factory-dashboard front door",
+          "protocol": "HTTP",
+          "port": 3000,
+          "endpoint": "/",
+          "authenticationModel": "oauth",
+          "catalogStatus": "incomplete"
+        }
+      ],
       "sdpConnections": [],
       "serviceGroups": [],
       "groupExposure": [],
@@ -57874,8 +60262,24 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
+          "source": "01M8ZY05PG-PPFZ",
+          "path": "owner.ref"
+        },
+        {
           "source": "01M15NEKT7-S14J",
           "path": "serviceGroups[2].deployableObjects[0].ref"
+        },
+        {
+          "source": "01M8ZY05PH-M0NW",
+          "path": "target"
+        },
+        {
+          "source": "01M8ZY05PH-7C3Q",
+          "path": "target"
+        },
+        {
+          "source": "01M8ZY05PH-GS69",
+          "path": "target"
         },
         {
           "source": "01M7KQAQCD-3CBS",
@@ -57890,7 +60294,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-VPCD\",\n  \"type\": \"product_component\",\n  \"name\": \"Web Console\",\n  \"aliases\": [\n    \"Agent Factory Console\"\n  ],\n  \"description\": \"First-party factory web shell (@beercanlabs/factory-console 0.2.0) on :3000. It serves the operations Console, proxies /garrison to Agent Garrison, and transparently proxies /api/v1, /login, OAuth 2.1 Authorization Server endpoints, and MCP surfaces to the Control Plane, forwarding the browser Host as x-forwarded-host so sign-in can finish on the host it started on.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"dashboard\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Factory web shell\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Public HTTP surface on :3000 for the Console SPA and first-party head switcher (Console and Garrison). Also presents proxied Control Plane /api/v1, /login, OAuth, and MCP paths, and a /garrison HTTP/WebSocket proxy to GARRISON_UPSTREAM. Unauthenticated HTML navigations go to /login. An internal liveness listener on FACTORY_CONSOLE_INTERNAL_HEALTH_PORT (3001) answers GET /healthz only.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).\",\n    \"deployment\": \"ECS service console on factory-prod: FARGATE, task definition factory-prod-console:161 (image factory-console:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 3000, internal health port 3001, no container secrets, assignPublicIp ENABLED. GARRISON_UPSTREAM=http://garrison.factory.internal:3000. ALB host rules (prio 10 and 12) send factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com here. HTTPS probes of those four hosts on 2026-11-29 returned 302 to /login (Cloudflare orange-cloud).\",\n    \"source\": \"packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 5573403.\",\n    \"incomplete\": \"Overworld, Web Chat, and Connect are not registered in FACTORY_HEADS and are not served by this image.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-console.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-VPCD\",\n  \"type\": \"product_component\",\n  \"name\": \"Web Console (factory, auth, api)\",\n  \"aliases\": [\n    \"Web Console\",\n    \"Agent Factory Console\"\n  ],\n  \"description\": \"First-party factory web shell (@beercanlabs/factory-console 0.2.0) on :3000. It serves the operations Console, proxies /garrison to Agent Garrison, and transparently proxies /api/v1, /login, OAuth 2.1 Authorization Server endpoints, and MCP surfaces to the Control Plane, forwarding the browser Host as x-forwarded-host so sign-in can finish on the host it started on.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"dashboard\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Factory web shell\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Public HTTP surface on :3000 for the Console SPA and first-party head switcher (Console and Garrison). Also presents proxied Control Plane /api/v1, /login, OAuth, and MCP paths, and a /garrison HTTP/WebSocket proxy to GARRISON_UPSTREAM. Unauthenticated HTML navigations go to /login. An internal liveness listener on FACTORY_CONSOLE_INTERNAL_HEALTH_PORT (3001) answers GET /healthz only.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).\",\n    \"deployment\": \"ECS service console on factory-prod: FARGATE, task definition factory-prod-console:165 (image factory-console:0198d34, registered 2026-11-30 1:24 PM America/Phoenix), 512 CPU/1024 MB, port 3000, internal health port 3001, no container secrets, assignPublicIp ENABLED. GARRISON_UPSTREAM=http://garrison.factory.internal:3000. ALB host rules priority 10 and 12 send factory-dashboard.dalesackrider.com (legacy alias), factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) here. HTTPS GET probes of those four hosts on 2026-12-04 (America/Phoenix) returned 302 to /login (Cloudflare orange-cloud).\",\n    \"source\": \"packages/console in BeerCanLabs/agent-factory (server.ts, head-switcher.ts); image tag 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb).\",\n    \"incomplete\": \"The running console task has no FACTORY_HEADS environment variable. Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head in this check. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-console.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -57905,7 +60309,7 @@ window.DRAFT_BROWSER_DATA = {
         },
         {
           "uid": "K3K6BX46KE-5MV9",
-          "name": "Web Console \u2192 AWS ECS Fargate Runtime - factory-prod",
+          "name": "Web Console (factory, auth, api) \u2192 AWS ECS Fargate Runtime - factory-prod",
           "label": "runs on",
           "technology": "",
           "direction": "",
@@ -57916,16 +60320,52 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "inboundRelationships": [
         {
+          "uid": "01M8ZY05PH-M0NW",
+          "name": "AWS ALB factory-prod \u2192 Web Console (api.dalesackrider.com)",
+          "label": "routes api.dalesackrider.com (API and MCP neck) to",
+          "technology": "HTTPS :443 \u2192 HTTP :3000",
+          "direction": "synchronous",
+          "targetUid": "01M7GWXKXW-VPCD",
+          "targetName": "Web Console (factory, auth, api)",
+          "capabilities": [],
+          "sourceUid": "01M7GWTG2T-M2Q0",
+          "sourceName": "ALB factory-prod (auth, api, factory)"
+        },
+        {
+          "uid": "01M8ZY05PH-7C3Q",
+          "name": "AWS ALB factory-prod \u2192 Web Console (auth.dalesackrider.com)",
+          "label": "routes auth.dalesackrider.com (login and OIDC) to",
+          "technology": "HTTPS :443 \u2192 HTTP :3000",
+          "direction": "synchronous",
+          "targetUid": "01M7GWXKXW-VPCD",
+          "targetName": "Web Console (factory, auth, api)",
+          "capabilities": [],
+          "sourceUid": "01M7GWTG2T-M2Q0",
+          "sourceName": "ALB factory-prod (auth, api, factory)"
+        },
+        {
+          "uid": "01M8ZY05PH-GS69",
+          "name": "AWS ALB factory-prod \u2192 Web Console (factory.dalesackrider.com)",
+          "label": "routes factory.dalesackrider.com to",
+          "technology": "HTTPS :443 \u2192 HTTP :3000",
+          "direction": "synchronous",
+          "targetUid": "01M7GWXKXW-VPCD",
+          "targetName": "Web Console (factory, auth, api)",
+          "capabilities": [],
+          "sourceUid": "01M7GWTG2T-M2Q0",
+          "sourceName": "ALB factory-prod (auth, api, factory)"
+        },
+        {
           "uid": "01M7KQAQCD-3CBS",
-          "name": "AWS ALB factory-prod \u2192 Web Console",
+          "name": "AWS ALB factory-prod \u2192 Web Console (factory-dashboard.dalesackrider.com, legacy alias)",
           "label": "routes ingress to",
           "technology": "HTTPS :443 \u2192 HTTP :3000",
           "direction": "synchronous",
           "targetUid": "01M7GWXKXW-VPCD",
-          "targetName": "Web Console",
+          "targetName": "Web Console (factory, auth, api)",
           "capabilities": [],
           "sourceUid": "01M7GWTG2T-M2Q0",
-          "sourceName": "AWS Application Load Balancer - factory-prod"
+          "sourceName": "ALB factory-prod (auth, api, factory)"
         }
       ]
     },
@@ -57990,10 +60430,10 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix).",
-        "deployment": "ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:238 (image factory-control-plane:5573403, registered 2026-11-29 18:41 MST), 1024 CPU/2048 MB, ports 8088 and 8089, assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB. Registered in Cloud Map factory.internal as control-plane.factory.internal:8088.",
-        "login": "FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com; FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com; FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the 5573403 image. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty; Access team domain is beercanlabs.cloudflareaccess.com.",
-        "source": "packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory. Live task image 5573403 at the 2026-11-29 check; repo HEAD 2db231b (canonical user sessions, #740/#742) is not the running image."
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, 2026-11-29, and 2026-12-04 (America/Phoenix).",
+        "deployment": "ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:243 (image factory-control-plane:0198d34, registered 2026-11-30 3:28 PM America/Phoenix), 1024 CPU/2048 MB, ports 8088 and 8089, assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB (including agent-factory.beercanlabs.com). Registered in Cloud Map as control-plane.factory.internal:8088.",
+        "login": "FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com; FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com; FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. The same values are set on the running :243 task. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty. Sign-in for the factory, auth, api, and factory-dashboard hosts is the factory /login path, not Cloudflare Access.",
+        "source": "packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory. Live task image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb) at the 2026-12-04 check. agent-factory main is ahead at ae514b532876 and is not the running image."
       },
       "requirements": [],
       "implementations": [],
@@ -58001,7 +60441,35 @@ window.DRAFT_BROWSER_DATA = {
       "inherits": "",
       "scalingUnits": [],
       "networkZones": [],
-      "ownedListeners": [],
+      "ownedListeners": [
+        {
+          "uid": "01M8ZY05PG-ZB4N",
+          "name": "Principal and cartridge MCP",
+          "protocol": "HTTP",
+          "port": 8088,
+          "endpoint": "/mcp",
+          "authenticationModel": "oauth",
+          "catalogStatus": "incomplete"
+        },
+        {
+          "uid": "01M8ZY05PG-VS64",
+          "name": "auth.dalesackrider.com login and OIDC",
+          "protocol": "REST",
+          "port": 8088,
+          "endpoint": "/.well-known/openid-configuration",
+          "authenticationModel": "oauth",
+          "catalogStatus": "incomplete"
+        },
+        {
+          "uid": "01M8ZY05PG-8EA7",
+          "name": "Headless Neck REST /api/v1",
+          "protocol": "REST",
+          "port": 8088,
+          "endpoint": "/api/v1",
+          "authenticationModel": "oauth",
+          "catalogStatus": "incomplete"
+        }
+      ],
       "sdpConnections": [],
       "serviceGroups": [],
       "groupExposure": [],
@@ -58036,6 +60504,18 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "referencedBy": [
+        {
+          "source": "01M8ZY05PG-8EA7",
+          "path": "owner.ref"
+        },
+        {
+          "source": "01M8ZY05PG-ZB4N",
+          "path": "owner.ref"
+        },
+        {
+          "source": "01M8ZY05PG-VS64",
+          "path": "owner.ref"
+        },
         {
           "source": "01M7KQAQCD-01CD",
           "path": "runtimeSpec.dependencies[1].ref"
@@ -58145,7 +60625,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-EJWB\",\n  \"type\": \"product_component\",\n  \"name\": \"Control Plane\",\n  \"aliases\": [\n    \"Agent Factory Control Plane\"\n  ],\n  \"description\": \"Factory Headless Neck and kernel mailbox (:8088/:8089): exposes typed REST (/api/v1/*), Principal/Agent/Run MCP (/mcp*), and an embedded OAuth 2.1 Authorization Server (PKCE, RFC 9728 PRM, consent screen, fk_at_/fk_rt_ tokens), while hosting the deterministic Cast services (Keymaster, Property Manager, Auditor/Ledger, Accountant/Budget, Bouncer, Timekeeper, Registrar, Inspector, Secrets-Bind) to wake disposable ECS agent tasks and append the single-writer hash-chained ledger.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"control-plane\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\",\n    \"kernel\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Headless Neck REST & OpenAPI 3.1\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/*\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Typed fleet, agent, run, skill, budget, approval, model, and Overworld topology (GET /api/v1/topology) operations defined by @beercanlabs/factory-contract and consumed by Console, CLI, and Garrison.\"\n    },\n    {\n      \"name\": \"Principal & Cartridge MCP Surface\",\n      \"protocol\": \"other\",\n      \"path\": \"/mcp and /mcp/run\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Streamable HTTP Model Context Protocol endpoints exposing curated domain toolsets to operators/IDEs (/mcp) and active agent runs (/mcp/run).\"\n    },\n    {\n      \"name\": \"Embedded OAuth 2.1 Authorization Server\",\n      \"protocol\": \"REST\",\n      \"path\": \"/.well-known/oauth-*, /authorize, /token, /register\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"RFC 9728 Protected Resource Metadata, dynamic client registration, PKCE authorization, and refresh rotation for external MCP clients.\"\n    },\n    {\n      \"name\": \"Inbound Webhook Receiver\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/hooks/*\",\n      \"authenticationModel\": \"api-key\",\n      \"description\": \"Signature-verified webhook ingress (including GitHub App fleet events) triggering agent wakes.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix).\",\n    \"deployment\": \"ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:238 (image factory-control-plane:5573403, registered 2026-11-29 18:41 MST), 1024 CPU/2048 MB, ports 8088 and 8089, assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB. Registered in Cloud Map factory.internal as control-plane.factory.internal:8088.\",\n    \"login\": \"FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com; FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com; FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the 5573403 image. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty; Access team domain is beercanlabs.cloudflareaccess.com.\",\n    \"source\": \"packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory. Live task image 5573403 at the 2026-11-29 check; repo HEAD 2db231b (canonical user sessions, #740/#742) is not the running image.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-control-plane.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-EJWB\",\n  \"type\": \"product_component\",\n  \"name\": \"Control Plane\",\n  \"aliases\": [\n    \"Agent Factory Control Plane\"\n  ],\n  \"description\": \"Factory Headless Neck and kernel mailbox (:8088/:8089): exposes typed REST (/api/v1/*), Principal/Agent/Run MCP (/mcp*), and an embedded OAuth 2.1 Authorization Server (PKCE, RFC 9728 PRM, consent screen, fk_at_/fk_rt_ tokens), while hosting the deterministic Cast services (Keymaster, Property Manager, Auditor/Ledger, Accountant/Budget, Bouncer, Timekeeper, Registrar, Inspector, Secrets-Bind) to wake disposable ECS agent tasks and append the single-writer hash-chained ledger.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"control-plane\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\",\n    \"kernel\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Headless Neck REST & OpenAPI 3.1\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/*\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Typed fleet, agent, run, skill, budget, approval, model, and Overworld topology (GET /api/v1/topology) operations defined by @beercanlabs/factory-contract and consumed by Console, CLI, and Garrison.\"\n    },\n    {\n      \"name\": \"Principal & Cartridge MCP Surface\",\n      \"protocol\": \"other\",\n      \"path\": \"/mcp and /mcp/run\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"Streamable HTTP Model Context Protocol endpoints exposing curated domain toolsets to operators/IDEs (/mcp) and active agent runs (/mcp/run).\"\n    },\n    {\n      \"name\": \"Embedded OAuth 2.1 Authorization Server\",\n      \"protocol\": \"REST\",\n      \"path\": \"/.well-known/oauth-*, /authorize, /token, /register\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"RFC 9728 Protected Resource Metadata, dynamic client registration, PKCE authorization, and refresh rotation for external MCP clients.\"\n    },\n    {\n      \"name\": \"Inbound Webhook Receiver\",\n      \"protocol\": \"REST\",\n      \"path\": \"/api/v1/hooks/*\",\n      \"authenticationModel\": \"api-key\",\n      \"description\": \"Signature-verified webhook ingress (including GitHub App fleet events) triggering agent wakes.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, 2026-11-29, and 2026-12-04 (America/Phoenix).\",\n    \"deployment\": \"ECS service control-plane on factory-prod: FARGATE, task definition factory-prod-control-plane:243 (image factory-control-plane:0198d34, registered 2026-11-30 3:28 PM America/Phoenix), 1024 CPU/2048 MB, ports 8088 and 8089, assignPublicIp ENABLED, stop-then-start deployment (min 0 / max 100 per LG1), 6 Secrets Manager references, ADOT otel sidecar (v0.43.3), EFS volume data (factory-prod-ledger). Default target of the factory-prod ALB (including agent-factory.beercanlabs.com). Registered in Cloud Map as control-plane.factory.internal:8088.\",\n    \"login\": \"FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com; FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com; FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. The same values are set on the running :243 task. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty. Sign-in for the factory, auth, api, and factory-dashboard hosts is the factory /login path, not Cloudflare Access.\",\n    \"source\": \"packages/{control-plane,auth,bouncer,budget,contract,inspector,keymaster,ledger,property-manager,registrar,secrets-bind,telemetry,timekeeper} in BeerCanLabs/agent-factory. Live task image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb) at the 2026-12-04 check. agent-factory main is ahead at ae514b532876 and is not the running image.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-control-plane.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -58294,15 +60774,15 @@ window.DRAFT_BROWSER_DATA = {
         },
         {
           "uid": "01M7KQAQCD-9JK7",
-          "name": "AWS ALB factory-prod \u2192 Control Plane",
-          "label": "routes ingress to",
+          "name": "AWS ALB factory-prod \u2192 Control Plane (default host, including agent-factory.beercanlabs.com)",
+          "label": "routes the default host to",
           "technology": "HTTPS :443 \u2192 HTTP :8088 (health :8089)",
           "direction": "synchronous",
           "targetUid": "01M7GWXKXW-EJWB",
           "targetName": "Control Plane",
           "capabilities": [],
           "sourceUid": "01M7GWTG2T-M2Q0",
-          "sourceName": "AWS Application Load Balancer - factory-prod"
+          "sourceName": "ALB factory-prod (auth, api, factory)"
         },
         {
           "uid": "01M7KQAQCD-GQNC",
@@ -58314,7 +60794,7 @@ window.DRAFT_BROWSER_DATA = {
           "targetName": "Control Plane",
           "capabilities": [],
           "sourceUid": "01M7GWXKXW-VPCD",
-          "sourceName": "Web Console"
+          "sourceName": "Web Console (factory, auth, api)"
         },
         {
           "uid": "01M7QAES9Q-RQK5",
@@ -58646,10 +61126,10 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-11-18 and was not re-read on 2026-11-29.",
-        "deployment": "ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:153 (image factory-gatekeeper-egress:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.",
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, 2026-11-29, and 2026-12-04 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-12-04.",
+        "deployment": "ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:158 (image factory-gatekeeper-egress:0198d34, registered 2026-11-30 3:28 PM America/Phoenix), 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal. The running task sets FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com.",
         "routes": "Configured in submind-aws config/deploy.env: models (AWS Bedrock Converse), anthropic, openai, xai, closing-climb (https://cc.dalesackrider.com), cloudflare (https://api.cloudflare.com/client/v4), print (https://print.dalesackrider.com -> 01M7GTBMQS-YYDW), and tavily (https://api.tavily.com), plus Keymaster-backed OAuth/GitHub App token injection.",
-        "source": "packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory.",
+        "source": "packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory; image tag 0198d34.",
         "incomplete": "Per-agent runtime route/model policy bindings are live control-plane data and were not read."
       },
       "requirements": [],
@@ -58746,7 +61226,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-BPBV\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Egress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Egress\"\n  ],\n  \"description\": \"Outbound zero-trust gatekeeper and Executive enforcement proxy (:8081) for agent tasks: evaluates policy, kill-switch, Accountant budgets, and Bouncer holds before translating factory model calls to AWS Bedrock Converse or injecting upstream credentials (LLM APIs, Keymaster-managed OAuth / GitHub App tokens, and adopter-configured HTTP routes) so agent containers hold only their short-lived run token.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"executive\",\n    \"egress\",\n    \"secrets-injection\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Gatekeeper Egress\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"other\",\n      \"description\": \"Internal mailbox listener on :8081 (Cloud Map gatekeeper-egress.factory.internal) for run-token authenticated egress, credential injection, and model/MCP proxy metering.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-11-18 and was not re-read on 2026-11-29.\",\n    \"deployment\": \"ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:153 (image factory-gatekeeper-egress:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.\",\n    \"routes\": \"Configured in submind-aws config/deploy.env: models (AWS Bedrock Converse), anthropic, openai, xai, closing-climb (https://cc.dalesackrider.com), cloudflare (https://api.cloudflare.com/client/v4), print (https://print.dalesackrider.com -> 01M7GTBMQS-YYDW), and tavily (https://api.tavily.com), plus Keymaster-backed OAuth/GitHub App token injection.\",\n    \"source\": \"packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory.\",\n    \"incomplete\": \"Per-agent runtime route/model policy bindings are live control-plane data and were not read.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-egress.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-BPBV\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Egress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Egress\"\n  ],\n  \"description\": \"Outbound zero-trust gatekeeper and Executive enforcement proxy (:8081) for agent tasks: evaluates policy, kill-switch, Accountant budgets, and Bouncer holds before translating factory model calls to AWS Bedrock Converse or injecting upstream credentials (LLM APIs, Keymaster-managed OAuth / GitHub App tokens, and adopter-configured HTTP routes) so agent containers hold only their short-lived run token.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"executive\",\n    \"egress\",\n    \"secrets-injection\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Gatekeeper Egress\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"other\",\n      \"description\": \"Internal mailbox listener on :8081 (Cloud Map gatekeeper-egress.factory.internal) for run-token authenticated egress, credential injection, and model/MCP proxy metering.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, 2026-11-29, and 2026-12-04 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-12-04.\",\n    \"deployment\": \"ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:158 (image factory-gatekeeper-egress:0198d34, registered 2026-11-30 3:28 PM America/Phoenix), 512 CPU/1024 MB, port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal. The running task sets FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com.\",\n    \"routes\": \"Configured in submind-aws config/deploy.env: models (AWS Bedrock Converse), anthropic, openai, xai, closing-climb (https://cc.dalesackrider.com), cloudflare (https://api.cloudflare.com/client/v4), print (https://print.dalesackrider.com -> 01M7GTBMQS-YYDW), and tavily (https://api.tavily.com), plus Keymaster-backed OAuth/GitHub App token injection.\",\n    \"source\": \"packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory; image tag 0198d34.\",\n    \"incomplete\": \"Per-agent runtime route/model policy bindings are live control-plane data and were not read.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-egress.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -58938,9 +61418,9 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).",
-        "deployment": "ECS service gatekeeper-ingress on factory-prod: FARGATE, task definition factory-prod-gatekeeper-ingress:151 (image factory-gatekeeper-ingress:5573403, registered 2026-11-29 18:41 MST), 256 CPU/512 MB, port 8090, 2 Secrets Manager references, no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.",
-        "source": "packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 5573403. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1."
+        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).",
+        "deployment": "ECS service gatekeeper-ingress on factory-prod: FARGATE, task definition factory-prod-gatekeeper-ingress:155 (image factory-gatekeeper-ingress:0198d34, registered 2026-11-30 1:24 PM America/Phoenix), 256 CPU/512 MB, port 8090, Secrets Manager references including the Buzz invite, no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal. The running task sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com.",
+        "source": "packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 0198d34. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1."
       },
       "requirements": [],
       "implementations": [],
@@ -58992,6 +61472,10 @@ window.DRAFT_BROWSER_DATA = {
           "path": "target"
         },
         {
+          "source": "01M8ZY05PJ-Y0RP",
+          "path": "source"
+        },
+        {
           "source": "01M7KQAQCD-PND8",
           "path": "source"
         },
@@ -59004,9 +61488,19 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-7W49\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Ingress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Ingress\"\n  ],\n  \"description\": \"Holds agent Discord presence and forwards inbound events to the control plane, so agent containers never hold the bot tokens.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"ingress\",\n    \"discord\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Gatekeeper Ingress\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"other\",\n      \"description\": \"Internal mailbox listener on :8090 (Cloud Map gatekeeper-ingress.factory.internal), holding Discord Gateway presence and forwarding inbound events to the Control Plane.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).\",\n    \"deployment\": \"ECS service gatekeeper-ingress on factory-prod: FARGATE, task definition factory-prod-gatekeeper-ingress:151 (image factory-gatekeeper-ingress:5573403, registered 2026-11-29 18:41 MST), 256 CPU/512 MB, port 8090, 2 Secrets Manager references, no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal.\",\n    \"source\": \"packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 5573403. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-ingress.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-7W49\",\n  \"type\": \"product_component\",\n  \"name\": \"Gatekeeper Ingress\",\n  \"aliases\": [\n    \"Agent Factory Gatekeeper Ingress\"\n  ],\n  \"description\": \"Holds agent Discord presence and forwards inbound events to the control plane, so agent containers never hold the bot tokens.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-factory\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"api-service\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"tags\": [\n    \"agent-factory\",\n    \"gatekeeper\",\n    \"ingress\",\n    \"discord\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"language\": \"TypeScript\",\n  \"interfaces\": [\n    {\n      \"name\": \"Gatekeeper Ingress\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"other\",\n      \"description\": \"Internal mailbox listener on :8090 (Cloud Map gatekeeper-ingress.factory.internal), holding Discord Gateway presence and forwarding inbound events to the Control Plane.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).\",\n    \"deployment\": \"ECS service gatekeeper-ingress on factory-prod: FARGATE, task definition factory-prod-gatekeeper-ingress:155 (image factory-gatekeeper-ingress:0198d34, registered 2026-11-30 1:24 PM America/Phoenix), 256 CPU/512 MB, port 8090, Secrets Manager references including the Buzz invite, no load balancer, assignPublicIp ENABLED, registered in Cloud Map factory.internal. The running task sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com.\",\n    \"source\": \"packages/gatekeeper (ingress.Dockerfile) in BeerCanLabs/agent-factory; image tag 0198d34. The role (holding the Discord token outside agent containers) is from SM-higgins cartridge.yaml comments and agent-factory DESIGN_AUTHORITY S1.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-factory-gatekeeper-ingress.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
+        {
+          "uid": "01M8ZY05PJ-Y0RP",
+          "name": "Gatekeeper Ingress \u2192 Buzz group-chat relay",
+          "label": "connects to",
+          "technology": "WebSocket over TLS (wss://buzz.dalesackrider.com)",
+          "direction": "event",
+          "targetUid": "01M8ZY05PK-YSRA",
+          "targetName": "Buzz group-chat relay (buzz.dalesackrider.com)",
+          "capabilities": []
+        },
         {
           "uid": "01M7KQAQCD-PND8",
           "name": "Gatekeeper Ingress \u2192 Discord Bot API & Gateway (Gateway WebSocket)",
@@ -60812,8 +63306,8 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18 and re-verified on 2026-11-29 (America/Phoenix). Image digest pinning was last confirmed in submind-aws config/deploy.env (commit 9bd2499) on 2026-11-18 and was not re-read on 2026-11-29.",
-        "deployment": "ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45 (still current on 2026-11-29; last registered 2026-11-16 13:33 MST), 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, assignPublicIp ENABLED, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (prio 20). HTTPS probe on 2026-11-29 returned 302 to the beercanlabs Cloudflare Access team login. Also reachable through the Web Console /garrison proxy.",
+        "verification": "Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18, 2026-11-29, and 2026-12-04 (America/Phoenix). Image digest pinning was last confirmed in submind-aws config/deploy.env on 2026-11-18 and was not re-read on 2026-12-04.",
+        "deployment": "ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45 (still current on 2026-12-04; last registered 2026-11-16 1:33 PM America/Phoenix), 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, assignPublicIp ENABLED, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (priority 20). HTTPS GET on 2026-12-04 returned 302 to the beercanlabs Cloudflare Access login. Also reachable through the Web Console /garrison proxy.",
         "source": "apps/{garrison-server,garrison-web} and packages/garrison-schema in BeerCanLabs/agent-garrison (pinned by SHA-256 image digest in submind-aws config/deploy.env).",
         "incomplete": "Component-level maturity and security requirement evidence is not yet recorded on this object."
       },
@@ -60823,7 +63317,17 @@ window.DRAFT_BROWSER_DATA = {
       "inherits": "",
       "scalingUnits": [],
       "networkZones": [],
-      "ownedListeners": [],
+      "ownedListeners": [
+        {
+          "uid": "01M8ZY05PG-7GYJ",
+          "name": "garrison.dalesackrider.com web UI",
+          "protocol": "HTTP",
+          "port": 3000,
+          "endpoint": "/",
+          "authenticationModel": "oauth",
+          "catalogStatus": "incomplete"
+        }
+      ],
       "sdpConnections": [],
       "serviceGroups": [],
       "groupExposure": [],
@@ -60859,6 +63363,10 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
+          "source": "01M8ZY05PG-7GYJ",
+          "path": "owner.ref"
+        },
+        {
           "source": "01M7QAES9Q-DEND",
           "path": "target"
         },
@@ -60871,7 +63379,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-Z0Z4\",\n  \"type\": \"product_component\",\n  \"name\": \"Agent Garrison\",\n  \"description\": \"3D command-and-control web client (:3000) for the Agent Factory fleet. A hot-swappable head consuming the Control Plane Headless Neck, not part of the kernel.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-garrison\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"tags\": [\n    \"agent-factory\",\n    \"garrison\",\n    \"client\",\n    \"hot-swappable-head\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"interfaces\": [\n    {\n      \"name\": \"Garrison 3D web UI\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"3D command-and-control UI on :3000, reached at garrison.dalesackrider.com (Cloudflare Access) and via the Console /garrison proxy (GARRISON_UPSTREAM=http://garrison.factory.internal:3000).\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18 and re-verified on 2026-11-29 (America/Phoenix). Image digest pinning was last confirmed in submind-aws config/deploy.env (commit 9bd2499) on 2026-11-18 and was not re-read on 2026-11-29.\",\n    \"deployment\": \"ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45 (still current on 2026-11-29; last registered 2026-11-16 13:33 MST), 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, assignPublicIp ENABLED, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (prio 20). HTTPS probe on 2026-11-29 returned 302 to the beercanlabs Cloudflare Access team login. Also reachable through the Web Console /garrison proxy.\",\n    \"source\": \"apps/{garrison-server,garrison-web} and packages/garrison-schema in BeerCanLabs/agent-garrison (pinned by SHA-256 image digest in submind-aws config/deploy.env).\",\n    \"incomplete\": \"Component-level maturity and security requirement evidence is not yet recorded on this object.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-garrison.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-Z0Z4\",\n  \"type\": \"product_component\",\n  \"name\": \"Agent Garrison\",\n  \"description\": \"3D command-and-control web client (:3000) for the Agent Factory fleet. A hot-swappable head consuming the Control Plane Headless Neck, not part of the kernel.\",\n  \"repoUrl\": \"https://github.com/BeerCanLabs/agent-garrison\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"classification\": \"web-application\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"language\": \"TypeScript\",\n  \"tags\": [\n    \"agent-factory\",\n    \"garrison\",\n    \"client\",\n    \"hot-swappable-head\"\n  ],\n  \"runsOn\": \"01M7GWTG2S-AC3R\",\n  \"interfaces\": [\n    {\n      \"name\": \"Garrison 3D web UI\",\n      \"protocol\": \"REST\",\n      \"path\": \"/\",\n      \"authenticationModel\": \"oauth\",\n      \"description\": \"3D command-and-control UI on :3000, reached at garrison.dalesackrider.com (Cloudflare Access) and via the Console /garrison proxy (GARRISON_UPSTREAM=http://garrison.factory.internal:3000).\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-18, 2026-11-29, and 2026-12-04 (America/Phoenix). Image digest pinning was last confirmed in submind-aws config/deploy.env on 2026-11-18 and was not re-read on 2026-12-04.\",\n    \"deployment\": \"ECS service garrison on factory-prod: FARGATE_SPOT, task definition factory-prod-garrison:45 (still current on 2026-12-04; last registered 2026-11-16 1:33 PM America/Phoenix), 1024 CPU/2048 MB, port 3000, 1 Secrets Manager reference, assignPublicIp ENABLED, registered in Cloud Map factory.internal. ALB host rule garrison.dalesackrider.com (priority 20). HTTPS GET on 2026-12-04 returned 302 to the beercanlabs Cloudflare Access login. Also reachable through the Web Console /garrison proxy.\",\n    \"source\": \"apps/{garrison-server,garrison-web} and packages/garrison-schema in BeerCanLabs/agent-garrison (pinned by SHA-256 image digest in submind-aws config/deploy.env).\",\n    \"incomplete\": \"Component-level maturity and security requirement evidence is not yet recorded on this object.\"\n  },\n  \"_source\": \"catalog/engineering/product-components/product-component-garrison.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -60898,15 +63406,15 @@ window.DRAFT_BROWSER_DATA = {
       "inboundRelationships": [
         {
           "uid": "01M7QAES9Q-DEND",
-          "name": "AWS ALB factory-prod \u2192 Agent Garrison",
-          "label": "routes ingress to",
+          "name": "AWS ALB factory-prod \u2192 Agent Garrison (garrison.dalesackrider.com)",
+          "label": "routes garrison.dalesackrider.com to",
           "technology": "HTTPS :443 \u2192 HTTP :3000",
           "direction": "synchronous",
           "targetUid": "01M7GWXKXW-Z0Z4",
           "targetName": "Agent Garrison",
           "capabilities": [],
           "sourceUid": "01M7GWTG2T-M2Q0",
-          "sourceName": "AWS Application Load Balancer - factory-prod"
+          "sourceName": "ALB factory-prod (auth, api, factory)"
         }
       ]
     },
@@ -60969,7 +63477,7 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "deployment": "Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J, last re-verified 2026-11-29 (America/Phoenix) against running images tagged 5573403. The repository .draft/sdp.yaml is the cloud-agnostic kernel pattern and should not be copied as the drafting-table SDP. Overworld (01M8NH524D-ZM6Y) exists in the repo but is not a served production head."
+        "deployment": "Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J, last re-verified 2026-12-04 (America/Phoenix) against running images tagged 0198d34 (control-plane:243, console:165, gatekeeper-egress:158, gatekeeper-ingress:155). The public front door is factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com, with factory-dashboard.dalesackrider.com as a legacy alias. The repository .draft/sdp.yaml is the cloud-agnostic kernel pattern and should not be copied as the drafting-table SDP. Overworld (01M8NH524D-ZM6Y) exists in the repo but was not confirmed as a served production head (the running console task has no FACTORY_HEADS)."
       },
       "requirements": [],
       "implementations": [],
@@ -61007,7 +63515,7 @@ window.DRAFT_BROWSER_DATA = {
       "hasRiskRef": false,
       "outboundRefs": [],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M1N137Q5-AFAC\",\n  \"type\": \"product_registration\",\n  \"name\": \"BeerCanLabs Agent Factory\",\n  \"description\": \"Central product registration for the BeerCanLabs Agent Factory headless autonomous agent hosting platform (Headless Neck REST/MCP + OAuth 2.1 AS, Hot-Swappable Heads, 10 Cast kernel services, Dual-Mode Cartridge & Shared Runtime hosting, and Zero-Trust Gatekeeper perimeter).\",\n  \"version\": \"2.0.0\",\n  \"catalogStatus\": \"complete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"tags\": [\n    \"agent-factory\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"repository\": {\n    \"provider\": \"github\",\n    \"owner\": \"BeerCanLabs\",\n    \"name\": \"agent-factory\",\n    \"url\": \"https://github.com/BeerCanLabs/agent-factory\",\n    \"defaultBranch\": \"main\"\n  },\n  \"sdpManifest\": {\n    \"mode\": \"git\",\n    \"path\": \".draft/sdp.yaml\",\n    \"branch\": \"main\"\n  },\n  \"notes\": {\n    \"deployment\": \"Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J, last re-verified 2026-11-29 (America/Phoenix) against running images tagged 5573403. The repository .draft/sdp.yaml is the cloud-agnostic kernel pattern and should not be copied as the drafting-table SDP. Overworld (01M8NH524D-ZM6Y) exists in the repo but is not a served production head.\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-agent-factory.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M1N137Q5-AFAC\",\n  \"type\": \"product_registration\",\n  \"name\": \"BeerCanLabs Agent Factory\",\n  \"description\": \"Central product registration for the BeerCanLabs Agent Factory headless autonomous agent hosting platform (Headless Neck REST/MCP + OAuth 2.1 AS, Hot-Swappable Heads, 10 Cast kernel services, Dual-Mode Cartridge & Shared Runtime hosting, and Zero-Trust Gatekeeper perimeter).\",\n  \"version\": \"2.0.0\",\n  \"catalogStatus\": \"complete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"tags\": [\n    \"agent-factory\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"repository\": {\n    \"provider\": \"github\",\n    \"owner\": \"BeerCanLabs\",\n    \"name\": \"agent-factory\",\n    \"url\": \"https://github.com/BeerCanLabs/agent-factory\",\n    \"defaultBranch\": \"main\"\n  },\n  \"sdpManifest\": {\n    \"mode\": \"git\",\n    \"path\": \".draft/sdp.yaml\",\n    \"branch\": \"main\"\n  },\n  \"notes\": {\n    \"deployment\": \"Deployed on AWS us-east-1 (ECS cluster factory-prod). The deployed topology is modeled by SDP 01M15NEKT7-S14J, last re-verified 2026-12-04 (America/Phoenix) against running images tagged 0198d34 (control-plane:243, console:165, gatekeeper-egress:158, gatekeeper-ingress:155). The public front door is factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com, with factory-dashboard.dalesackrider.com as a legacy alias. The repository .draft/sdp.yaml is the cloud-agnostic kernel pattern and should not be copied as the drafting-table SDP. Overworld (01M8NH524D-ZM6Y) exists in the repo but was not confirmed as a served production head (the running console task has no FACTORY_HEADS).\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-agent-factory.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -61401,6 +63909,107 @@ window.DRAFT_BROWSER_DATA = {
       "outboundRelationships": [],
       "inboundRelationships": []
     },
+    "01M8ZY05PH-BS0Q": {
+      "id": "01M8ZY05PH-BS0Q",
+      "uid": "01M8ZY05PH-BS0Q",
+      "name": "dalesackrider.com Knowledge Base",
+      "aliases": [],
+      "type": "product_registration",
+      "typeLabel": "Product Registration",
+      "filterType": "product_registration",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Deployment-specific knowledge base for Dale Sackrider's Agent Factory landing zone (named agents, hosts, and personal setup), served at knowledge.dalesackrider.com. This is not BeerCanLabs company knowledge; that lives at knowledge.beercanlabs.ai.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/product-registrations/product-reg-dalesackrider-knowledge.yaml",
+      "tags": [
+        "knowledge",
+        "static-site",
+        "cloudflare-pages",
+        "dalesackrider"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "sdpStatus": "No .draft/sdp.yaml in the dalesackrider/ bundle. An SDP is needed before this registration can be complete.",
+        "deployment": "The dalesackrider/ folder in BeerCanLabs/knowledge deploys to Cloudflare Pages project dalesackrider-knowledge via CodeBuild project knowledge-ci (buildspec.yml). Sign-in is an OAuth public client of auth.dalesackrider.com (documented in dalesackrider/deployment/hosts-and-auth.md). HTTPS GET on 2026-12-04 (America/Phoenix) returned 302 to https://auth.dalesackrider.com/authorize."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PH-BS0Q\",\n  \"type\": \"product_registration\",\n  \"name\": \"dalesackrider.com Knowledge Base\",\n  \"description\": \"Deployment-specific knowledge base for Dale Sackrider's Agent Factory landing zone (named agents, hosts, and personal setup), served at knowledge.dalesackrider.com. This is not BeerCanLabs company knowledge; that lives at knowledge.beercanlabs.ai.\",\n  \"catalogStatus\": \"incomplete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"knowledge\",\n    \"static-site\",\n    \"cloudflare-pages\",\n    \"dalesackrider\"\n  ],\n  \"repository\": {\n    \"provider\": \"github\",\n    \"url\": \"https://github.com/BeerCanLabs/knowledge\",\n    \"defaultBranch\": \"main\"\n  },\n  \"notes\": {\n    \"sdpStatus\": \"No .draft/sdp.yaml in the dalesackrider/ bundle. An SDP is needed before this registration can be complete.\",\n    \"deployment\": \"The dalesackrider/ folder in BeerCanLabs/knowledge deploys to Cloudflare Pages project dalesackrider-knowledge via CodeBuild project knowledge-ci (buildspec.yml). Sign-in is an OAuth public client of auth.dalesackrider.com (documented in dalesackrider/deployment/hosts-and-auth.md). HTTPS GET on 2026-12-04 (America/Phoenix) returned 302 to https://auth.dalesackrider.com/authorize.\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-dalesackrider-knowledge.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
     "01M7GWXKXW-70GF": {
       "id": "01M7GWXKXW-70GF",
       "uid": "01M7GWXKXW-70GF",
@@ -61412,7 +64021,7 @@ window.DRAFT_BROWSER_DATA = {
       "category": "",
       "deliveryModel": "",
       "domain": "",
-      "description": "BeerCanLabs company knowledge base in Open Knowledge Format, served at knowledge.beercanlabs.ai.",
+      "description": "BeerCanLabs company knowledge base in Open Knowledge Format, served at knowledge.beercanlabs.ai. It holds generic BeerCanLabs concepts only. Deployment-specific knowledge (named agents, hosts, and personal setup) lives at knowledge.dalesackrider.com (see product registration dalesackrider.com Knowledge Base).",
       "version": "",
       "catalogStatus": "incomplete",
       "lifecycleStatus": "unknown",
@@ -61457,8 +64066,8 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "sdpStatus": "No .draft/sdp.yaml in the repository (checked at 02757f5). An SDP is needed before this registration can be complete.",
-        "deployment": "Deployed to Cloudflare Pages project beercanlabs-knowledge by .github/workflows/deploy.yml (host 01M7GWTG2S-G6RH), behind Cloudflare Access (01M7GWTG2T-VA2G).",
+        "sdpStatus": "No .draft/sdp.yaml in the repository. An SDP is needed before this registration can be complete.",
+        "deployment": "The repository root bundle deploys to Cloudflare Pages project beercanlabs-knowledge. CodeBuild project knowledge-ci (BeerCanLabs/knowledge buildspec.yml) validates both bundles and, on main, deploys this site and the dalesackrider.com site. HTTPS GET https://knowledge.beercanlabs.ai/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login. It does not use auth.dalesackrider.com.",
         "correction": "The brief said GitHub Pages; the repository has no GitHub Pages site."
       },
       "requirements": [],
@@ -61497,7 +64106,7 @@ window.DRAFT_BROWSER_DATA = {
       "hasRiskRef": false,
       "outboundRefs": [],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-70GF\",\n  \"type\": \"product_registration\",\n  \"name\": \"BeerCanLabs Knowledge Base\",\n  \"description\": \"BeerCanLabs company knowledge base in Open Knowledge Format, served at knowledge.beercanlabs.ai.\",\n  \"catalogStatus\": \"incomplete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"knowledge\",\n    \"static-site\",\n    \"cloudflare-pages\"\n  ],\n  \"repository\": {\n    \"provider\": \"github\",\n    \"url\": \"https://github.com/BeerCanLabs/knowledge\",\n    \"defaultBranch\": \"main\"\n  },\n  \"notes\": {\n    \"sdpStatus\": \"No .draft/sdp.yaml in the repository (checked at 02757f5). An SDP is needed before this registration can be complete.\",\n    \"deployment\": \"Deployed to Cloudflare Pages project beercanlabs-knowledge by .github/workflows/deploy.yml (host 01M7GWTG2S-G6RH), behind Cloudflare Access (01M7GWTG2T-VA2G).\",\n    \"correction\": \"The brief said GitHub Pages; the repository has no GitHub Pages site.\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-knowledge.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWXKXW-70GF\",\n  \"type\": \"product_registration\",\n  \"name\": \"BeerCanLabs Knowledge Base\",\n  \"description\": \"BeerCanLabs company knowledge base in Open Knowledge Format, served at knowledge.beercanlabs.ai. It holds generic BeerCanLabs concepts only. Deployment-specific knowledge (named agents, hosts, and personal setup) lives at knowledge.dalesackrider.com (see product registration dalesackrider.com Knowledge Base).\",\n  \"catalogStatus\": \"incomplete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"knowledge\",\n    \"static-site\",\n    \"cloudflare-pages\"\n  ],\n  \"repository\": {\n    \"provider\": \"github\",\n    \"url\": \"https://github.com/BeerCanLabs/knowledge\",\n    \"defaultBranch\": \"main\"\n  },\n  \"notes\": {\n    \"sdpStatus\": \"No .draft/sdp.yaml in the repository. An SDP is needed before this registration can be complete.\",\n    \"deployment\": \"The repository root bundle deploys to Cloudflare Pages project beercanlabs-knowledge. CodeBuild project knowledge-ci (BeerCanLabs/knowledge buildspec.yml) validates both bundles and, on main, deploys this site and the dalesackrider.com site. HTTPS GET https://knowledge.beercanlabs.ai/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login. It does not use auth.dalesackrider.com.\",\n    \"correction\": \"The brief said GitHub Pages; the repository has no GitHub Pages site.\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-knowledge.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -61710,7 +64319,7 @@ window.DRAFT_BROWSER_DATA = {
       "deliveryModel": "",
       "domain": "",
       "description": "Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "catalogStatus": "incomplete",
       "lifecycleStatus": "preferred",
       "status": "",
@@ -61827,7 +64436,7 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only on 2026-11-15 and 2026-11-18, and re-verified on 2026-11-29 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory service images are tagged 5573403 (task definitions registered 2026-11-29 18:41 MST) except garrison (factory-prod-garrison:45, image digest from 2026-11-16). Repo HEAD is 2db231b and is not yet the running image.",
+        "verification": "Verified read-only on 2026-11-15, 2026-11-18, and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory kernel and console images are tagged 0198d34 (control-plane:243 and gatekeeper-egress:158 registered 2026-11-30 3:28 PM America/Phoenix; console:165 and gatekeeper-ingress:155 registered 2026-11-30 1:24 PM America/Phoenix). garrison remains factory-prod-garrison:45 (registered 2026-11-16 1:33 PM America/Phoenix). agent-factory main (ae514b532876) is ahead of the running image.",
         "deploymentTargets": "AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).",
         "availabilityRequirement": "Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.",
         "dataClassification": "Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).",
@@ -61835,15 +64444,15 @@ window.DRAFT_BROWSER_DATA = {
           "scope": "platform-wide",
           "description": "Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory."
         },
-        "externalDependencies": "Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR). The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.",
-        "interServiceConnections": "The ALB routes the default host to the control plane; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com to the Web Console (which proxies /api/v1, /login, OAuth, and MCP to the control plane and /garrison to garrison.factory.internal:3000); garrison.dalesackrider.com to Agent Garrison; and cc.dalesackrider.com to Closing Climb. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.",
+        "externalDependencies": "Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); CodeBuild platform CI and deploy fallback (01M8ZY05PM-S5FQ); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR); Buzz relay at buzz.dalesackrider.com (01M8ZY05PK-YSRA) on Lightsail host buzz-relay. The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.",
+        "interServiceConnections": "The ALB host rules are the public front door: factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) share priority 12 to the Web Console; factory-dashboard.dalesackrider.com is the legacy alias at priority 10, still FACTORY_LOGIN_BASE_URL until agent-factory #669; garrison.dalesackrider.com goes to Agent Garrison (priority 20, still Cloudflare Access); cc.dalesackrider.com goes to Closing Climb (priority 30); the default host, including agent-factory.beercanlabs.com, goes to the Control Plane (still Cloudflare Access). The Web Console proxies /api/v1, /login, OAuth, and MCP to the Control Plane and /garrison to garrison.factory.internal:3000. Gatekeeper Ingress holds a WebSocket to the self-hosted Buzz relay at wss://buzz.dalesackrider.com. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.",
         "secretsManagement": "AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).",
         "iacAutomation": "Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).",
-        "loginAndIdentity": "Running control-plane task factory-prod-control-plane:238 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the deployed 5573403 control-plane image. HTTPS probes on 2026-11-29: those four factory shell hosts return 302 to /login (Cloudflare orange-cloud); garrison.dalesackrider.com returns 302 to the beercanlabs Cloudflare Access team login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task; FACTORY_ACCESS_TEAM_DOMAIN is beercanlabs.cloudflareaccess.com.",
+        "loginAndIdentity": "Running control-plane task factory-prod-control-plane:243 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET probes on 2026-12-04 (America/Phoenix): the four factory shell hosts return 302 to /login; auth.dalesackrider.com serves /login, /.well-known/openid-configuration, and /jwks with 200; knowledge.dalesackrider.com returns 302 to https://auth.dalesackrider.com/authorize; garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task.",
         "observability": "CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.",
         "patternDeviations": "Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).",
         "productRegistration": "Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).",
-        "incomplete": "Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. Overworld (01M8NH524D-ZM6Y) exists in the agent-factory repo but is not a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. Repo HEAD 2db231b (canonical user sessions across surfaces, #740/#742) is not the running image (5573403). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are not yet authored for the pre-existing Control Plane, Console, Gatekeeper, and Garrison interfaces, so relationship-target-listener remains a baselined warning on those existing relationships."
+        "incomplete": "Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. The running console task (factory-prod-console:165, image 0198d34) has no FACTORY_HEADS environment variable; Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. agent-factory main (ae514b532876) is ahead of the running image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are now authored for the Web Console front door, Control Plane /api/v1, /mcp, and OIDC discovery, and Garrison. Gatekeeper Ingress and Egress still need listener objects. FACTORY_DEFAULT_MODEL is empty on the running control-plane and gatekeeper-egress tasks; the live FACTORY_MODEL_CATALOG is Bedrock Converse only (including claude-haiku-4-5-bedrock and claude-sonnet-4-6-bedrock). Which catalog entry is the factory default was not determined from the task environment. Public DNS records were not read (Route53 in this account has only the private zone factory.internal)."
       },
       "requirements": [],
       "implementations": [],
@@ -61855,7 +64464,7 @@ window.DRAFT_BROWSER_DATA = {
           "id": "edge",
           "name": "Edge & Identity-Aware Ingress",
           "tier": "frontend",
-          "description": "Cloudflare edge proxy, Cloudflare Access, and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0)."
+          "description": "Cloudflare edge proxy and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs. Public front-door hosts are factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck), plus the legacy alias factory-dashboard.dalesackrider.com. Cloudflare Access still fronts garrison.dalesackrider.com and agent-factory.beercanlabs.com (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0)."
         },
         {
           "id": "mailbox",
@@ -61913,8 +64522,8 @@ window.DRAFT_BROWSER_DATA = {
           "port": "",
           "label": "calls",
           "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
+          "targetInterface": "Headless Neck REST & OpenAPI 3.1",
+          "targetListener": "Headless Neck REST /api/v1 (REST 8088 /api/v1)"
         },
         {
           "from": "01M7GWXKXW-EJWB",
@@ -62263,6 +64872,10 @@ window.DRAFT_BROWSER_DATA = {
           "name": "Control Plane & Cast kernel",
           "deploymentTarget": "aws-us-east-1",
           "substrate": "01M7GWTG2S-AC3R",
+          "exposedThrough": [
+            "01M7GTBMQS-YRGF",
+            "01M7GWTG2T-M2Q0"
+          ],
           "deployableObjects": [
             {
               "ref": "01M7GWXKXW-EJWB",
@@ -62339,9 +64952,13 @@ window.DRAFT_BROWSER_DATA = {
           ]
         },
         {
-          "name": "Factory web console",
+          "name": "Factory web console (factory, auth, api)",
           "deploymentTarget": "aws-us-east-1",
           "substrate": "01M7GWTG2S-AC3R",
+          "exposedThrough": [
+            "01M7GTBMQS-YRGF",
+            "01M7GWTG2T-M2Q0"
+          ],
           "deployableObjects": [
             {
               "ref": "01M7GWXKXW-VPCD",
@@ -62429,8 +65046,11 @@ window.DRAFT_BROWSER_DATA = {
       "groupExposure": [
         {
           "name": "Control Plane & Cast kernel",
-          "state": "",
-          "devices": []
+          "state": "devices",
+          "devices": [
+            "Cloudflare Global Anycast Edge Proxy Service",
+            "ALB factory-prod (auth, api, factory)"
+          ]
         },
         {
           "name": "Gatekeeper zero-trust perimeter",
@@ -62438,9 +65058,12 @@ window.DRAFT_BROWSER_DATA = {
           "devices": []
         },
         {
-          "name": "Factory web console",
-          "state": "",
-          "devices": []
+          "name": "Factory web console (factory, auth, api)",
+          "state": "devices",
+          "devices": [
+            "Cloudflare Global Anycast Edge Proxy Service",
+            "ALB factory-prod (auth, api, factory)"
+          ]
         },
         {
           "name": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
@@ -62477,7 +65100,7 @@ window.DRAFT_BROWSER_DATA = {
               "notes": "Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1."
             },
             {
-              "serviceGroup": "Factory web console",
+              "serviceGroup": "Factory web console (factory, auth, api)",
               "replicaCount": 1,
               "notes": "Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com."
             },
@@ -62598,6 +65221,14 @@ window.DRAFT_BROWSER_DATA = {
           "path": "serviceGroups[0].substrate"
         },
         {
+          "target": "01M7GTBMQS-YRGF",
+          "path": "serviceGroups[0].exposedThrough[0]"
+        },
+        {
+          "target": "01M7GWTG2T-M2Q0",
+          "path": "serviceGroups[0].exposedThrough[1]"
+        },
+        {
           "target": "01M7GWXKXW-EJWB",
           "path": "serviceGroups[0].deployableObjects[0].ref"
         },
@@ -62656,6 +65287,14 @@ window.DRAFT_BROWSER_DATA = {
         {
           "target": "01M7GWTG2S-AC3R",
           "path": "serviceGroups[2].substrate"
+        },
+        {
+          "target": "01M7GTBMQS-YRGF",
+          "path": "serviceGroups[2].exposedThrough[0]"
+        },
+        {
+          "target": "01M7GWTG2T-M2Q0",
+          "path": "serviceGroups[2].exposedThrough[1]"
         },
         {
           "target": "01M7GWXKXW-VPCD",
@@ -62868,7 +65507,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "linkedObject"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M15NEKT7-S14J\",\n  \"type\": \"software_deployment_pattern\",\n  \"name\": \"BeerCanLabs Agent Factory Deployment Pattern\",\n  \"aliases\": [\n    \"Skippy's Submind Agent Factory Deployment Pattern\",\n    \"BeerCanLabs Agent Factory\"\n  ],\n  \"description\": \"Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).\",\n  \"version\": \"2.0.0\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"software-deployment-pattern\",\n    \"agent-factory\",\n    \"aws\",\n    \"ecs-fargate\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"networkZones\": [\n    {\n      \"id\": \"edge\",\n      \"name\": \"Edge & Identity-Aware Ingress\",\n      \"tier\": \"frontend\",\n      \"description\": \"Cloudflare edge proxy, Cloudflare Access, and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"mailbox\",\n      \"name\": \"Mailbox, Headless Neck & Console Services\",\n      \"tier\": \"application\",\n      \"description\": \"Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal).\"\n    },\n    {\n      \"id\": \"agents\",\n      \"name\": \"Zero-Egress Agent Cartridge Compute\",\n      \"tier\": \"application\",\n      \"description\": \"Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \\u2014 see decision record 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"data\",\n      \"name\": \"Durable Mind, WORM Ledger, Config & Skill Storage\",\n      \"tier\": \"data\",\n      \"description\": \"Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds.\"\n    },\n    {\n      \"id\": \"operator\",\n      \"name\": \"Operator workstations\",\n      \"description\": \"Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone.\"\n    }\n  ],\n  \"serviceGroups\": [\n    {\n      \"name\": \"Control Plane & Cast kernel\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-EJWB\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZYH3\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-1NAQ\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-KSCT\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-PF3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-YM3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-8E7R\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-CDPG\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-HVC7\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-VTXC\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Gatekeeper zero-trust perimeter\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-7W49\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7GWXKXW-BPBV\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-M2ZX\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory web console\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-VPCD\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"presentation\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-4ZJF\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-83KN\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-MX3M\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory durable stores\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7QAES9Q-10ZE\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-M4R9\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-5W8P\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-W76J\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-FFCP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M8NH524D-9QMP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Operator & benchmark clients\",\n      \"deploymentTarget\": \"operator-workstation\",\n      \"substrate\": \"01M8NAJG0S-K39E\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7KQAQCD-01CD\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"presentation\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZX4T\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"utility\"\n        }\n      ]\n    }\n  ],\n  \"tierVariants\": [\n    {\n      \"tier\": \"01M7KQAQCC-T9DS\",\n      \"deploymentTarget\": {\n        \"provider\": \"aws\",\n        \"region\": \"us-east-1\"\n      },\n      \"serviceGroupVariants\": [\n        {\n          \"serviceGroup\": \"Control Plane & Cast kernel\",\n          \"replicaCount\": 1,\n          \"notes\": \"Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1).\"\n        },\n        {\n          \"serviceGroup\": \"Gatekeeper zero-trust perimeter\",\n          \"replicaCount\": 1,\n          \"notes\": \"Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1.\"\n        },\n        {\n          \"serviceGroup\": \"Factory web console\",\n          \"replicaCount\": 1,\n          \"notes\": \"Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com.\"\n        },\n        {\n          \"serviceGroup\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n          \"autoscaling\": {\n            \"enabled\": true,\n            \"min\": 0,\n            \"max\": 50\n          },\n          \"notes\": \"Disposable scale-to-zero ECS Fargate RunTask execution per wake.\"\n        }\n      ]\n    },\n    {\n      \"tier\": \"01M7KQAQCC-EG06\",\n      \"deploymentTarget\": {\n        \"provider\": \"other\"\n      },\n      \"notes\": \"Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification.\"\n    }\n  ],\n  \"decisionRecords\": [\n    {\n      \"ref\": \"01M7GTBMQS-SZBH\",\n      \"key\": \"edgeProxyDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"deploymentTargets\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"patternDeviations\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"interServiceConnections\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"externalDependencies\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-EEZ3\",\n      \"key\": \"accessControlModelDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-YE24\",\n      \"key\": \"secretsManagementDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"dataClassification\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"queryParameterizationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-083M\",\n      \"key\": \"cryptographyStandardDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"availabilityRequirement\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"failureDomain\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-KB8Q\",\n      \"key\": \"errorHandlingLoggingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"iacAutomationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"productRegistrationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"aiGatewayRoutingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"modelInferenceSpecDecision\"\n    }\n  ],\n  \"requirementImplementations\": [\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-expand-contract-migrations\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-parameterized-queries\",\n      \"status\": \"satisfied\",\n      \"notes\": \"Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-no-gate-suppressions\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-rollback-mechanism\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-composable-iac\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-ephemeral-preview-environments\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-json-structured-logging\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-slo-error-budget\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-zero-downtime-deployment\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-automated-security-gates\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-third-party-component-security\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only on 2026-11-15 and 2026-11-18, and re-verified on 2026-11-29 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory service images are tagged 5573403 (task definitions registered 2026-11-29 18:41 MST) except garrison (factory-prod-garrison:45, image digest from 2026-11-16). Repo HEAD is 2db231b and is not yet the running image.\",\n    \"deploymentTargets\": \"AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).\",\n    \"availabilityRequirement\": \"Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.\",\n    \"dataClassification\": \"Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).\",\n    \"failureDomain\": {\n      \"scope\": \"platform-wide\",\n      \"description\": \"Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory.\"\n    },\n    \"externalDependencies\": \"Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR). The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.\",\n    \"interServiceConnections\": \"The ALB routes the default host to the control plane; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com to the Web Console (which proxies /api/v1, /login, OAuth, and MCP to the control plane and /garrison to garrison.factory.internal:3000); garrison.dalesackrider.com to Agent Garrison; and cc.dalesackrider.com to Closing Climb. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.\",\n    \"secretsManagement\": \"AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).\",\n    \"iacAutomation\": \"Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).\",\n    \"loginAndIdentity\": \"Running control-plane task factory-prod-control-plane:238 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the deployed 5573403 control-plane image. HTTPS probes on 2026-11-29: those four factory shell hosts return 302 to /login (Cloudflare orange-cloud); garrison.dalesackrider.com returns 302 to the beercanlabs Cloudflare Access team login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task; FACTORY_ACCESS_TEAM_DOMAIN is beercanlabs.cloudflareaccess.com.\",\n    \"observability\": \"CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.\",\n    \"patternDeviations\": \"Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).\",\n    \"productRegistration\": \"Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).\",\n    \"incomplete\": \"Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. Overworld (01M8NH524D-ZM6Y) exists in the agent-factory repo but is not a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. Repo HEAD 2db231b (canonical user sessions across surfaces, #740/#742) is not the running image (5573403). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are not yet authored for the pre-existing Control Plane, Console, Gatekeeper, and Garrison interfaces, so relationship-target-listener remains a baselined warning on those existing relationships.\"\n  },\n  \"_source\": \"catalog/engineering/software-deployment-patterns/sdp-agent-factory.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M15NEKT7-S14J\",\n  \"type\": \"software_deployment_pattern\",\n  \"name\": \"BeerCanLabs Agent Factory Deployment Pattern\",\n  \"aliases\": [\n    \"Skippy's Submind Agent Factory Deployment Pattern\",\n    \"BeerCanLabs Agent Factory\"\n  ],\n  \"description\": \"Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).\",\n  \"version\": \"2.1.0\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"software-deployment-pattern\",\n    \"agent-factory\",\n    \"aws\",\n    \"ecs-fargate\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"networkZones\": [\n    {\n      \"id\": \"edge\",\n      \"name\": \"Edge & Identity-Aware Ingress\",\n      \"tier\": \"frontend\",\n      \"description\": \"Cloudflare edge proxy and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs. Public front-door hosts are factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck), plus the legacy alias factory-dashboard.dalesackrider.com. Cloudflare Access still fronts garrison.dalesackrider.com and agent-factory.beercanlabs.com (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"mailbox\",\n      \"name\": \"Mailbox, Headless Neck & Console Services\",\n      \"tier\": \"application\",\n      \"description\": \"Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal).\"\n    },\n    {\n      \"id\": \"agents\",\n      \"name\": \"Zero-Egress Agent Cartridge Compute\",\n      \"tier\": \"application\",\n      \"description\": \"Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \\u2014 see decision record 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"data\",\n      \"name\": \"Durable Mind, WORM Ledger, Config & Skill Storage\",\n      \"tier\": \"data\",\n      \"description\": \"Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds.\"\n    },\n    {\n      \"id\": \"operator\",\n      \"name\": \"Operator workstations\",\n      \"description\": \"Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone.\"\n    }\n  ],\n  \"serviceGroups\": [\n    {\n      \"name\": \"Control Plane & Cast kernel\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"exposedThrough\": [\n        \"01M7GTBMQS-YRGF\",\n        \"01M7GWTG2T-M2Q0\"\n      ],\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-EJWB\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZYH3\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-1NAQ\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-KSCT\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-PF3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-YM3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-8E7R\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-CDPG\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-HVC7\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-VTXC\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Gatekeeper zero-trust perimeter\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-7W49\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7GWXKXW-BPBV\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-M2ZX\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory web console (factory, auth, api)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"exposedThrough\": [\n        \"01M7GTBMQS-YRGF\",\n        \"01M7GWTG2T-M2Q0\"\n      ],\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-VPCD\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"presentation\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-4ZJF\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-83KN\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-MX3M\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory durable stores\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7QAES9Q-10ZE\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-M4R9\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-5W8P\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-W76J\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-FFCP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M8NH524D-9QMP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Operator & benchmark clients\",\n      \"deploymentTarget\": \"operator-workstation\",\n      \"substrate\": \"01M8NAJG0S-K39E\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7KQAQCD-01CD\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"presentation\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZX4T\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"utility\"\n        }\n      ]\n    }\n  ],\n  \"tierVariants\": [\n    {\n      \"tier\": \"01M7KQAQCC-T9DS\",\n      \"deploymentTarget\": {\n        \"provider\": \"aws\",\n        \"region\": \"us-east-1\"\n      },\n      \"serviceGroupVariants\": [\n        {\n          \"serviceGroup\": \"Control Plane & Cast kernel\",\n          \"replicaCount\": 1,\n          \"notes\": \"Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1).\"\n        },\n        {\n          \"serviceGroup\": \"Gatekeeper zero-trust perimeter\",\n          \"replicaCount\": 1,\n          \"notes\": \"Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1.\"\n        },\n        {\n          \"serviceGroup\": \"Factory web console (factory, auth, api)\",\n          \"replicaCount\": 1,\n          \"notes\": \"Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com.\"\n        },\n        {\n          \"serviceGroup\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n          \"autoscaling\": {\n            \"enabled\": true,\n            \"min\": 0,\n            \"max\": 50\n          },\n          \"notes\": \"Disposable scale-to-zero ECS Fargate RunTask execution per wake.\"\n        }\n      ]\n    },\n    {\n      \"tier\": \"01M7KQAQCC-EG06\",\n      \"deploymentTarget\": {\n        \"provider\": \"other\"\n      },\n      \"notes\": \"Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification.\"\n    }\n  ],\n  \"decisionRecords\": [\n    {\n      \"ref\": \"01M7GTBMQS-SZBH\",\n      \"key\": \"edgeProxyDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"deploymentTargets\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"patternDeviations\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"interServiceConnections\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"externalDependencies\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-EEZ3\",\n      \"key\": \"accessControlModelDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-YE24\",\n      \"key\": \"secretsManagementDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"dataClassification\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"queryParameterizationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-083M\",\n      \"key\": \"cryptographyStandardDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"availabilityRequirement\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"failureDomain\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-KB8Q\",\n      \"key\": \"errorHandlingLoggingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"iacAutomationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"productRegistrationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"aiGatewayRoutingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"modelInferenceSpecDecision\"\n    }\n  ],\n  \"requirementImplementations\": [\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-expand-contract-migrations\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-parameterized-queries\",\n      \"status\": \"satisfied\",\n      \"notes\": \"Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-no-gate-suppressions\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-rollback-mechanism\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-composable-iac\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-ephemeral-preview-environments\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-json-structured-logging\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-slo-error-budget\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-zero-downtime-deployment\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-automated-security-gates\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-third-party-component-security\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only on 2026-11-15, 2026-11-18, and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory kernel and console images are tagged 0198d34 (control-plane:243 and gatekeeper-egress:158 registered 2026-11-30 3:28 PM America/Phoenix; console:165 and gatekeeper-ingress:155 registered 2026-11-30 1:24 PM America/Phoenix). garrison remains factory-prod-garrison:45 (registered 2026-11-16 1:33 PM America/Phoenix). agent-factory main (ae514b532876) is ahead of the running image.\",\n    \"deploymentTargets\": \"AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).\",\n    \"availabilityRequirement\": \"Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.\",\n    \"dataClassification\": \"Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).\",\n    \"failureDomain\": {\n      \"scope\": \"platform-wide\",\n      \"description\": \"Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory.\"\n    },\n    \"externalDependencies\": \"Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); CodeBuild platform CI and deploy fallback (01M8ZY05PM-S5FQ); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR); Buzz relay at buzz.dalesackrider.com (01M8ZY05PK-YSRA) on Lightsail host buzz-relay. The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.\",\n    \"interServiceConnections\": \"The ALB host rules are the public front door: factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) share priority 12 to the Web Console; factory-dashboard.dalesackrider.com is the legacy alias at priority 10, still FACTORY_LOGIN_BASE_URL until agent-factory #669; garrison.dalesackrider.com goes to Agent Garrison (priority 20, still Cloudflare Access); cc.dalesackrider.com goes to Closing Climb (priority 30); the default host, including agent-factory.beercanlabs.com, goes to the Control Plane (still Cloudflare Access). The Web Console proxies /api/v1, /login, OAuth, and MCP to the Control Plane and /garrison to garrison.factory.internal:3000. Gatekeeper Ingress holds a WebSocket to the self-hosted Buzz relay at wss://buzz.dalesackrider.com. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.\",\n    \"secretsManagement\": \"AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).\",\n    \"iacAutomation\": \"Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).\",\n    \"loginAndIdentity\": \"Running control-plane task factory-prod-control-plane:243 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET probes on 2026-12-04 (America/Phoenix): the four factory shell hosts return 302 to /login; auth.dalesackrider.com serves /login, /.well-known/openid-configuration, and /jwks with 200; knowledge.dalesackrider.com returns 302 to https://auth.dalesackrider.com/authorize; garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task.\",\n    \"observability\": \"CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.\",\n    \"patternDeviations\": \"Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).\",\n    \"productRegistration\": \"Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).\",\n    \"incomplete\": \"Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. The running console task (factory-prod-console:165, image 0198d34) has no FACTORY_HEADS environment variable; Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. agent-factory main (ae514b532876) is ahead of the running image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are now authored for the Web Console front door, Control Plane /api/v1, /mcp, and OIDC discovery, and Garrison. Gatekeeper Ingress and Egress still need listener objects. FACTORY_DEFAULT_MODEL is empty on the running control-plane and gatekeeper-egress tasks; the live FACTORY_MODEL_CATALOG is Bedrock Converse only (including claude-haiku-4-5-bedrock and claude-sonnet-4-6-bedrock). Which catalog entry is the factory default was not determined from the task environment. Public DNS records were not read (Route53 in this account has only the private zone factory.internal).\"\n  },\n  \"_source\": \"catalog/engineering/software-deployment-patterns/sdp-agent-factory.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": [],
@@ -63799,7 +66438,7 @@ window.DRAFT_BROWSER_DATA = {
       "affectedComponent": "",
       "impact": "",
       "mitigationPath": "",
-      "decisionRationale": "Decision: one factory model API (M1). Agents call models through gatekeeper-egress in the OpenAI Chat Completions format or\nconfigured LLM routes, never call a provider directly and never hold provider credentials (E1, E5, S1). Every model call\ngoes through a gatekeeper-egress route so tokens and cost are metered and ledgered; CONNECT tunnels are not accepted for\nmodel calls (E5). gatekeeper-egress (with packages/executive) enforces routes, models, Accountant budgets, the kill switch\nand Bouncer approvals before forwarding (E4), and exposes POST /internal/vendor-models to the control plane so vendor model\ndiscovery never leaks provider keys (S1). gatekeeper-egress therefore acts as this deployment's AI gateway; no separate\nai_gateway catalog object exists.\nAWS binding: the models route translates calls to Bedrock Converse, signed by the gatekeeper-egress task role, which has\nbedrock:InvokeModel on foundation models and this account's inference profiles (iam.tf). Direct provider routes configured in\nsubmind-aws config/deploy.env also proxy Anthropic (api.anthropic.com), OpenAI (api.openai.com), and xAI (api.x.ai) using\nGatekeeper-injected secrets or Keymaster-managed subscriptions (M5).\nRemediated IAM bypass (GAP-249 / GAP-263): on 2026-11-15, runtime-created AgentTaskRole-* roles carried BedrockConverseAccess\nand AgentBedrockModelInvocation, allowing direct Bedrock calls over the bedrock-runtime VPC endpoint. Fixed in agent-factory\n88a9847 and verified by submind-aws deploy perimeter simulation (#157, a113fc4). Re-verified live on 2026-11-18:\nAgentTaskRole-higgins carries only MindPersistenceAccess (zero Bedrock policies), and retired AgentTaskRole-<uuid> roles have\nzero policies attached. Legacy repository notes on GAP-027/GAP-041 remain tracked in DESIGN_AUTHORITY.md.\nModel specification: the owner chooses approved, primary and secondary models, and an admin sets per-agent budgets, as\nfactory configuration rather than code (M2, M3, E7). Cartridges name no model. Unpriced models are refused.\nThe Terraform default model_catalog offers claude-sonnet-4-5, claude-haiku-4-5, claude-sonnet-4-6 and claude-opus-4-6 on\nBedrock. The live catalog and per-agent policies are runtime factory data and were not read.\n\nSources:\n- BeerCanLabs/agent-factory @540a656: DESIGN_AUTHORITY.md 6.3.1 E1/E4/E5/E7, 6.9 M1-M5; landing-zones/aws/README.md, iam.tf, variables.tf; packages/property-manager/src/aws/iam.ts (commit 88a9847)\n- BeerCanLabs/submind-aws @785e44c: OPERATIONS.md, config/deploy.env, scripts/aws-deploy.sh (#157)\n- Live AWS, read-only, account 566332862296, us-east-1, 2026-11-15 and 2026-11-18: iam list-role-policies/list-attached-role-policies on AgentTaskRole-*, ec2 describe-vpc-endpoints and describe-security-groups\n",
+      "decisionRationale": "Decision: one factory model API (M1). Agents call models through gatekeeper-egress in the OpenAI Chat Completions format or\nconfigured LLM routes, never call a provider directly and never hold provider credentials (E1, E5, S1). Every model call\ngoes through a gatekeeper-egress route so tokens and cost are metered and ledgered; CONNECT tunnels are not accepted for\nmodel calls (E5). gatekeeper-egress (with packages/executive) enforces routes, models, Accountant budgets, the kill switch\nand Bouncer approvals before forwarding (E4), and exposes POST /internal/vendor-models to the control plane so vendor model\ndiscovery never leaks provider keys (S1). gatekeeper-egress therefore acts as this deployment's AI gateway; no separate\nai_gateway catalog object exists.\nAWS binding: the models route translates calls to Bedrock Converse, signed by the gatekeeper-egress task role, which has\nbedrock:InvokeModel on foundation models and this account's inference profiles (iam.tf). Direct provider routes configured in\nsubmind-aws config/deploy.env also proxy Anthropic (api.anthropic.com), OpenAI (api.openai.com), and xAI (api.x.ai) using\nGatekeeper-injected secrets or Keymaster-managed subscriptions (M5).\nRemediated IAM bypass (GAP-249 / GAP-263): on 2026-11-15, runtime-created AgentTaskRole-* roles carried BedrockConverseAccess\nand AgentBedrockModelInvocation, allowing direct Bedrock calls over the bedrock-runtime VPC endpoint. Fixed in agent-factory\n88a9847 and verified by submind-aws deploy perimeter simulation (#157, a113fc4). Re-verified live on 2026-11-18:\nAgentTaskRole-higgins carries only MindPersistenceAccess (zero Bedrock policies), and retired AgentTaskRole-<uuid> roles have\nzero policies attached. Legacy repository notes on GAP-027/GAP-041 remain tracked in DESIGN_AUTHORITY.md.\nModel specification: the owner chooses approved, primary and secondary models, and an admin sets per-agent budgets, as\nfactory configuration rather than code (M2, M3, E7). Cartridges name no model. Unpriced models are refused.\nThe live FACTORY_MODEL_CATALOG on factory-prod-control-plane:243 and factory-prod-gatekeeper-egress:158\n(read 2026-12-04, America/Phoenix) is Bedrock Converse only. Entries include claude-haiku-4-5-bedrock,\nclaude-haiku-5-5-bedrock, claude-sonnet-4-6-bedrock, claude-sonnet-5-5-bedrock, and several other\nBedrock models. FACTORY_DEFAULT_MODEL is empty on both tasks, so which catalog entry is the factory\ndefault was not determined from the task environment. Per-agent policies were not read.\n\nSources:\n- BeerCanLabs/agent-factory @540a656: DESIGN_AUTHORITY.md 6.3.1 E1/E4/E5/E7, 6.9 M1-M5; landing-zones/aws/README.md, iam.tf, variables.tf; packages/property-manager/src/aws/iam.ts (commit 88a9847)\n- BeerCanLabs/submind-aws @785e44c: OPERATIONS.md, config/deploy.env, scripts/aws-deploy.sh (#157)\n- Live AWS, read-only, account 566332862296, us-east-1, 2026-11-15 and 2026-11-18: iam list-role-policies/list-attached-role-policies on AgentTaskRole-*, ec2 describe-vpc-endpoints and describe-security-groups\n",
       "relatedDecisionRecords": [],
       "linkedObject": "01M15NEKT7-S14J",
       "primaryObjectType": "",
@@ -63827,7 +66466,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "decisionRecords[16].ref"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GYV3B6-H03D\",\n  \"type\": \"decision_record\",\n  \"name\": \"AWS Agent Factory: Model Access and AI Gateway Routing\",\n  \"description\": \"Every model call goes through gatekeeper-egress (the factory model API and provider routes), where it is metered, budgeted and policy-gated. Direct Bedrock IAM policies were removed from AgentTaskRole-* roles (GAP-249/GAP-263). Model choice and budgets are factory policy, not code.\",\n  \"version\": \"1.1.0\",\n  \"category\": \"decision\",\n  \"status\": \"accepted\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"agent-factory\",\n    \"aws\",\n    \"submind\",\n    \"ai-gateway\",\n    \"models\",\n    \"bedrock\"\n  ],\n  \"linkedObject\": \"01M15NEKT7-S14J\",\n  \"decisionRationale\": \"Decision: one factory model API (M1). Agents call models through gatekeeper-egress in the OpenAI Chat Completions format or\\nconfigured LLM routes, never call a provider directly and never hold provider credentials (E1, E5, S1). Every model call\\ngoes through a gatekeeper-egress route so tokens and cost are metered and ledgered; CONNECT tunnels are not accepted for\\nmodel calls (E5). gatekeeper-egress (with packages/executive) enforces routes, models, Accountant budgets, the kill switch\\nand Bouncer approvals before forwarding (E4), and exposes POST /internal/vendor-models to the control plane so vendor model\\ndiscovery never leaks provider keys (S1). gatekeeper-egress therefore acts as this deployment's AI gateway; no separate\\nai_gateway catalog object exists.\\nAWS binding: the models route translates calls to Bedrock Converse, signed by the gatekeeper-egress task role, which has\\nbedrock:InvokeModel on foundation models and this account's inference profiles (iam.tf). Direct provider routes configured in\\nsubmind-aws config/deploy.env also proxy Anthropic (api.anthropic.com), OpenAI (api.openai.com), and xAI (api.x.ai) using\\nGatekeeper-injected secrets or Keymaster-managed subscriptions (M5).\\nRemediated IAM bypass (GAP-249 / GAP-263): on 2026-11-15, runtime-created AgentTaskRole-* roles carried BedrockConverseAccess\\nand AgentBedrockModelInvocation, allowing direct Bedrock calls over the bedrock-runtime VPC endpoint. Fixed in agent-factory\\n88a9847 and verified by submind-aws deploy perimeter simulation (#157, a113fc4). Re-verified live on 2026-11-18:\\nAgentTaskRole-higgins carries only MindPersistenceAccess (zero Bedrock policies), and retired AgentTaskRole-<uuid> roles have\\nzero policies attached. Legacy repository notes on GAP-027/GAP-041 remain tracked in DESIGN_AUTHORITY.md.\\nModel specification: the owner chooses approved, primary and secondary models, and an admin sets per-agent budgets, as\\nfactory configuration rather than code (M2, M3, E7). Cartridges name no model. Unpriced models are refused.\\nThe Terraform default model_catalog offers claude-sonnet-4-5, claude-haiku-4-5, claude-sonnet-4-6 and claude-opus-4-6 on\\nBedrock. The live catalog and per-agent policies are runtime factory data and were not read.\\n\\nSources:\\n- BeerCanLabs/agent-factory @540a656: DESIGN_AUTHORITY.md 6.3.1 E1/E4/E5/E7, 6.9 M1-M5; landing-zones/aws/README.md, iam.tf, variables.tf; packages/property-manager/src/aws/iam.ts (commit 88a9847)\\n- BeerCanLabs/submind-aws @785e44c: OPERATIONS.md, config/deploy.env, scripts/aws-deploy.sh (#157)\\n- Live AWS, read-only, account 566332862296, us-east-1, 2026-11-15 and 2026-11-18: iam list-role-policies/list-attached-role-policies on AgentTaskRole-*, ec2 describe-vpc-endpoints and describe-security-groups\\n\",\n  \"_source\": \"catalog/governance/decision-records/dr-aws-agent-factory-models.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GYV3B6-H03D\",\n  \"type\": \"decision_record\",\n  \"name\": \"AWS Agent Factory: Model Access and AI Gateway Routing\",\n  \"description\": \"Every model call goes through gatekeeper-egress (the factory model API and provider routes), where it is metered, budgeted and policy-gated. Direct Bedrock IAM policies were removed from AgentTaskRole-* roles (GAP-249/GAP-263). Model choice and budgets are factory policy, not code.\",\n  \"version\": \"1.1.0\",\n  \"category\": \"decision\",\n  \"status\": \"accepted\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"agent-factory\",\n    \"aws\",\n    \"submind\",\n    \"ai-gateway\",\n    \"models\",\n    \"bedrock\"\n  ],\n  \"linkedObject\": \"01M15NEKT7-S14J\",\n  \"decisionRationale\": \"Decision: one factory model API (M1). Agents call models through gatekeeper-egress in the OpenAI Chat Completions format or\\nconfigured LLM routes, never call a provider directly and never hold provider credentials (E1, E5, S1). Every model call\\ngoes through a gatekeeper-egress route so tokens and cost are metered and ledgered; CONNECT tunnels are not accepted for\\nmodel calls (E5). gatekeeper-egress (with packages/executive) enforces routes, models, Accountant budgets, the kill switch\\nand Bouncer approvals before forwarding (E4), and exposes POST /internal/vendor-models to the control plane so vendor model\\ndiscovery never leaks provider keys (S1). gatekeeper-egress therefore acts as this deployment's AI gateway; no separate\\nai_gateway catalog object exists.\\nAWS binding: the models route translates calls to Bedrock Converse, signed by the gatekeeper-egress task role, which has\\nbedrock:InvokeModel on foundation models and this account's inference profiles (iam.tf). Direct provider routes configured in\\nsubmind-aws config/deploy.env also proxy Anthropic (api.anthropic.com), OpenAI (api.openai.com), and xAI (api.x.ai) using\\nGatekeeper-injected secrets or Keymaster-managed subscriptions (M5).\\nRemediated IAM bypass (GAP-249 / GAP-263): on 2026-11-15, runtime-created AgentTaskRole-* roles carried BedrockConverseAccess\\nand AgentBedrockModelInvocation, allowing direct Bedrock calls over the bedrock-runtime VPC endpoint. Fixed in agent-factory\\n88a9847 and verified by submind-aws deploy perimeter simulation (#157, a113fc4). Re-verified live on 2026-11-18:\\nAgentTaskRole-higgins carries only MindPersistenceAccess (zero Bedrock policies), and retired AgentTaskRole-<uuid> roles have\\nzero policies attached. Legacy repository notes on GAP-027/GAP-041 remain tracked in DESIGN_AUTHORITY.md.\\nModel specification: the owner chooses approved, primary and secondary models, and an admin sets per-agent budgets, as\\nfactory configuration rather than code (M2, M3, E7). Cartridges name no model. Unpriced models are refused.\\nThe live FACTORY_MODEL_CATALOG on factory-prod-control-plane:243 and factory-prod-gatekeeper-egress:158\\n(read 2026-12-04, America/Phoenix) is Bedrock Converse only. Entries include claude-haiku-4-5-bedrock,\\nclaude-haiku-5-5-bedrock, claude-sonnet-4-6-bedrock, claude-sonnet-5-5-bedrock, and several other\\nBedrock models. FACTORY_DEFAULT_MODEL is empty on both tasks, so which catalog entry is the factory\\ndefault was not determined from the task environment. Per-agent policies were not read.\\n\\nSources:\\n- BeerCanLabs/agent-factory @540a656: DESIGN_AUTHORITY.md 6.3.1 E1/E4/E5/E7, 6.9 M1-M5; landing-zones/aws/README.md, iam.tf, variables.tf; packages/property-manager/src/aws/iam.ts (commit 88a9847)\\n- BeerCanLabs/submind-aws @785e44c: OPERATIONS.md, config/deploy.env, scripts/aws-deploy.sh (#157)\\n- Live AWS, read-only, account 566332862296, us-east-1, 2026-11-15 and 2026-11-18: iam list-role-policies/list-attached-role-policies on AgentTaskRole-*, ec2 describe-vpc-endpoints and describe-security-groups\\n\",\n  \"_source\": \"catalog/governance/decision-records/dr-aws-agent-factory-models.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -64487,10 +67126,324 @@ window.DRAFT_BROWSER_DATA = {
       "outboundRelationships": [],
       "inboundRelationships": []
     },
+    "01M8ZY05PH-M0NW": {
+      "id": "01M8ZY05PH-M0NW",
+      "uid": "01M8ZY05PH-M0NW",
+      "name": "AWS ALB factory-prod \u2192 Web Console (api.dalesackrider.com)",
+      "aliases": [],
+      "type": "relationship",
+      "typeLabel": "Relationship",
+      "filterType": "relationship",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "",
+      "version": "",
+      "catalogStatus": "complete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {},
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/governance/relationships/relationship-alb-routes-api-host-to-console.yaml",
+      "tags": [
+        "agent-factory",
+        "console",
+        "ingress",
+        "front-door",
+        "headless-neck"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": "ALB HTTPS host-header rule priority 12. api.dalesackrider.com is the public headless neck (FACTORY_PUBLIC_BASE_URL). The console proxies /api/v1/*, /mcp, OAuth, and webhooks to the Control Plane. HTTPS GET /.well-known/oauth-protected-resource returned 200 on 2026-12-04 (America/Phoenix).",
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWTG2T-M2Q0",
+          "path": "source"
+        },
+        {
+          "target": "01M7GWXKXW-VPCD",
+          "path": "target"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PH-M0NW\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Web Console (api.dalesackrider.com)\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-VPCD\",\n  \"targetInterface\": \"Factory web shell\",\n  \"targetListener\": \"01M8ZY05PG-PPFZ\",\n  \"label\": \"routes api.dalesackrider.com (API and MCP neck) to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :3000\",\n  \"direction\": \"synchronous\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"ingress\",\n    \"front-door\",\n    \"headless-neck\"\n  ],\n  \"notes\": \"ALB HTTPS host-header rule priority 12. api.dalesackrider.com is the public headless neck (FACTORY_PUBLIC_BASE_URL). The console proxies /api/v1/*, /mcp, OAuth, and webhooks to the Control Plane. HTTPS GET /.well-known/oauth-protected-resource returned 200 on 2026-12-04 (America/Phoenix).\",\n  \"_source\": \"catalog/governance/relationships/relationship-alb-routes-api-host-to-console.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    "01M8ZY05PH-7C3Q": {
+      "id": "01M8ZY05PH-7C3Q",
+      "uid": "01M8ZY05PH-7C3Q",
+      "name": "AWS ALB factory-prod \u2192 Web Console (auth.dalesackrider.com)",
+      "aliases": [],
+      "type": "relationship",
+      "typeLabel": "Relationship",
+      "filterType": "relationship",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "",
+      "version": "",
+      "catalogStatus": "complete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {},
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/governance/relationships/relationship-alb-routes-auth-host-to-console.yaml",
+      "tags": [
+        "agent-factory",
+        "console",
+        "ingress",
+        "front-door",
+        "oidc"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": "ALB HTTPS host-header rule priority 12. auth.dalesackrider.com is the factory front door for sign-in and OAuth 2.1 / OIDC. The console proxies discovery, /jwks, /authorize, /token, and /login to the Control Plane. HTTPS GET probes on 2026-12-04 (America/Phoenix): / returned 302 to /login; /login, /.well-known/openid-configuration, and /jwks returned 200.",
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWTG2T-M2Q0",
+          "path": "source"
+        },
+        {
+          "target": "01M7GWXKXW-VPCD",
+          "path": "target"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PH-7C3Q\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Web Console (auth.dalesackrider.com)\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-VPCD\",\n  \"targetInterface\": \"Factory web shell\",\n  \"targetListener\": \"01M8ZY05PG-PPFZ\",\n  \"label\": \"routes auth.dalesackrider.com (login and OIDC) to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :3000\",\n  \"direction\": \"synchronous\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"ingress\",\n    \"front-door\",\n    \"oidc\"\n  ],\n  \"notes\": \"ALB HTTPS host-header rule priority 12. auth.dalesackrider.com is the factory front door for sign-in and OAuth 2.1 / OIDC. The console proxies discovery, /jwks, /authorize, /token, and /login to the Control Plane. HTTPS GET probes on 2026-12-04 (America/Phoenix): / returned 302 to /login; /login, /.well-known/openid-configuration, and /jwks returned 200.\",\n  \"_source\": \"catalog/governance/relationships/relationship-alb-routes-auth-host-to-console.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    "01M8ZY05PH-GS69": {
+      "id": "01M8ZY05PH-GS69",
+      "uid": "01M8ZY05PH-GS69",
+      "name": "AWS ALB factory-prod \u2192 Web Console (factory.dalesackrider.com)",
+      "aliases": [],
+      "type": "relationship",
+      "typeLabel": "Relationship",
+      "filterType": "relationship",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "",
+      "version": "",
+      "catalogStatus": "complete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {},
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/governance/relationships/relationship-alb-routes-factory-host-to-console.yaml",
+      "tags": [
+        "agent-factory",
+        "console",
+        "ingress",
+        "front-door"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": "ALB HTTPS host-header rule priority 12. factory.dalesackrider.com is the browser console and UX-heads host. HTTPS GET / on 2026-12-04 (America/Phoenix) returned 302 to /login (Cloudflare orange-cloud).",
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWTG2T-M2Q0",
+          "path": "source"
+        },
+        {
+          "target": "01M7GWXKXW-VPCD",
+          "path": "target"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PH-GS69\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Web Console (factory.dalesackrider.com)\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-VPCD\",\n  \"targetInterface\": \"Factory web shell\",\n  \"targetListener\": \"01M8ZY05PG-PPFZ\",\n  \"label\": \"routes factory.dalesackrider.com to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :3000\",\n  \"direction\": \"synchronous\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"ingress\",\n    \"front-door\"\n  ],\n  \"notes\": \"ALB HTTPS host-header rule priority 12. factory.dalesackrider.com is the browser console and UX-heads host. HTTPS GET / on 2026-12-04 (America/Phoenix) returned 302 to /login (Cloudflare orange-cloud).\",\n  \"_source\": \"catalog/governance/relationships/relationship-alb-routes-factory-host-to-console.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
     "01M7QAES9Q-DEND": {
       "id": "01M7QAES9Q-DEND",
       "uid": "01M7QAES9Q-DEND",
-      "name": "AWS ALB factory-prod \u2192 Agent Garrison",
+      "name": "AWS ALB factory-prod \u2192 Agent Garrison (garrison.dalesackrider.com)",
       "aliases": [],
       "type": "relationship",
       "typeLabel": "Relationship",
@@ -64539,7 +67492,7 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "ardCategory": "",
       "internalComponents": [],
-      "notes": "Host-header ALB listener rule (prio 20, garrison.dalesackrider.com) forwarding Cloudflare Access-gated traffic to Agent Garrison :3000.",
+      "notes": "ALB HTTPS host-header rule priority 20. HTTPS GET https://garrison.dalesackrider.com/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login.",
       "requirements": [],
       "implementations": [],
       "appliesTo": {},
@@ -64585,7 +67538,7 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7QAES9Q-DEND\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Agent Garrison\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-Z0Z4\",\n  \"label\": \"routes ingress to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :3000\",\n  \"direction\": \"synchronous\",\n  \"flow\": \"outbound\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"garrison\",\n    \"ingress\"\n  ],\n  \"notes\": \"Host-header ALB listener rule (prio 20, garrison.dalesackrider.com) forwarding Cloudflare Access-gated traffic to Agent Garrison :3000.\",\n  \"_source\": \"catalog/governance/relationships/relationship-alb-routes-to-garrison.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7QAES9Q-DEND\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Agent Garrison (garrison.dalesackrider.com)\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-Z0Z4\",\n  \"targetInterface\": \"Garrison 3D web UI\",\n  \"targetListener\": \"01M8ZY05PG-7GYJ\",\n  \"label\": \"routes garrison.dalesackrider.com to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :3000\",\n  \"direction\": \"synchronous\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"garrison\",\n    \"ingress\"\n  ],\n  \"notes\": \"ALB HTTPS host-header rule priority 20. HTTPS GET https://garrison.dalesackrider.com/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login.\",\n  \"_source\": \"catalog/governance/relationships/relationship-alb-routes-to-garrison.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -64696,7 +67649,7 @@ window.DRAFT_BROWSER_DATA = {
     "01M7KQAQCD-3CBS": {
       "id": "01M7KQAQCD-3CBS",
       "uid": "01M7KQAQCD-3CBS",
-      "name": "AWS ALB factory-prod \u2192 Web Console",
+      "name": "AWS ALB factory-prod \u2192 Web Console (factory-dashboard.dalesackrider.com, legacy alias)",
       "aliases": [],
       "type": "relationship",
       "typeLabel": "Relationship",
@@ -64745,7 +67698,7 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "ardCategory": "",
       "internalComponents": [],
-      "notes": "Host-header ALB listener rule (prio 10, factory-dashboard.dalesackrider.com) forwarding Cloudflare-fronted dashboard traffic to Console :3000.",
+      "notes": "ALB HTTPS host-header rule priority 10. factory-dashboard.dalesackrider.com is the legacy console alias and remains FACTORY_LOGIN_BASE_URL until agent-factory #669. HTTPS GET / on 2026-12-04 (America/Phoenix) returned 302 to /login (Cloudflare orange-cloud).",
       "requirements": [],
       "implementations": [],
       "appliesTo": {},
@@ -64791,7 +67744,7 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-3CBS\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Web Console\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-VPCD\",\n  \"label\": \"routes ingress to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :3000\",\n  \"direction\": \"synchronous\",\n  \"flow\": \"outbound\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"ingress\"\n  ],\n  \"notes\": \"Host-header ALB listener rule (prio 10, factory-dashboard.dalesackrider.com) forwarding Cloudflare-fronted dashboard traffic to Console :3000.\",\n  \"_source\": \"catalog/governance/relationships/relationship-cloudflare-alb-ingress-routes-to-console.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-3CBS\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Web Console (factory-dashboard.dalesackrider.com, legacy alias)\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-VPCD\",\n  \"targetInterface\": \"Factory web shell\",\n  \"targetListener\": \"01M8ZY05PG-PPFZ\",\n  \"label\": \"routes ingress to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :3000\",\n  \"direction\": \"synchronous\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"console\",\n    \"ingress\"\n  ],\n  \"notes\": \"ALB HTTPS host-header rule priority 10. factory-dashboard.dalesackrider.com is the legacy console alias and remains FACTORY_LOGIN_BASE_URL until agent-factory #669. HTTPS GET / on 2026-12-04 (America/Phoenix) returned 302 to /login (Cloudflare orange-cloud).\",\n  \"_source\": \"catalog/governance/relationships/relationship-cloudflare-alb-ingress-routes-to-console.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -64799,7 +67752,7 @@ window.DRAFT_BROWSER_DATA = {
     "01M7KQAQCD-9JK7": {
       "id": "01M7KQAQCD-9JK7",
       "uid": "01M7KQAQCD-9JK7",
-      "name": "AWS ALB factory-prod \u2192 Control Plane",
+      "name": "AWS ALB factory-prod \u2192 Control Plane (default host, including agent-factory.beercanlabs.com)",
       "aliases": [],
       "type": "relationship",
       "typeLabel": "Relationship",
@@ -64847,7 +67800,7 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "ardCategory": "",
       "internalComponents": [],
-      "notes": "Default HTTPS TLS 1.3 ALB target forwarding Cloudflare-verified Access sessions, rewritten Bearer fk_ API calls, signature-verified webhooks (/api/v1/hooks/*), OAuth 2.1 AS routes, and MCP requests from ALB :443 to Control Plane :8088 while probing :8089.",
+      "notes": "Default HTTPS listener action and the dummy ECS-validation path (priority 99) forward to the control-plane target group (factory-prod-cp). agent-factory.beercanlabs.com uses this default (HTTPS GET on 2026-12-04, America/Phoenix, returned 302 to the beercanlabs Cloudflare Access login). The factory, auth, api, and factory-dashboard hosts are not this rule; they go to the Web Console under priorities 10 and 12.",
       "requirements": [],
       "implementations": [],
       "appliesTo": {},
@@ -64893,7 +67846,7 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-9JK7\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Control Plane\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-EJWB\",\n  \"label\": \"routes ingress to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :8088 (health :8089)\",\n  \"direction\": \"synchronous\",\n  \"flow\": \"outbound\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"ingress\"\n  ],\n  \"notes\": \"Default HTTPS TLS 1.3 ALB target forwarding Cloudflare-verified Access sessions, rewritten Bearer fk_ API calls, signature-verified webhooks (/api/v1/hooks/*), OAuth 2.1 AS routes, and MCP requests from ALB :443 to Control Plane :8088 while probing :8089.\",\n  \"_source\": \"catalog/governance/relationships/relationship-cloudflare-alb-ingress-routes-to-control-plane.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-9JK7\",\n  \"type\": \"relationship\",\n  \"name\": \"AWS ALB factory-prod \\u2192 Control Plane (default host, including agent-factory.beercanlabs.com)\",\n  \"source\": \"01M7GWTG2T-M2Q0\",\n  \"target\": \"01M7GWXKXW-EJWB\",\n  \"targetInterface\": \"Headless Neck REST & OpenAPI 3.1\",\n  \"targetListener\": \"01M8ZY05PG-8EA7\",\n  \"label\": \"routes the default host to\",\n  \"technology\": \"HTTPS :443 \\u2192 HTTP :8088 (health :8089)\",\n  \"direction\": \"synchronous\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"ingress\"\n  ],\n  \"notes\": \"Default HTTPS listener action and the dummy ECS-validation path (priority 99) forward to the control-plane target group (factory-prod-cp). agent-factory.beercanlabs.com uses this default (HTTPS GET on 2026-12-04, America/Phoenix, returned 302 to the beercanlabs Cloudflare Access login). The factory, auth, api, and factory-dashboard hosts are not this rule; they go to the Web Console under priorities 10 and 12.\",\n  \"_source\": \"catalog/governance/relationships/relationship-cloudflare-alb-ingress-routes-to-control-plane.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -64995,7 +67948,7 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-GQNC\",\n  \"type\": \"relationship\",\n  \"name\": \"Web Console \\u2192 Control Plane\",\n  \"source\": \"01M7GWXKXW-VPCD\",\n  \"target\": \"01M7GWXKXW-EJWB\",\n  \"label\": \"calls\",\n  \"technology\": \"HTTP (:8088)\",\n  \"direction\": \"synchronous\",\n  \"flow\": \"outbound\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"headless-neck\"\n  ],\n  \"notes\": \"Zero-secret pass-through proxy forwarding caller cf-access-jwt-assertion or Bearer credentials over Cloud Map (factory.internal) to /api/v1/*, /login, OAuth 2.1 AS, and /mcp*.\",\n  \"_source\": \"catalog/governance/relationships/relationship-console-proxies-to-control-plane.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7KQAQCD-GQNC\",\n  \"type\": \"relationship\",\n  \"name\": \"Web Console \\u2192 Control Plane\",\n  \"source\": \"01M7GWXKXW-VPCD\",\n  \"target\": \"01M7GWXKXW-EJWB\",\n  \"targetInterface\": \"Headless Neck REST & OpenAPI 3.1\",\n  \"targetListener\": \"01M8ZY05PG-8EA7\",\n  \"label\": \"calls\",\n  \"technology\": \"HTTP (:8088)\",\n  \"direction\": \"synchronous\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"headless-neck\"\n  ],\n  \"notes\": \"Zero-secret pass-through proxy forwarding caller cf-access-jwt-assertion or Bearer credentials over Cloud Map (factory.internal) to /api/v1/*, /login, OAuth 2.1 AS, and /mcp*.\",\n  \"_source\": \"catalog/governance/relationships/relationship-console-proxies-to-control-plane.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -67454,6 +70407,109 @@ window.DRAFT_BROWSER_DATA = {
       "outboundRelationships": [],
       "inboundRelationships": []
     },
+    "01M8ZY05PJ-Y0RP": {
+      "id": "01M8ZY05PJ-Y0RP",
+      "uid": "01M8ZY05PJ-Y0RP",
+      "name": "Gatekeeper Ingress \u2192 Buzz group-chat relay",
+      "aliases": [],
+      "type": "relationship",
+      "typeLabel": "Relationship",
+      "filterType": "relationship",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "",
+      "version": "",
+      "catalogStatus": "complete",
+      "lifecycleStatus": "unknown",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {},
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/governance/relationships/relationship-gatekeeper-ingress-connects-to-buzz-relay.yaml",
+      "tags": [
+        "agent-factory",
+        "buzz",
+        "a2a"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": "The running gatekeeper-ingress task factory-prod-gatekeeper-ingress:155 sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com (verified 2026-12-04, America/Phoenix). The relay is the self-hosted Lightsail instance buzz-relay, not an ECS service.",
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWXKXW-7W49",
+          "path": "source"
+        },
+        {
+          "target": "01M8ZY05PK-YSRA",
+          "path": "target"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PJ-Y0RP\",\n  \"type\": \"relationship\",\n  \"name\": \"Gatekeeper Ingress \\u2192 Buzz group-chat relay\",\n  \"source\": \"01M7GWXKXW-7W49\",\n  \"target\": \"01M8ZY05PK-YSRA\",\n  \"targetListener\": \"01M8ZY05PF-Y3MR\",\n  \"label\": \"connects to\",\n  \"technology\": \"WebSocket over TLS (wss://buzz.dalesackrider.com)\",\n  \"direction\": \"event\",\n  \"catalogStatus\": \"complete\",\n  \"tags\": [\n    \"agent-factory\",\n    \"buzz\",\n    \"a2a\"\n  ],\n  \"notes\": \"The running gatekeeper-ingress task factory-prod-gatekeeper-ingress:155 sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com (verified 2026-12-04, America/Phoenix). The relay is the self-hosted Lightsail instance buzz-relay, not an ECS service.\",\n  \"_source\": \"catalog/governance/relationships/relationship-gatekeeper-ingress-connects-to-buzz-relay.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
     "01M7KQAQCD-PND8": {
       "id": "01M7KQAQCD-PND8",
       "uid": "01M7KQAQCD-PND8",
@@ -69611,6 +72667,129 @@ window.DRAFT_BROWSER_DATA = {
       "outboundRelationships": [],
       "inboundRelationships": []
     },
+    "01M8ZY05PK-YSRA": {
+      "id": "01M8ZY05PK-YSRA",
+      "uid": "01M8ZY05PK-YSRA",
+      "name": "Buzz group-chat relay (buzz.dalesackrider.com)",
+      "aliases": [
+        "Buzz relay"
+      ],
+      "type": "system",
+      "typeLabel": "System",
+      "filterType": "system",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Self-hosted Buzz Tier 2 group-chat relay for the factory, reached at wss://buzz.dalesackrider.com. It runs on the AWS Lightsail instance buzz-relay (Ubuntu, us-east-1), not on factory-prod ECS.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#1f8a5b",
+      "source": "catalog/governance/systems/system-buzz-relay.yaml",
+      "tags": [
+        "buzz",
+        "a2a",
+        "agent-factory"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "Verified 2026-12-04 (America/Phoenix): Lightsail instance buzz-relay is running; the running gatekeeper-ingress task (factory-prod-gatekeeper-ingress:155) sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com; HTTPS GET https://buzz.dalesackrider.com/ returned 200 and was not fronted by Cloudflare. Terraform is in BeerCanLabs/submind-aws infra/buzz-lightsail."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [],
+      "referencedBy": [
+        {
+          "source": "01M8ZY05PF-Y3MR",
+          "path": "owner.ref"
+        },
+        {
+          "source": "01M8ZY05PJ-Y0RP",
+          "path": "target"
+        }
+      ],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PK-YSRA\",\n  \"type\": \"system\",\n  \"name\": \"Buzz group-chat relay (buzz.dalesackrider.com)\",\n  \"aliases\": [\n    \"Buzz relay\"\n  ],\n  \"description\": \"Self-hosted Buzz Tier 2 group-chat relay for the factory, reached at wss://buzz.dalesackrider.com. It runs on the AWS Lightsail instance buzz-relay (Ubuntu, us-east-1), not on factory-prod ECS.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"buzz\",\n    \"a2a\",\n    \"agent-factory\"\n  ],\n  \"notes\": {\n    \"verification\": \"Verified 2026-12-04 (America/Phoenix): Lightsail instance buzz-relay is running; the running gatekeeper-ingress task (factory-prod-gatekeeper-ingress:155) sets BUZZ_RELAY_URL=wss://buzz.dalesackrider.com; HTTPS GET https://buzz.dalesackrider.com/ returned 200 and was not fronted by Cloudflare. Terraform is in BeerCanLabs/submind-aws infra/buzz-lightsail.\"\n  },\n  \"_source\": \"catalog/governance/systems/system-buzz-relay.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": [
+        {
+          "uid": "01M8ZY05PJ-Y0RP",
+          "name": "Gatekeeper Ingress \u2192 Buzz group-chat relay",
+          "label": "connects to",
+          "technology": "WebSocket over TLS (wss://buzz.dalesackrider.com)",
+          "direction": "event",
+          "targetUid": "01M8ZY05PK-YSRA",
+          "targetName": "Buzz group-chat relay (buzz.dalesackrider.com)",
+          "capabilities": [],
+          "sourceUid": "01M7GWXKXW-7W49",
+          "sourceName": "Gatekeeper Ingress"
+        }
+      ]
+    },
     "01M7GTBMQS-YYDW": {
       "id": "01M7GTBMQS-YYDW",
       "uid": "01M7GTBMQS-YYDW",
@@ -70952,6 +74131,209 @@ window.DRAFT_BROWSER_DATA = {
         }
       ]
     },
+    "01M8ZY05PK-Q6H6": {
+      "id": "01M8ZY05PK-Q6H6",
+      "uid": "01M8ZY05PK-Q6H6",
+      "name": "AWS Lightsail VM (buzz-relay)",
+      "aliases": [],
+      "type": "host",
+      "typeLabel": "Host",
+      "filterType": "host",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Ubuntu Lightsail instance buzz-relay in us-east-1 that hosts the self-hosted Buzz relay at buzz.dalesackrider.com.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#1f8a5b",
+      "source": "catalog/shared-services/hosts/host-aws-lightsail-buzz-relay.yaml",
+      "tags": [
+        "host",
+        "aws",
+        "lightsail",
+        "buzz"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "aws lightsail get-instances on 2026-12-04 (America/Phoenix) in account ending 2296 (us-east-1): instance buzz-relay, blueprint Ubuntu, state running. Provisioned from BeerCanLabs/submind-aws infra/buzz-lightsail.",
+        "incomplete": "Instance size, static IP attachment, and TLS termination were not reviewed."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PK-Q6H6\",\n  \"type\": \"host\",\n  \"name\": \"AWS Lightsail VM (buzz-relay)\",\n  \"description\": \"Ubuntu Lightsail instance buzz-relay in us-east-1 that hosts the self-hosted Buzz relay at buzz.dalesackrider.com.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"host\",\n    \"aws\",\n    \"lightsail\",\n    \"buzz\"\n  ],\n  \"serviceRole\": \"instance\",\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"aws lightsail get-instances on 2026-12-04 (America/Phoenix) in account ending 2296 (us-east-1): instance buzz-relay, blueprint Ubuntu, state running. Provisioned from BeerCanLabs/submind-aws infra/buzz-lightsail.\",\n    \"incomplete\": \"Instance size, static IP attachment, and TLS termination were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/hosts/host-aws-lightsail-buzz-relay.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
+    "01M8ZY05PK-XZMA": {
+      "id": "01M8ZY05PK-XZMA",
+      "uid": "01M8ZY05PK-XZMA",
+      "name": "Cloudflare Pages Static Host (dalesackrider-knowledge)",
+      "aliases": [],
+      "type": "host",
+      "typeLabel": "Host",
+      "filterType": "host",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Managed static site hosting on Cloudflare Pages for knowledge.dalesackrider.com (project dalesackrider-knowledge). Sign-in is the factory front door at auth.dalesackrider.com, not Cloudflare Access.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "round-rectangle",
+      "color": "#1f8a5b",
+      "source": "catalog/shared-services/hosts/host-cloudflare-pages-dalesackrider-knowledge.yaml",
+      "tags": [
+        "host",
+        "cloudflare",
+        "cloudflare-pages",
+        "static-hosting",
+        "knowledge"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "BeerCanLabs/knowledge buildspec.yml deploys the dalesackrider/ bundle to Cloudflare Pages project dalesackrider-knowledge. HTTPS GET https://knowledge.dalesackrider.com/ on 2026-12-04 (America/Phoenix) returned 302 to https://auth.dalesackrider.com/authorize.",
+        "incomplete": "Pages project settings and custom-domain records were not read (no Cloudflare API access used)."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PK-XZMA\",\n  \"type\": \"host\",\n  \"name\": \"Cloudflare Pages Static Host (dalesackrider-knowledge)\",\n  \"description\": \"Managed static site hosting on Cloudflare Pages for knowledge.dalesackrider.com (project dalesackrider-knowledge). Sign-in is the factory front door at auth.dalesackrider.com, not Cloudflare Access.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"host\",\n    \"cloudflare\",\n    \"cloudflare-pages\",\n    \"static-hosting\",\n    \"knowledge\"\n  ],\n  \"serviceRole\": \"instance\",\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"BeerCanLabs/knowledge buildspec.yml deploys the dalesackrider/ bundle to Cloudflare Pages project dalesackrider-knowledge. HTTPS GET https://knowledge.dalesackrider.com/ on 2026-12-04 (America/Phoenix) returned 302 to https://auth.dalesackrider.com/authorize.\",\n    \"incomplete\": \"Pages project settings and custom-domain records were not read (no Cloudflare API access used).\"\n  },\n  \"_source\": \"catalog/shared-services/hosts/host-cloudflare-pages-dalesackrider-knowledge.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
     "01M7GWTG2S-G6RH": {
       "id": "01M7GWTG2S-G6RH",
       "uid": "01M7GWTG2S-G6RH",
@@ -70963,7 +74345,7 @@ window.DRAFT_BROWSER_DATA = {
       "category": "",
       "deliveryModel": "",
       "domain": "",
-      "description": "Managed static site hosting on Cloudflare Pages. Serves knowledge.beercanlabs.ai behind Cloudflare Access.",
+      "description": "Managed static site hosting on Cloudflare Pages. Serves knowledge.beercanlabs.ai (project beercanlabs-knowledge) behind Cloudflare Access. This host is not used for knowledge.dalesackrider.com, which has its own Pages project and factory sign-in.",
       "version": "",
       "catalogStatus": "incomplete",
       "lifecycleStatus": "preferred",
@@ -71010,7 +74392,7 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Deploy workflow read from BeerCanLabs/knowledge .github/workflows/deploy.yml (wrangler pages deploy, project beercanlabs-knowledge). HTTPS probe on 2026-11-15 returned server cloudflare and a 302 to the beercanlabs Cloudflare Access login.",
+        "verification": "BeerCanLabs/knowledge buildspec.yml deploys the root bundle to project beercanlabs-knowledge. HTTPS GET https://knowledge.beercanlabs.ai/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login.",
         "correction": "The knowledge site is on Cloudflare Pages, not GitHub Pages (the repository has no GitHub Pages site).",
         "incomplete": "Cloudflare Pages project settings, build config and custom-domain records were not read (no Cloudflare API access used)."
       },
@@ -71050,7 +74432,7 @@ window.DRAFT_BROWSER_DATA = {
       "hasRiskRef": false,
       "outboundRefs": [],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2S-G6RH\",\n  \"type\": \"host\",\n  \"name\": \"Cloudflare Pages Static Host (beercanlabs-knowledge)\",\n  \"description\": \"Managed static site hosting on Cloudflare Pages. Serves knowledge.beercanlabs.ai behind Cloudflare Access.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"host\",\n    \"cloudflare\",\n    \"cloudflare-pages\",\n    \"static-hosting\",\n    \"serverless\"\n  ],\n  \"serviceRole\": \"instance\",\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Deploy workflow read from BeerCanLabs/knowledge .github/workflows/deploy.yml (wrangler pages deploy, project beercanlabs-knowledge). HTTPS probe on 2026-11-15 returned server cloudflare and a 302 to the beercanlabs Cloudflare Access login.\",\n    \"correction\": \"The knowledge site is on Cloudflare Pages, not GitHub Pages (the repository has no GitHub Pages site).\",\n    \"incomplete\": \"Cloudflare Pages project settings, build config and custom-domain records were not read (no Cloudflare API access used).\"\n  },\n  \"_source\": \"catalog/shared-services/hosts/host-cloudflare-pages-knowledge.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2S-G6RH\",\n  \"type\": \"host\",\n  \"name\": \"Cloudflare Pages Static Host (beercanlabs-knowledge)\",\n  \"description\": \"Managed static site hosting on Cloudflare Pages. Serves knowledge.beercanlabs.ai (project beercanlabs-knowledge) behind Cloudflare Access. This host is not used for knowledge.dalesackrider.com, which has its own Pages project and factory sign-in.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"host\",\n    \"cloudflare\",\n    \"cloudflare-pages\",\n    \"static-hosting\",\n    \"serverless\"\n  ],\n  \"serviceRole\": \"instance\",\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"BeerCanLabs/knowledge buildspec.yml deploys the root bundle to project beercanlabs-knowledge. HTTPS GET https://knowledge.beercanlabs.ai/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login.\",\n    \"correction\": \"The knowledge site is on Cloudflare Pages, not GitHub Pages (the repository has no GitHub Pages site).\",\n    \"incomplete\": \"Cloudflare Pages project settings, build config and custom-domain records were not read (no Cloudflare API access used).\"\n  },\n  \"_source\": \"catalog/shared-services/hosts/host-cloudflare-pages-knowledge.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -71667,8 +75049,11 @@ window.DRAFT_BROWSER_DATA = {
     "01M7GWTG2T-M2Q0": {
       "id": "01M7GWTG2T-M2Q0",
       "uid": "01M7GWTG2T-M2Q0",
-      "name": "AWS Application Load Balancer - factory-prod",
-      "aliases": [],
+      "name": "ALB factory-prod (auth, api, factory)",
+      "aliases": [
+        "AWS Application Load Balancer - factory-prod",
+        "factory-prod ALB"
+      ],
       "type": "network_service",
       "typeLabel": "NetworkService / Paas",
       "filterType": "network_service",
@@ -71726,11 +75111,11 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).",
+        "verification": "Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).",
         "listeners": "HTTP 80 (default action 301 redirect to HTTPS 443, verified 2026-11-29) and HTTPS 443.",
         "routing": "Host rules on the HTTPS listener: prio 10 factory-dashboard.dalesackrider.com -> console; prio 12 factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com -> console; prio 20 garrison.dalesackrider.com -> garrison; prio 30 cc.dalesackrider.com -> closing-climb-prod; default and a dummy ECS-validation path -> control-plane (factory-prod-cp).",
-        "certificates": "ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com (certificate inventory last reviewed 2026-11-15, not re-read on 2026-11-29).",
-        "edge": "factory-dashboard, factory, auth, api, and garrison hostnames answered through Cloudflare (server: cloudflare) on 2026-11-29. Cloudflare DNS origin records were not read.",
+        "certificates": "ACM certificates attached to the HTTPS listener, re-read on 2026-12-04 \u2014 *.dalesackrider.com, submind-aws.dalesackrider.com, and agent-factory.beercanlabs.com (default).",
+        "edge": "factory-dashboard, factory, auth, api, garrison, and agent-factory.beercanlabs.com answered through Cloudflare (server: cloudflare) on 2026-12-04. Public DNS was not read from Route53 (this account has only the private zone factory.internal); origin records were not read from Cloudflare.",
         "provisioning": "Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage.",
         "incomplete": "Security group rules and WAF association were not reviewed."
       },
@@ -71780,6 +75165,26 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].exposedThrough[1]"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[2].exposedThrough[1]"
+        },
+        {
+          "source": "01M8ZY05PH-M0NW",
+          "path": "source"
+        },
+        {
+          "source": "01M8ZY05PH-7C3Q",
+          "path": "source"
+        },
+        {
+          "source": "01M8ZY05PH-GS69",
+          "path": "source"
+        },
+        {
           "source": "01M7QAES9Q-DEND",
           "path": "source"
         },
@@ -71792,13 +75197,43 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-M2Q0\",\n  \"type\": \"network_service\",\n  \"name\": \"AWS Application Load Balancer - factory-prod\",\n  \"description\": \"Internet-facing ALB that is the AWS origin behind the Cloudflare edge for Agent Factory and Closing Climb hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"alb\",\n    \"load-balancer\",\n    \"ingress\",\n    \"agent-factory\",\n    \"closing-climb\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Elastic Load Balancing Application Load Balancer\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"networkFunction\": \"Layer 7 host-based routing and TLS termination for the factory-prod ECS services.\",\n  \"protocols\": [\n    \"HTTPS\",\n    \"HTTP\"\n  ],\n  \"capabilities\": [\n    \"01KSWVZSZ5-M0FR\",\n    \"01KT0XNZEY-RVTG\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and re-verified on 2026-11-29 (America/Phoenix).\",\n    \"listeners\": \"HTTP 80 (default action 301 redirect to HTTPS 443, verified 2026-11-29) and HTTPS 443.\",\n    \"routing\": \"Host rules on the HTTPS listener: prio 10 factory-dashboard.dalesackrider.com -> console; prio 12 factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com -> console; prio 20 garrison.dalesackrider.com -> garrison; prio 30 cc.dalesackrider.com -> closing-climb-prod; default and a dummy ECS-validation path -> control-plane (factory-prod-cp).\",\n    \"certificates\": \"ACM certificates for *.dalesackrider.com, submind-aws.dalesackrider.com and agent-factory.beercanlabs.com (certificate inventory last reviewed 2026-11-15, not re-read on 2026-11-29).\",\n    \"edge\": \"factory-dashboard, factory, auth, api, and garrison hostnames answered through Cloudflare (server: cloudflare) on 2026-11-29. Cloudflare DNS origin records were not read.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage.\",\n    \"incomplete\": \"Security group rules and WAF association were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/network-services/network-service-aws-alb-factory-prod.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-M2Q0\",\n  \"type\": \"network_service\",\n  \"name\": \"ALB factory-prod (auth, api, factory)\",\n  \"aliases\": [\n    \"AWS Application Load Balancer - factory-prod\",\n    \"factory-prod ALB\"\n  ],\n  \"description\": \"Internet-facing ALB that is the AWS origin behind the Cloudflare edge for Agent Factory and Closing Climb hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"alb\",\n    \"load-balancer\",\n    \"ingress\",\n    \"agent-factory\",\n    \"closing-climb\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Elastic Load Balancing Application Load Balancer\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"networkFunction\": \"Layer 7 host-based routing and TLS termination for the factory-prod ECS services.\",\n  \"protocols\": [\n    \"HTTPS\",\n    \"HTTP\"\n  ],\n  \"capabilities\": [\n    \"01KSWVZSZ5-M0FR\",\n    \"01KT0XNZEY-RVTG\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"listeners\": [\n    {\n      \"name\": \"factory.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Browser console and UX heads. Host-header rule priority 12 forwards to the Web Console.\"\n    },\n    {\n      \"name\": \"auth.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Factory sign-in and OAuth 2.1 / OIDC front door. Host-header rule priority 12 forwards to the Web Console, which proxies login and OIDC to the Control Plane.\"\n    },\n    {\n      \"name\": \"api.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Public API and MCP neck (FACTORY_PUBLIC_BASE_URL). Host-header rule priority 12 forwards to the Web Console, which proxies /api/v1, /mcp, OAuth, and webhooks to the Control Plane.\"\n    },\n    {\n      \"name\": \"factory-dashboard.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Legacy console alias and current FACTORY_LOGIN_BASE_URL until agent-factory\"\n    },\n    {\n      \"name\": \"garrison.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Agent Garrison UI. Host-header rule priority 20 forwards to the garrison target group.\"\n    },\n    {\n      \"name\": \"cc.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Closing Climb. Host-header rule priority 30 forwards to the closing-climb-prod target group.\"\n    },\n    {\n      \"name\": \"default HTTPS\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Default action (and a dummy ECS-validation path at priority 99) forwards to the control-plane target group, including agent-factory.beercanlabs.com.\"\n    },\n    {\n      \"name\": \"HTTP to HTTPS redirect\",\n      \"protocol\": \"HTTP\",\n      \"port\": 80,\n      \"description\": \"Default action redirects to HTTPS 443.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).\",\n    \"listeners\": \"HTTP 80 (default action 301 redirect to HTTPS 443, verified 2026-11-29) and HTTPS 443.\",\n    \"routing\": \"Host rules on the HTTPS listener: prio 10 factory-dashboard.dalesackrider.com -> console; prio 12 factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com -> console; prio 20 garrison.dalesackrider.com -> garrison; prio 30 cc.dalesackrider.com -> closing-climb-prod; default and a dummy ECS-validation path -> control-plane (factory-prod-cp).\",\n    \"certificates\": \"ACM certificates attached to the HTTPS listener, re-read on 2026-12-04 \\u2014 *.dalesackrider.com, submind-aws.dalesackrider.com, and agent-factory.beercanlabs.com (default).\",\n    \"edge\": \"factory-dashboard, factory, auth, api, garrison, and agent-factory.beercanlabs.com answered through Cloudflare (server: cloudflare) on 2026-12-04. Public DNS was not read from Route53 (this account has only the private zone factory.internal); origin records were not read from Cloudflare.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage.\",\n    \"incomplete\": \"Security group rules and WAF association were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/network-services/network-service-aws-alb-factory-prod.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
+          "uid": "01M8ZY05PH-M0NW",
+          "name": "AWS ALB factory-prod \u2192 Web Console (api.dalesackrider.com)",
+          "label": "routes api.dalesackrider.com (API and MCP neck) to",
+          "technology": "HTTPS :443 \u2192 HTTP :3000",
+          "direction": "synchronous",
+          "targetUid": "01M7GWXKXW-VPCD",
+          "targetName": "Web Console (factory, auth, api)",
+          "capabilities": []
+        },
+        {
+          "uid": "01M8ZY05PH-7C3Q",
+          "name": "AWS ALB factory-prod \u2192 Web Console (auth.dalesackrider.com)",
+          "label": "routes auth.dalesackrider.com (login and OIDC) to",
+          "technology": "HTTPS :443 \u2192 HTTP :3000",
+          "direction": "synchronous",
+          "targetUid": "01M7GWXKXW-VPCD",
+          "targetName": "Web Console (factory, auth, api)",
+          "capabilities": []
+        },
+        {
+          "uid": "01M8ZY05PH-GS69",
+          "name": "AWS ALB factory-prod \u2192 Web Console (factory.dalesackrider.com)",
+          "label": "routes factory.dalesackrider.com to",
+          "technology": "HTTPS :443 \u2192 HTTP :3000",
+          "direction": "synchronous",
+          "targetUid": "01M7GWXKXW-VPCD",
+          "targetName": "Web Console (factory, auth, api)",
+          "capabilities": []
+        },
+        {
           "uid": "01M7QAES9Q-DEND",
-          "name": "AWS ALB factory-prod \u2192 Agent Garrison",
-          "label": "routes ingress to",
+          "name": "AWS ALB factory-prod \u2192 Agent Garrison (garrison.dalesackrider.com)",
+          "label": "routes garrison.dalesackrider.com to",
           "technology": "HTTPS :443 \u2192 HTTP :3000",
           "direction": "synchronous",
           "targetUid": "01M7GWXKXW-Z0Z4",
@@ -71807,18 +75242,18 @@ window.DRAFT_BROWSER_DATA = {
         },
         {
           "uid": "01M7KQAQCD-3CBS",
-          "name": "AWS ALB factory-prod \u2192 Web Console",
+          "name": "AWS ALB factory-prod \u2192 Web Console (factory-dashboard.dalesackrider.com, legacy alias)",
           "label": "routes ingress to",
           "technology": "HTTPS :443 \u2192 HTTP :3000",
           "direction": "synchronous",
           "targetUid": "01M7GWXKXW-VPCD",
-          "targetName": "Web Console",
+          "targetName": "Web Console (factory, auth, api)",
           "capabilities": []
         },
         {
           "uid": "01M7KQAQCD-9JK7",
-          "name": "AWS ALB factory-prod \u2192 Control Plane",
-          "label": "routes ingress to",
+          "name": "AWS ALB factory-prod \u2192 Control Plane (default host, including agent-factory.beercanlabs.com)",
+          "label": "routes the default host to",
           "technology": "HTTPS :443 \u2192 HTTP :8088 (health :8089)",
           "direction": "synchronous",
           "targetUid": "01M7GWXKXW-EJWB",
@@ -72055,6 +75490,14 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-01CD",
           "path": "runtimeSpec.dependencies[0].ref"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].exposedThrough[0]"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[2].exposedThrough[0]"
         },
         {
           "source": "01M7QAES9Q-RHA3",
@@ -72729,6 +76172,119 @@ window.DRAFT_BROWSER_DATA = {
         }
       ]
     },
+    "01M8ZY05PM-S5FQ": {
+      "id": "01M8ZY05PM-S5FQ",
+      "uid": "01M8ZY05PM-S5FQ",
+      "name": "AWS CodeBuild - platform CI and deploy fallback",
+      "aliases": [],
+      "type": "runtime_service",
+      "typeLabel": "RuntimeService / Paas",
+      "filterType": "runtime_service",
+      "category": "",
+      "deliveryModel": "paas",
+      "domain": "",
+      "description": "CodeBuild projects used as CI and deploy fallback when GitHub Actions minutes are not used: submind-aws-ci, submind-aws-deploy-fallback, knowledge-ci, and agentic-sdlc-ci. These are separate from the factory-agent-builder, factory-skills-builder, and factory-skill-checker admission projects.",
+      "version": "",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {},
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "Amazon Web Services",
+      "productName": "AWS CodeBuild",
+      "productVersion": "managed",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "aws-managed",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "iam",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "diamond",
+      "color": "#1f8a5b",
+      "source": "catalog/shared-services/runtime-services/runtime-service-aws-codebuild-platform-ci.yaml",
+      "tags": [
+        "aws",
+        "codebuild",
+        "ci",
+        "agent-factory"
+      ],
+      "ardCategory": "",
+      "internalComponents": [
+        {
+          "ref": "01M7KQAQCD-ZS7E",
+          "role": "function",
+          "configuration": "",
+          "notes": ""
+        }
+      ],
+      "notes": {
+        "verification": "aws codebuild list-projects on 2026-12-04 (America/Phoenix) in account ending 2296 (us-east-1) returned knowledge-ci, submind-aws-ci, submind-aws-deploy-fallback, and agentic-sdlc-ci, in addition to the admission builders. knowledge-ci is defined by BeerCanLabs/knowledge buildspec.yml (validates and, on main, deploys both knowledge sites). submind-aws-ci and submind-aws-deploy-fallback are documented in BeerCanLabs/submind-aws docs/CODEBUILD_CI.md and docs/CODEBUILD_FALLBACK.md.",
+        "incomplete": "Per-project IAM policies, VPC attachment, and build timeout/concurrency limits were not reviewed."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [],
+      "ownedListeners": [],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7KQAQCD-ZS7E",
+          "path": "primaryTechnologyComponent"
+        }
+      ],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M8ZY05PM-S5FQ\",\n  \"type\": \"runtime_service\",\n  \"name\": \"AWS CodeBuild - platform CI and deploy fallback\",\n  \"description\": \"CodeBuild projects used as CI and deploy fallback when GitHub Actions minutes are not used: submind-aws-ci, submind-aws-deploy-fallback, knowledge-ci, and agentic-sdlc-ci. These are separate from the factory-agent-builder, factory-skills-builder, and factory-skill-checker admission projects.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"codebuild\",\n    \"ci\",\n    \"agent-factory\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"AWS CodeBuild\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"primaryTechnologyComponent\": \"01M7KQAQCD-ZS7E\",\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"aws codebuild list-projects on 2026-12-04 (America/Phoenix) in account ending 2296 (us-east-1) returned knowledge-ci, submind-aws-ci, submind-aws-deploy-fallback, and agentic-sdlc-ci, in addition to the admission builders. knowledge-ci is defined by BeerCanLabs/knowledge buildspec.yml (validates and, on main, deploys both knowledge sites). submind-aws-ci and submind-aws-deploy-fallback are documented in BeerCanLabs/submind-aws docs/CODEBUILD_CI.md and docs/CODEBUILD_FALLBACK.md.\",\n    \"incomplete\": \"Per-project IAM policies, VPC attachment, and build timeout/concurrency limits were not reviewed.\"\n  },\n  \"_source\": \"catalog/shared-services/runtime-services/runtime-service-aws-codebuild-platform-ci.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": []
+    },
     "01M7GWTG2S-AC3R": {
       "id": "01M7GWTG2S-AC3R",
       "uid": "01M7GWTG2S-AC3R",
@@ -73077,7 +76633,7 @@ window.DRAFT_BROWSER_DATA = {
         },
         {
           "uid": "K3K6BX46KE-5MV9",
-          "name": "Web Console \u2192 AWS ECS Fargate Runtime - factory-prod",
+          "name": "Web Console (factory, auth, api) \u2192 AWS ECS Fargate Runtime - factory-prod",
           "label": "runs on",
           "technology": "",
           "direction": "",
@@ -73085,7 +76641,7 @@ window.DRAFT_BROWSER_DATA = {
           "targetName": "AWS ECS Fargate Runtime - factory-prod",
           "capabilities": [],
           "sourceUid": "01M7GWXKXW-VPCD",
-          "sourceName": "Web Console"
+          "sourceName": "Web Console (factory, auth, api)"
         },
         {
           "uid": "37Y75386HP-XZ13",
@@ -73799,8 +77355,8 @@ window.DRAFT_BROWSER_DATA = {
       "ardCategory": "",
       "internalComponents": [],
       "notes": {
-        "verification": "HTTPS probes on 2026-11-15: agent-factory.beercanlabs.com, garrison.dalesackrider.com and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access team login; submind-aws.dalesackrider.com returns 401 from Cloudflare. Re-probed 2026-11-29: garrison.dalesackrider.com still 302s to the beercanlabs Access team login; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com 302 to the factory /login path instead (factory-enforced login, consistent with the documented Access bypass on the dashboard host). agent-factory.beercanlabs.com and knowledge.beercanlabs.ai were not re-probed on 2026-11-29.",
-        "definition": "Access applications (factory front door, signature-verified webhooks bypass, API-key bypass) are defined in BeerCanLabs/agent-factory landing-zones/aws/cloudflare.tf. closing-climb-web validates Cloudflare Access OIDC tokens.",
+        "verification": "HTTPS GET probes on 2026-12-04 (America/Phoenix): garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai returned 302 to the beercanlabs Cloudflare Access team login. factory.dalesackrider.com, auth.dalesackrider.com, api.dalesackrider.com, and factory-dashboard.dalesackrider.com returned 302 to the factory /login path instead. knowledge.dalesackrider.com returned 302 to https://auth.dalesackrider.com/authorize and is not behind Cloudflare Access.",
+        "definition": "Access applications (including the remaining Access-gated hosts and signature-verified webhook or API-key bypasses) are defined in BeerCanLabs/agent-factory landing-zones/aws/cloudflare.tf. closing-climb-web validates Cloudflare Access OIDC tokens.",
         "incomplete": "Access policies, identity providers and service tokens were not read (no Cloudflare API access used)."
       },
       "requirements": [],
@@ -73853,7 +77409,7 @@ window.DRAFT_BROWSER_DATA = {
           "path": "source"
         }
       ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-VA2G\",\n  \"type\": \"runtime_service\",\n  \"name\": \"Cloudflare Access - BeerCanLabs Front Door\",\n  \"description\": \"Cloudflare Zero Trust Access in front of Agent Factory and BeerCanLabs web hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"cloudflare\",\n    \"zero-trust\",\n    \"access\",\n    \"front-door\",\n    \"agent-factory\"\n  ],\n  \"deliveryModel\": \"saas\",\n  \"vendor\": \"Cloudflare\",\n  \"productName\": \"Cloudflare Zero Trust Access\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"vendor-managed\",\n  \"authenticationModel\": \"oauth\",\n  \"capabilities\": [\n    \"01KQQ4Q026-MHJM\",\n    \"01KQQ4Q026-4JR6\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"HTTPS probes on 2026-11-15: agent-factory.beercanlabs.com, garrison.dalesackrider.com and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access team login; submind-aws.dalesackrider.com returns 401 from Cloudflare. Re-probed 2026-11-29: garrison.dalesackrider.com still 302s to the beercanlabs Access team login; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com 302 to the factory /login path instead (factory-enforced login, consistent with the documented Access bypass on the dashboard host). agent-factory.beercanlabs.com and knowledge.beercanlabs.ai were not re-probed on 2026-11-29.\",\n    \"definition\": \"Access applications (factory front door, signature-verified webhooks bypass, API-key bypass) are defined in BeerCanLabs/agent-factory landing-zones/aws/cloudflare.tf. closing-climb-web validates Cloudflare Access OIDC tokens.\",\n    \"incomplete\": \"Access policies, identity providers and service tokens were not read (no Cloudflare API access used).\"\n  },\n  \"_source\": \"catalog/shared-services/runtime-services/runtime-service-cloudflare-access.yaml\"\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-VA2G\",\n  \"type\": \"runtime_service\",\n  \"name\": \"Cloudflare Access - BeerCanLabs Front Door\",\n  \"description\": \"Cloudflare Zero Trust Access in front of Agent Factory and BeerCanLabs web hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"cloudflare\",\n    \"zero-trust\",\n    \"access\",\n    \"front-door\",\n    \"agent-factory\"\n  ],\n  \"deliveryModel\": \"saas\",\n  \"vendor\": \"Cloudflare\",\n  \"productName\": \"Cloudflare Zero Trust Access\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"vendor-managed\",\n  \"authenticationModel\": \"oauth\",\n  \"capabilities\": [\n    \"01KQQ4Q026-MHJM\",\n    \"01KQQ4Q026-4JR6\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"notes\": {\n    \"verification\": \"HTTPS GET probes on 2026-12-04 (America/Phoenix): garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai returned 302 to the beercanlabs Cloudflare Access team login. factory.dalesackrider.com, auth.dalesackrider.com, api.dalesackrider.com, and factory-dashboard.dalesackrider.com returned 302 to the factory /login path instead. knowledge.dalesackrider.com returned 302 to https://auth.dalesackrider.com/authorize and is not behind Cloudflare Access.\",\n    \"definition\": \"Access applications (including the remaining Access-gated hosts and signature-verified webhook or API-key bypasses) are defined in BeerCanLabs/agent-factory landing-zones/aws/cloudflare.tf. closing-climb-web validates Cloudflare Access OIDC tokens.\",\n    \"incomplete\": \"Access policies, identity providers and service tokens were not read (no Cloudflare API access used).\"\n  },\n  \"_source\": \"catalog/shared-services/runtime-services/runtime-service-cloudflare-access.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [
         {
@@ -73974,6 +77530,10 @@ window.DRAFT_BROWSER_DATA = {
       "referencedBy": [
         {
           "source": "01M7KQAQCD-WD0R",
+          "path": "primaryTechnologyComponent"
+        },
+        {
+          "source": "01M8ZY05PM-S5FQ",
           "path": "primaryTechnologyComponent"
         }
       ],
@@ -76069,7 +79629,7 @@ window.DRAFT_BROWSER_DATA = {
     "K3K6BX46KE-5MV9": {
       "id": "K3K6BX46KE-5MV9",
       "uid": "K3K6BX46KE-5MV9",
-      "name": "Web Console \u2192 AWS ECS Fargate Runtime - factory-prod",
+      "name": "Web Console (factory, auth, api) \u2192 AWS ECS Fargate Runtime - factory-prod",
       "aliases": [],
       "type": "relationship",
       "typeLabel": "Relationship",
@@ -76160,7 +79720,7 @@ window.DRAFT_BROWSER_DATA = {
         }
       ],
       "referencedBy": [],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"K3K6BX46KE-5MV9\",\n  \"type\": \"relationship\",\n  \"name\": \"Web Console \\u2192 AWS ECS Fargate Runtime - factory-prod\",\n  \"source\": \"01M7GWXKXW-VPCD\",\n  \"target\": \"01M7GWTG2S-AC3R\",\n  \"label\": \"runs on\",\n  \"notes\": \"Derived from runsOn field\",\n  \"catalogStatus\": \"complete\",\n  \"_source\": \"derived from catalog/engineering/product-components/product-component-factory-console.yaml [runsOn]\",\n  \"_derived\": true\n}",
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"K3K6BX46KE-5MV9\",\n  \"type\": \"relationship\",\n  \"name\": \"Web Console (factory, auth, api) \\u2192 AWS ECS Fargate Runtime - factory-prod\",\n  \"source\": \"01M7GWXKXW-VPCD\",\n  \"target\": \"01M7GWTG2S-AC3R\",\n  \"label\": \"runs on\",\n  \"notes\": \"Derived from runsOn field\",\n  \"catalogStatus\": \"complete\",\n  \"_source\": \"derived from catalog/engineering/product-components/product-component-factory-console.yaml [runsOn]\",\n  \"_derived\": true\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
@@ -77874,6 +81434,7 @@ window.DRAFT_BROWSER_DATA = {
     "requirement_group",
     "runtime_service",
     "software_deployment_pattern",
+    "system",
     "technology_component",
     "vocabulary"
   ],
@@ -78512,11 +82073,25 @@ window.DRAFT_BROWSER_DATA = {
         "description": "Managed serverless container host for the factory-prod ECS cluster. AWS owns the OS and the compute fabric."
       },
       {
+        "uid": "01M8ZY05PK-Q6H6",
+        "name": "AWS Lightsail VM (buzz-relay)",
+        "type": "host",
+        "catalogStatus": "incomplete",
+        "description": "Ubuntu Lightsail instance buzz-relay in us-east-1 that hosts the self-hosted Buzz relay at buzz.dalesackrider.com."
+      },
+      {
         "uid": "01M7GWTG2S-G6RH",
         "name": "Cloudflare Pages Static Host (beercanlabs-knowledge)",
         "type": "host",
         "catalogStatus": "incomplete",
-        "description": "Managed static site hosting on Cloudflare Pages. Serves knowledge.beercanlabs.ai behind Cloudflare Access."
+        "description": "Managed static site hosting on Cloudflare Pages. Serves knowledge.beercanlabs.ai (project beercanlabs-knowledge) behind Cloudflare Access. This host is not used for knowledge.dalesackrider.com, which has its own Pages project and factory sign-in."
+      },
+      {
+        "uid": "01M8ZY05PK-XZMA",
+        "name": "Cloudflare Pages Static Host (dalesackrider-knowledge)",
+        "type": "host",
+        "catalogStatus": "incomplete",
+        "description": "Managed static site hosting on Cloudflare Pages for knowledge.dalesackrider.com (project dalesackrider-knowledge). Sign-in is the factory front door at auth.dalesackrider.com, not Cloudflare Access."
       },
       {
         "uid": "01M7GVD4FN-YGN9",
@@ -78554,8 +82129,50 @@ window.DRAFT_BROWSER_DATA = {
         "description": "S3 HTTPS API for the exports/ prefix of agent-factory-data-exports-prod-924cfefd. The Accountant IAM role is granted read on this prefix; AWS Data Exports is granted PutObject (landing-zones/aws/iam.tf and storage.tf)."
       },
       {
+        "uid": "01M8ZY05PG-8EA7",
+        "name": "Headless Neck REST /api/v1",
+        "type": "listener",
+        "catalogStatus": "incomplete",
+        "description": "Control Plane fleet, agent, run, skill, budget, and topology API. Public clients reach this neck at api.dalesackrider.com; the Web Console proxies /api/v1/* to control-plane.factory.internal:8088. FACTORY_PUBLIC_BASE_URL on the running task is https://api.dalesackrider.com."
+      },
+      {
+        "uid": "01M8ZY05PG-ZB4N",
+        "name": "Principal and cartridge MCP",
+        "type": "listener",
+        "catalogStatus": "incomplete",
+        "description": "Streamable HTTP Model Context Protocol surface for operators and IDEs (/mcp) and active agent runs (/mcp/run). Public address is the api.dalesackrider.com neck, proxied by the Web Console."
+      },
+      {
+        "uid": "01M8ZY05PG-VS64",
+        "name": "auth.dalesackrider.com login and OIDC",
+        "type": "listener",
+        "catalogStatus": "incomplete",
+        "description": "Factory sign-in and OAuth 2.1 / OIDC authorization server, presented on auth.dalesackrider.com (login, /authorize, /token, /jwks, and discovery). The ALB sends that host to the Web Console, which proxies these paths to the Control Plane. factory.dalesackrider.com and auth.dalesackrider.com are the allowed login origins. factory-dashboard.dalesackrider.com remains FACTORY_LOGIN_BASE_URL until agent-factory #669."
+      },
+      {
+        "uid": "01M8ZY05PF-Y3MR",
+        "name": "buzz.dalesackrider.com relay",
+        "type": "listener",
+        "catalogStatus": "incomplete",
+        "description": "Self-hosted Buzz group-chat relay WebSocket at wss://buzz.dalesackrider.com, reached by Gatekeeper Ingress."
+      },
+      {
+        "uid": "01M8ZY05PG-PPFZ",
+        "name": "factory, auth, api, and legacy factory-dashboard front door",
+        "type": "listener",
+        "catalogStatus": "incomplete",
+        "description": "Public Web Console shell the factory-prod ALB forwards to for factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), api.dalesackrider.com (API and MCP neck, proxied to the Control Plane), and the legacy alias factory-dashboard.dalesackrider.com. The console listens on :3000 and proxies /api/v1, /login, OAuth, and /mcp to the Control Plane, and /garrison to Agent Garrison."
+      },
+      {
+        "uid": "01M8ZY05PG-7GYJ",
+        "name": "garrison.dalesackrider.com web UI",
+        "type": "listener",
+        "catalogStatus": "incomplete",
+        "description": "Agent Garrison 3D UI on :3000. The factory-prod ALB host rule priority 20 sends garrison.dalesackrider.com here. The Web Console also proxies /garrison to garrison.factory.internal:3000."
+      },
+      {
         "uid": "01M7GWTG2T-M2Q0",
-        "name": "AWS Application Load Balancer - factory-prod",
+        "name": "ALB factory-prod (auth, api, factory)",
         "type": "network_service",
         "catalogStatus": "incomplete",
         "description": "Internet-facing ALB that is the AWS origin behind the Cloudflare edge for Agent Factory and Closing Climb hostnames."
@@ -78600,7 +82217,7 @@ window.DRAFT_BROWSER_DATA = {
         "name": "Auth & Token Authority",
         "type": "product_component",
         "catalogStatus": "incomplete",
-        "description": "Cryptographic identity and token package (@beercanlabs/factory-auth): verifies Cloudflare Access RS256 assertions against team certs/AUD, mints and validates scoped fk_ API keys, OAuth 2.1 fk_at_/fk_rt_ tokens, and short-lived HS256 FACTORY_RUN_TOKEN cartridge run tokens."
+        "description": "Cryptographic identity and token package (@beercanlabs/factory-auth): presents the factory sign-in and OAuth 2.1 / OIDC authorization server on auth.dalesackrider.com (proxied through the Web Console), still verifies Cloudflare Access RS256 assertions where Access remains in front (garrison.dalesackrider.com and agent-factory.beercanlabs.com), and mints scoped fk_ API keys, OAuth 2.1 tokens, and short-lived FACTORY_RUN_TOKEN cartridge run tokens."
       },
       {
         "uid": "01M7QCY010-ZX4T",
@@ -78716,7 +82333,7 @@ window.DRAFT_BROWSER_DATA = {
       },
       {
         "uid": "01M7GWXKXW-VPCD",
-        "name": "Web Console",
+        "name": "Web Console (factory, auth, api)",
         "type": "product_component",
         "catalogStatus": "incomplete",
         "description": "First-party factory web shell (@beercanlabs/factory-console 0.2.0) on :3000. It serves the operations Console, proxies /garrison to Agent Garrison, and transparently proxies /api/v1, /login, OAuth 2.1 Authorization Server endpoints, and MCP surfaces to the Control Plane, forwarding the browser Host as x-forwarded-host so sign-in can finish on the host it started on."
@@ -78753,7 +82370,7 @@ window.DRAFT_BROWSER_DATA = {
         "name": "BeerCanLabs Knowledge Base",
         "type": "product_registration",
         "catalogStatus": "incomplete",
-        "description": "BeerCanLabs company knowledge base in Open Knowledge Format, served at knowledge.beercanlabs.ai."
+        "description": "BeerCanLabs company knowledge base in Open Knowledge Format, served at knowledge.beercanlabs.ai. It holds generic BeerCanLabs concepts only. Deployment-specific knowledge (named agents, hosts, and personal setup) lives at knowledge.dalesackrider.com (see product registration dalesackrider.com Knowledge Base)."
       },
       {
         "uid": "01M1N137Q4-BNT8",
@@ -78773,6 +82390,13 @@ window.DRAFT_BROWSER_DATA = {
         "name": "Switch AI Gateway Product Registration",
         "type": "product_registration",
         "catalogStatus": "complete"
+      },
+      {
+        "uid": "01M8ZY05PH-BS0Q",
+        "name": "dalesackrider.com Knowledge Base",
+        "type": "product_registration",
+        "catalogStatus": "incomplete",
+        "description": "Deployment-specific knowledge base for Dale Sackrider's Agent Factory landing zone (named agents, hosts, and personal setup), served at knowledge.dalesackrider.com. This is not BeerCanLabs company knowledge; that lives at knowledge.beercanlabs.ai."
       },
       {
         "uid": "01KTWYEE98-D3QV",
@@ -78853,34 +82477,67 @@ window.DRAFT_BROWSER_DATA = {
       },
       {
         "uid": "01M7QAES9Q-DEND",
-        "name": "AWS ALB factory-prod \u2192 Agent Garrison",
+        "name": "AWS ALB factory-prod \u2192 Agent Garrison (garrison.dalesackrider.com)",
         "type": "relationship",
         "catalogStatus": "complete",
         "source": "01M7GWTG2T-M2Q0",
         "target": "01M7GWXKXW-Z0Z4",
-        "label": "routes ingress to",
+        "label": "routes garrison.dalesackrider.com to",
         "technology": "HTTPS :443 \u2192 HTTP :3000",
         "direction": "synchronous"
       },
       {
         "uid": "01M7KQAQCD-9JK7",
-        "name": "AWS ALB factory-prod \u2192 Control Plane",
+        "name": "AWS ALB factory-prod \u2192 Control Plane (default host, including agent-factory.beercanlabs.com)",
         "type": "relationship",
         "catalogStatus": "complete",
         "source": "01M7GWTG2T-M2Q0",
         "target": "01M7GWXKXW-EJWB",
-        "label": "routes ingress to",
+        "label": "routes the default host to",
         "technology": "HTTPS :443 \u2192 HTTP :8088 (health :8089)",
         "direction": "synchronous"
       },
       {
+        "uid": "01M8ZY05PH-M0NW",
+        "name": "AWS ALB factory-prod \u2192 Web Console (api.dalesackrider.com)",
+        "type": "relationship",
+        "catalogStatus": "complete",
+        "source": "01M7GWTG2T-M2Q0",
+        "target": "01M7GWXKXW-VPCD",
+        "label": "routes api.dalesackrider.com (API and MCP neck) to",
+        "technology": "HTTPS :443 \u2192 HTTP :3000",
+        "direction": "synchronous"
+      },
+      {
+        "uid": "01M8ZY05PH-7C3Q",
+        "name": "AWS ALB factory-prod \u2192 Web Console (auth.dalesackrider.com)",
+        "type": "relationship",
+        "catalogStatus": "complete",
+        "source": "01M7GWTG2T-M2Q0",
+        "target": "01M7GWXKXW-VPCD",
+        "label": "routes auth.dalesackrider.com (login and OIDC) to",
+        "technology": "HTTPS :443 \u2192 HTTP :3000",
+        "direction": "synchronous"
+      },
+      {
         "uid": "01M7KQAQCD-3CBS",
-        "name": "AWS ALB factory-prod \u2192 Web Console",
+        "name": "AWS ALB factory-prod \u2192 Web Console (factory-dashboard.dalesackrider.com, legacy alias)",
         "type": "relationship",
         "catalogStatus": "complete",
         "source": "01M7GWTG2T-M2Q0",
         "target": "01M7GWXKXW-VPCD",
         "label": "routes ingress to",
+        "technology": "HTTPS :443 \u2192 HTTP :3000",
+        "direction": "synchronous"
+      },
+      {
+        "uid": "01M8ZY05PH-GS69",
+        "name": "AWS ALB factory-prod \u2192 Web Console (factory.dalesackrider.com)",
+        "type": "relationship",
+        "catalogStatus": "complete",
+        "source": "01M7GWTG2T-M2Q0",
+        "target": "01M7GWXKXW-VPCD",
+        "label": "routes factory.dalesackrider.com to",
         "technology": "HTTPS :443 \u2192 HTTP :3000",
         "direction": "synchronous"
       },
@@ -79365,6 +83022,17 @@ window.DRAFT_BROWSER_DATA = {
         "label": "runs on"
       },
       {
+        "uid": "01M8ZY05PJ-Y0RP",
+        "name": "Gatekeeper Ingress \u2192 Buzz group-chat relay",
+        "type": "relationship",
+        "catalogStatus": "complete",
+        "source": "01M7GWXKXW-7W49",
+        "target": "01M8ZY05PK-YSRA",
+        "label": "connects to",
+        "technology": "WebSocket over TLS (wss://buzz.dalesackrider.com)",
+        "direction": "event"
+      },
+      {
         "uid": "01M7KQAQCD-1AM0",
         "name": "Gatekeeper Ingress \u2192 Control Plane",
         "type": "relationship",
@@ -79670,7 +83338,7 @@ window.DRAFT_BROWSER_DATA = {
       },
       {
         "uid": "K3K6BX46KE-5MV9",
-        "name": "Web Console \u2192 AWS ECS Fargate Runtime - factory-prod",
+        "name": "Web Console (factory, auth, api) \u2192 AWS ECS Fargate Runtime - factory-prod",
         "type": "relationship",
         "catalogStatus": "complete",
         "source": "01M7GWXKXW-VPCD",
@@ -79878,6 +83546,13 @@ window.DRAFT_BROWSER_DATA = {
         "description": "Managed CodeBuild projects (factory-agent-builder, factory-skills-builder, and factory-skill-checker) that verify, compose, and push Agent Factory cartridge and skill images to Amazon ECR."
       },
       {
+        "uid": "01M8ZY05PM-S5FQ",
+        "name": "AWS CodeBuild - platform CI and deploy fallback",
+        "type": "runtime_service",
+        "catalogStatus": "incomplete",
+        "description": "CodeBuild projects used as CI and deploy fallback when GitHub Actions minutes are not used: submind-aws-ci, submind-aws-deploy-fallback, knowledge-ci, and agentic-sdlc-ci. These are separate from the factory-agent-builder, factory-skills-builder, and factory-skill-checker admission projects."
+      },
+      {
         "uid": "01M7GWTG2S-AC3R",
         "name": "AWS ECS Fargate Runtime - factory-prod",
         "type": "runtime_service",
@@ -79967,6 +83642,13 @@ window.DRAFT_BROWSER_DATA = {
         "type": "software_deployment_pattern",
         "catalogStatus": "incomplete",
         "description": "Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe)."
+      },
+      {
+        "uid": "01M8ZY05PK-YSRA",
+        "name": "Buzz group-chat relay (buzz.dalesackrider.com)",
+        "type": "system",
+        "catalogStatus": "incomplete",
+        "description": "Self-hosted Buzz Tier 2 group-chat relay for the factory, reached at wss://buzz.dalesackrider.com. It runs on the AWS Lightsail instance buzz-relay (Ubuntu, us-east-1), not on factory-prod ECS."
       },
       {
         "uid": "01M7KQAQCD-ZS7E",
@@ -81303,13 +84985,40 @@ window.DRAFT_BROWSER_DATA = {
       "name": "Accountant (Budget) \u2192 AWS Cost and Usage Data Exports"
     },
     {
+      "id": "01M8ZY05PH-M0NW",
+      "source": "01M7GWTG2T-M2Q0",
+      "target": "01M7GWXKXW-VPCD",
+      "label": "routes api.dalesackrider.com (API and MCP neck) to",
+      "technology": "HTTPS :443 \u2192 HTTP :3000",
+      "direction": "synchronous",
+      "name": "AWS ALB factory-prod \u2192 Web Console (api.dalesackrider.com)"
+    },
+    {
+      "id": "01M8ZY05PH-7C3Q",
+      "source": "01M7GWTG2T-M2Q0",
+      "target": "01M7GWXKXW-VPCD",
+      "label": "routes auth.dalesackrider.com (login and OIDC) to",
+      "technology": "HTTPS :443 \u2192 HTTP :3000",
+      "direction": "synchronous",
+      "name": "AWS ALB factory-prod \u2192 Web Console (auth.dalesackrider.com)"
+    },
+    {
+      "id": "01M8ZY05PH-GS69",
+      "source": "01M7GWTG2T-M2Q0",
+      "target": "01M7GWXKXW-VPCD",
+      "label": "routes factory.dalesackrider.com to",
+      "technology": "HTTPS :443 \u2192 HTTP :3000",
+      "direction": "synchronous",
+      "name": "AWS ALB factory-prod \u2192 Web Console (factory.dalesackrider.com)"
+    },
+    {
       "id": "01M7QAES9Q-DEND",
       "source": "01M7GWTG2T-M2Q0",
       "target": "01M7GWXKXW-Z0Z4",
-      "label": "routes ingress to",
+      "label": "routes garrison.dalesackrider.com to",
       "technology": "HTTPS :443 \u2192 HTTP :3000",
       "direction": "synchronous",
-      "name": "AWS ALB factory-prod \u2192 Agent Garrison"
+      "name": "AWS ALB factory-prod \u2192 Agent Garrison (garrison.dalesackrider.com)"
     },
     {
       "id": "01M7QD4DVC-GYVQ",
@@ -81327,16 +85036,16 @@ window.DRAFT_BROWSER_DATA = {
       "label": "routes ingress to",
       "technology": "HTTPS :443 \u2192 HTTP :3000",
       "direction": "synchronous",
-      "name": "AWS ALB factory-prod \u2192 Web Console"
+      "name": "AWS ALB factory-prod \u2192 Web Console (factory-dashboard.dalesackrider.com, legacy alias)"
     },
     {
       "id": "01M7KQAQCD-9JK7",
       "source": "01M7GWTG2T-M2Q0",
       "target": "01M7GWXKXW-EJWB",
-      "label": "routes ingress to",
+      "label": "routes the default host to",
       "technology": "HTTPS :443 \u2192 HTTP :8088 (health :8089)",
       "direction": "synchronous",
-      "name": "AWS ALB factory-prod \u2192 Control Plane"
+      "name": "AWS ALB factory-prod \u2192 Control Plane (default host, including agent-factory.beercanlabs.com)"
     },
     {
       "id": "01M7KQAQCD-GQNC",
@@ -81535,6 +85244,15 @@ window.DRAFT_BROWSER_DATA = {
       "technology": "HTTP (:8088)",
       "direction": "synchronous",
       "name": "Gatekeeper Egress \u2192 Control Plane"
+    },
+    {
+      "id": "01M8ZY05PJ-Y0RP",
+      "source": "01M7GWXKXW-7W49",
+      "target": "01M8ZY05PK-YSRA",
+      "label": "connects to",
+      "technology": "WebSocket over TLS (wss://buzz.dalesackrider.com)",
+      "direction": "event",
+      "name": "Gatekeeper Ingress \u2192 Buzz group-chat relay"
     },
     {
       "id": "01M7KQAQCD-PND8",
@@ -81849,7 +85567,7 @@ window.DRAFT_BROWSER_DATA = {
       "label": "runs on",
       "technology": "",
       "direction": "",
-      "name": "Web Console \u2192 AWS ECS Fargate Runtime - factory-prod"
+      "name": "Web Console (factory, auth, api) \u2192 AWS ECS Fargate Runtime - factory-prod"
     },
     {
       "id": "37Y75386HP-XZ13",

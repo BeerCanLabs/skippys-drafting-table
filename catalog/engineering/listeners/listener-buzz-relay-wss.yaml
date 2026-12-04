@@ -1,0 +1,13 @@
+schemaVersion: '1.0'
+uid: 01M8ZY05PF-Y3MR
+type: listener
+name: buzz.dalesackrider.com relay
+owner:
+  kind: external_system
+  ref: 01M8ZY05PK-YSRA
+protocol: WebSocket
+port: 443
+endpoint: /
+authenticationModel: other
+catalogStatus: incomplete
+description: Self-hosted Buzz group-chat relay WebSocket at wss://buzz.dalesackrider.com, reached by Gatekeeper Ingress.

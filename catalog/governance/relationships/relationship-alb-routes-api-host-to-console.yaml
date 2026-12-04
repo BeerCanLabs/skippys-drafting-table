@@ -1,0 +1,19 @@
+schemaVersion: '1.0'
+uid: 01M8ZY05PH-M0NW
+type: relationship
+name: AWS ALB factory-prod → Web Console (api.dalesackrider.com)
+source: 01M7GWTG2T-M2Q0
+target: 01M7GWXKXW-VPCD
+targetInterface: Factory web shell
+targetListener: 01M8ZY05PG-PPFZ
+label: routes api.dalesackrider.com (API and MCP neck) to
+technology: HTTPS :443 → HTTP :3000
+direction: synchronous
+catalogStatus: complete
+tags:
+- agent-factory
+- console
+- ingress
+- front-door
+- headless-neck
+notes: ALB HTTPS host-header rule priority 12. api.dalesackrider.com is the public headless neck (FACTORY_PUBLIC_BASE_URL). The console proxies /api/v1/*, /mcp, OAuth, and webhooks to the Control Plane. HTTPS GET /.well-known/oauth-protected-resource returned 200 on 2026-12-04 (America/Phoenix).

@@ -1,0 +1,15 @@
+schemaVersion: '1.0'
+uid: 01M8ZY05PG-7GYJ
+type: listener
+name: garrison.dalesackrider.com web UI
+owner:
+  kind: product_component
+  ref: 01M7GWXKXW-Z0Z4
+protocol: HTTP
+port: 3000
+endpoint: /
+authenticationModel: oauth
+catalogStatus: incomplete
+description: Agent Garrison 3D UI on :3000. The factory-prod ALB host rule priority 20 sends garrison.dalesackrider.com here. The Web Console also proxies /garrison to garrison.factory.internal:3000.
+notes:
+  verification: HTTPS GET https://garrison.dalesackrider.com/ on 2026-12-04 (America/Phoenix) returned 302 to the beercanlabs Cloudflare Access login. ECS service garrison is still factory-prod-garrison:45.

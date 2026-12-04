@@ -41,8 +41,11 @@ decisionRationale: |
   zero policies attached. Legacy repository notes on GAP-027/GAP-041 remain tracked in DESIGN_AUTHORITY.md.
   Model specification: the owner chooses approved, primary and secondary models, and an admin sets per-agent budgets, as
   factory configuration rather than code (M2, M3, E7). Cartridges name no model. Unpriced models are refused.
-  The Terraform default model_catalog offers claude-sonnet-4-5, claude-haiku-4-5, claude-sonnet-4-6 and claude-opus-4-6 on
-  Bedrock. The live catalog and per-agent policies are runtime factory data and were not read.
+  The live FACTORY_MODEL_CATALOG on factory-prod-control-plane:243 and factory-prod-gatekeeper-egress:158
+  (read 2026-12-04, America/Phoenix) is Bedrock Converse only. Entries include claude-haiku-4-5-bedrock,
+  claude-haiku-5-5-bedrock, claude-sonnet-4-6-bedrock, claude-sonnet-5-5-bedrock, and several other
+  Bedrock models. FACTORY_DEFAULT_MODEL is empty on both tasks, so which catalog entry is the factory
+  default was not determined from the task environment. Per-agent policies were not read.
 
   Sources:
   - BeerCanLabs/agent-factory @540a656: DESIGN_AUTHORITY.md 6.3.1 E1/E4/E5/E7, 6.9 M1-M5; landing-zones/aws/README.md, iam.tf, variables.tf; packages/property-manager/src/aws/iam.ts (commit 88a9847)

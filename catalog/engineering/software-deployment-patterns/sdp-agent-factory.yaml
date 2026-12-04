@@ -12,7 +12,7 @@ description: >-
   zero-egress agent subnets, and five first-party durable data components across encrypted
   EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and
   Agent Mind Safe).
-version: 2.0.0
+version: 2.1.0
 catalogStatus: incomplete
 lifecycleStatus: preferred
 owner:
@@ -33,8 +33,12 @@ networkZones:
   name: Edge & Identity-Aware Ingress
   tier: frontend
   description: >-
-    Cloudflare edge proxy, Cloudflare Access, and HTTPS AWS ALB restricted to Cloudflare IPv4
-    ingress CIDRs (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0).
+    Cloudflare edge proxy and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs.
+    Public front-door hosts are factory.dalesackrider.com (console and UX heads),
+    auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck),
+    plus the legacy alias factory-dashboard.dalesackrider.com. Cloudflare Access still
+    fronts garrison.dalesackrider.com and agent-factory.beercanlabs.com
+    (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0).
 - id: mailbox
   name: Mailbox, Headless Neck & Console Services
   tier: application
@@ -64,6 +68,9 @@ serviceGroups:
 - name: Control Plane & Cast kernel
   deploymentTarget: aws-us-east-1
   substrate: 01M7GWTG2S-AC3R
+  exposedThrough:
+  - 01M7GTBMQS-YRGF
+  - 01M7GWTG2T-M2Q0
   deployableObjects:
   - ref: 01M7GWXKXW-EJWB
     networkZone: mailbox
@@ -108,9 +115,12 @@ serviceGroups:
   - ref: 01M7QCY010-M2ZX
     networkZone: mailbox
     diagramTier: application
-- name: Factory web console
+- name: Factory web console (factory, auth, api)
   deploymentTarget: aws-us-east-1
   substrate: 01M7GWTG2S-AC3R
+  exposedThrough:
+  - 01M7GTBMQS-YRGF
+  - 01M7GWTG2T-M2Q0
   deployableObjects:
   - ref: 01M7GWXKXW-VPCD
     networkZone: mailbox
@@ -171,7 +181,7 @@ tierVariants:
   - serviceGroup: Gatekeeper zero-trust perimeter
     replicaCount: 1
     notes: Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1.
-  - serviceGroup: Factory web console
+  - serviceGroup: Factory web console (factory, auth, api)
     replicaCount: 1
     notes: Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com.
   - serviceGroup: Cartridge runtimes, Hydrate shim & House Staff (on-demand)
@@ -265,24 +275,29 @@ requirementImplementations:
   status: not-compliant
   notes: No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV.
 notes:
-  verification: Verified read-only on 2026-11-15 and 2026-11-18, and re-verified on 2026-11-29 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory service images are tagged 5573403 (task definitions registered 2026-11-29 18:41 MST) except garrison (factory-prod-garrison:45, image digest from 2026-11-16). Repo HEAD is 2db231b and is not yet the running image.
+  verification: >-
+    Verified read-only on 2026-11-15, 2026-11-18, and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory kernel and console images are tagged 0198d34 (control-plane:243 and gatekeeper-egress:158 registered 2026-11-30 3:28 PM America/Phoenix; console:165 and gatekeeper-ingress:155 registered 2026-11-30 1:24 PM America/Phoenix). garrison remains factory-prod-garrison:45 (registered 2026-11-16 1:33 PM America/Phoenix). agent-factory main (ae514b532876) is ahead of the running image.
   deploymentTargets: AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).
   availabilityRequirement: Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.
   dataClassification: Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).
   failureDomain:
     scope: platform-wide
     description: Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory.
-  externalDependencies: Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR). The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.
-  interServiceConnections: The ALB routes the default host to the control plane; factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com to the Web Console (which proxies /api/v1, /login, OAuth, and MCP to the control plane and /garrison to garrison.factory.internal:3000); garrison.dalesackrider.com to Agent Garrison; and cc.dalesackrider.com to Closing Climb. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.
+  externalDependencies: >-
+    Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); CodeBuild platform CI and deploy fallback (01M8ZY05PM-S5FQ); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR); Buzz relay at buzz.dalesackrider.com (01M8ZY05PK-YSRA) on Lightsail host buzz-relay. The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.
+  interServiceConnections: >-
+    The ALB host rules are the public front door: factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) share priority 12 to the Web Console; factory-dashboard.dalesackrider.com is the legacy alias at priority 10, still FACTORY_LOGIN_BASE_URL until agent-factory #669; garrison.dalesackrider.com goes to Agent Garrison (priority 20, still Cloudflare Access); cc.dalesackrider.com goes to Closing Climb (priority 30); the default host, including agent-factory.beercanlabs.com, goes to the Control Plane (still Cloudflare Access). The Web Console proxies /api/v1, /login, OAuth, and MCP to the Control Plane and /garrison to garrison.factory.internal:3000. Gatekeeper Ingress holds a WebSocket to the self-hosted Buzz relay at wss://buzz.dalesackrider.com. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.
   secretsManagement: AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).
   iacAutomation: Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).
   loginAndIdentity: >-
-    Running control-plane task factory-prod-control-plane:238 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com,
+    Running control-plane task factory-prod-control-plane:243 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com,
     FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and
-    FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. loginOrigin() is in the deployed 5573403 control-plane
-    image. HTTPS probes on 2026-11-29: those four factory shell hosts return 302 to /login (Cloudflare orange-cloud);
-    garrison.dalesackrider.com returns 302 to the beercanlabs Cloudflare Access team login. FACTORY_OIDC_ISSUER and
-    FACTORY_OIDC_AUDIENCE are empty on the running task; FACTORY_ACCESS_TEAM_DOMAIN is beercanlabs.cloudflareaccess.com.
+    FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET probes on 2026-12-04 (America/Phoenix):
+    the four factory shell hosts return 302 to /login; auth.dalesackrider.com serves /login,
+    /.well-known/openid-configuration, and /jwks with 200; knowledge.dalesackrider.com returns 302 to
+    https://auth.dalesackrider.com/authorize; garrison.dalesackrider.com, agent-factory.beercanlabs.com,
+    and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access login.
+    FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task.
   observability: CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.
   patternDeviations: Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).
   productRegistration: Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).
@@ -293,10 +308,15 @@ notes:
     conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it
     needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first.
     Autoscaling policies and standalone security group objects are not yet modeled.
-    Overworld (01M8NH524D-ZM6Y) exists in the agent-factory repo but is not a served factory-prod head, so it is not
+    The running console task (factory-prod-console:165, image 0198d34) has no FACTORY_HEADS environment
+    variable; Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head, so it is not
     placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found.
-    Repo HEAD 2db231b (canonical user sessions across surfaces, #740/#742) is not the running image (5573403).
+    agent-factory main (ae514b532876) is ahead of the running image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb).
     Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081),
     last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services.
-    Listener objects are not yet authored for the pre-existing Control Plane, Console, Gatekeeper, and Garrison
-    interfaces, so relationship-target-listener remains a baselined warning on those existing relationships.
+    Listener objects are now authored for the Web Console front door, Control Plane /api/v1, /mcp, and OIDC
+    discovery, and Garrison. Gatekeeper Ingress and Egress still need listener objects.
+    FACTORY_DEFAULT_MODEL is empty on the running control-plane and gatekeeper-egress tasks; the live
+    FACTORY_MODEL_CATALOG is Bedrock Converse only (including claude-haiku-4-5-bedrock and claude-sonnet-4-6-bedrock).
+    Which catalog entry is the factory default was not determined from the task environment.
+    Public DNS records were not read (Route53 in this account has only the private zone factory.internal).

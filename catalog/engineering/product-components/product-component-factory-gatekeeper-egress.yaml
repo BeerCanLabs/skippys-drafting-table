@@ -31,16 +31,18 @@ interfaces:
     path: /
     authenticationModel: other
     description: Internal mailbox listener on :8081 (Cloud Map gatekeeper-egress.factory.internal) for run-token authenticated egress, credential injection, and model/MCP proxy metering.
+
 notes:
-  verification: Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, and 2026-11-29 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-11-18 and was not re-read on 2026-11-29.
-  deployment: 'ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:153
-    (image factory-gatekeeper-egress:5573403, registered 2026-11-29 18:41 MST), 512 CPU/1024 MB, port 8081,
-    2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED,
-    registered in Cloud Map factory.internal.'
+  verification: Verified read-only in AWS account 566332862296 (us-east-1) on 2026-11-15, 2026-11-18, 2026-11-29, and 2026-12-04 (America/Phoenix). Route list below was last cross-checked with submind-aws config/deploy.env on 2026-12-04.
+  deployment: >-
+    ECS service gatekeeper-egress on factory-prod: FARGATE_SPOT, task definition factory-prod-gatekeeper-egress:158
+    (image factory-gatekeeper-egress:0198d34, registered 2026-11-30 3:28 PM America/Phoenix), 512 CPU/1024 MB,
+    port 8081, 2 Secrets Manager references, ADOT otel sidecar (v0.43.3), no load balancer, assignPublicIp ENABLED,
+    registered in Cloud Map factory.internal. The running task sets FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com.
   routes: >-
     Configured in submind-aws config/deploy.env: models (AWS Bedrock Converse), anthropic, openai, xai,
     closing-climb (https://cc.dalesackrider.com), cloudflare (https://api.cloudflare.com/client/v4),
     print (https://print.dalesackrider.com -> 01M7GTBMQS-YYDW), and tavily (https://api.tavily.com), plus
     Keymaster-backed OAuth/GitHub App token injection.
-  source: packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory.
+  source: packages/{gatekeeper,gatekeeper-egress,executive} in BeerCanLabs/agent-factory; image tag 0198d34.
   incomplete: Per-agent runtime route/model policy bindings are live control-plane data and were not read.
