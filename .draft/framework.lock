@@ -3,7 +3,7 @@ framework:
   source: https://github.com/getdraft/draftsman.git
   vendoredPath: .draft/framework
   updatePolicy: explicit
-  syncedRef: v1.23.0
-  syncedCommit: 715e8b1c3d331202ef48a0cb2e7cb64ee5b8d55d
-  version: 1.23.0
-  syncedTag: v1.23.0
+  syncedRef: v1.25.4
+  syncedCommit: 815e9b339b6ab8c117429c5fdfbf72aa444784ca
+  version: 1.25.4
+  syncedTag: v1.25.4

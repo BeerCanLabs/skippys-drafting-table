@@ -1,3 +1,181 @@
+## 1.25.4 - 2026-12-07
+
+### Compatibility Impact
+
+- No schema, validation, or catalog-contract change; no migration is required. The browser's Software Deployment Pattern page draws its application section in the browser instead of embedding the static logical figure. The generated diagram pages and the embedded deployment figure are unchanged.
+
+### Added
+
+- Browser: an interactive application diagram on each Software Deployment Pattern page (`browser/draft-browser-diagram.js` and `draft-browser-diagram.css`). Service groups are clusters holding their deployable objects in tier rows. Recorded `sdpConnections` are drawn as connectors coloured by protocol family, with animated flow and dashed asynchronous links. The view supports pan, zoom, fit, hover tracing with tooltips, click-through to an object, collapse and expand per group (large groups start collapsed), find, colour by kind, tier, lifecycle or owner, and a keyboard-accessible list mode.
+- Browser: a Tiers view beside it with one column per diagram tier, a card per service group and the same relationships drawn between cards.
+- The browser loads dagre 0.8.5 from a CDN for the layout. If dagre is unavailable, a built-in layered layout is used instead.
+
+### Changed
+
+- The SDP application section keeps its "Open full page" link to the generated diagram page for the static, printable rendering; its "Fit width" toggle is gone because the interactive canvas fits itself.
+
+### Fixed
+
+- None.
+
+### Migration Notes
+
+- None. Run `generate_browser.py --refresh-shell` to install the new shell assets into an existing browser output directory.
+
+## 1.25.3 - 2026-12-07
+
+### Compatibility Impact
+
+- No schema, validation, or catalog-contract change; no migration is required. Generated diagrams change only when one box would otherwise stack more than six connection-label rows. Diagrams with a shorter stack are unchanged.
+
+### Added
+
+- None.
+
+### Changed
+
+- None.
+
+### Fixed
+
+- `generate_diagram.py`: a label stack beside one box is capped at six rows. Within that cap, repeated verb/protocol labels collapse onto the first copy, and the rest stay on the hover callout. Edges on different boxes still share a row. A dense pattern no longer grows by one row per connection: the synthetic 28-component, 101-relationship fixture drops from a logical viewBox of 1340×6270 and a deployment viewBox of 1170×6870 to 1340×1980 and 1170×2590.
+
+### Migration Notes
+
+- None. Existing catalogs require no changes; regenerate diagram pages or the browser after refreshing the framework.
+
+## 1.25.2 - 2026-12-06
+
+### Compatibility Impact
+
+- No schema, validation, or catalog-contract change; no migration is required. Generated logical and deployment diagrams change only when a target has many closely spaced entrances and a clipped target-end label would otherwise overlap a stub.
+
+### Added
+
+- None.
+
+### Changed
+
+- None.
+
+### Fixed
+
+- `generate_diagram.py`: `_stub_side` no longer forces a 4-character minimum clip when that width would spill a target-end label (`lb-t`) onto an entrance stub. On dense multi-entrance targets (16 entrances at 5 px pitch) the label shortens to the width that stays clear of the stub. Fixes #511.
+
+### Migration Notes
+
+- None. Existing catalogs require no changes; regenerate diagram pages or the browser after refreshing the framework to pick up the tighter clip.
+
+## 1.25.1 - 2026-12-06
+
+### Compatibility Impact
+
+- No schema, validation, or catalog-contract change; no migration is required. Generated logical and deployment diagrams change only when a single source has multiple labelled relationships into different entrances (`targetListener` or `targetInterface`) of the same target.
+
+### Added
+
+- None.
+
+### Changed
+
+- None.
+
+### Fixed
+
+- `generate_diagram.py`: size each target entrance's label block in `_entrance_rows()` from the multiplicity entering through that entrance (`_label_pairs(drawn, faces)`) rather than the pair-wide multiplicity across all entrances, and place target-end labels (`lb-t`) in both the logical and deployment views via `_target_label_rows()` using the per-entrance sibling index. Fixes quadratic row-gap and band height blowup on patterns where a caller connects to many listeners or interfaces on the same target. Fixes #508.
+
+### Migration Notes
+
+- None. Existing catalogs require no changes; regenerate diagram pages or the browser after refreshing the framework to pick up the more compact layout.
+
+## 1.25.0 - 2026-12-02
+
+### Compatibility Impact
+
+- No schema or validation change. Diagram and browser output change only for a relationship that names both `targetListener` and a legacy `targetInterface`.
+
+### Added
+
+- None.
+
+### Changed
+
+- Diagrams read the target listener first: an edge's entrance, label and technology come from its `targetListener`, and `targetInterface` is used only when no `targetListener` is set. The browser Connections table shows the listener first in the Interface column and the interface only as a fallback. Schema and docs wording (product and data component schemas, how-to-add-objects, object-types, software-deployment-patterns, the draftsman-diagram skill) now describes `targetInterface` as optional and deprecated. Follows #506; fixes #504.
+
+### Fixed
+
+- None.
+
+### Migration Notes
+
+- None. `targetInterface` stays accepted; nothing needs to change in existing catalogs.
+
+## 1.24.0 - 2026-12-02
+
+### Compatibility Impact
+
+- Validation is relaxed, not tightened. A relationship no longer needs `targetInterface`, and a `targetInterface` that names no interface of its target no longer fails or warns. No schema field is removed.
+
+### Added
+
+- None.
+
+### Changed
+
+- `targetListener` is the only reference a relationship needs. The `relationship-target-interface` rule is removed: the validator no longer requires `targetInterface` on a relationship to a product component, no longer errors when it names an interface the target lacks, and no longer warns when the target is external or declares no interfaces. `targetInterface` stays accepted and is marked deprecated in `relationship.schema.yaml` and the schema reference. The protocol-family warning now compares `technology` with the `targetListener` protocol, and falls back to the interface protocol only when no `targetListener` is set. Part of #504.
+
+### Fixed
+
+- None.
+
+### Migration Notes
+
+- None. Existing `targetInterface` values keep validating. Baseline entries for `relationship-target-interface` are now dead; remove them from `.draft/validation-baseline.yaml` (or run `validate.py --write-baseline`) to avoid stale-entry warnings.
+
+## 1.23.2 - 2026-12-01
+
+### Compatibility Impact
+
+- No schema, validation, or catalog-contract change.
+
+### Added
+
+- None.
+
+### Changed
+
+- None.
+
+### Fixed
+
+- `sdp_sync.py`: the "not auto-merged" warning counts as posted only when `<app-slug>[bot]` wrote it for the same head SHA. Publish also cancels approval-gated validation runs whose conclusion is `action_required`. An invalid validation workflow name no longer stops the pull request from being closed or the receiver commit from being restored. Fixes #494.
+
+### Migration Notes
+
+- None. A validation workflow display name must match `[A-Za-z0-9][A-Za-z0-9 ._-]{0,200}` for publish to cancel its runs.
+
+## 1.23.1 - 2026-11-30
+
+### Compatibility Impact
+
+- No schema, validation, or catalog-contract change. Generated diagram pages scale to the content column by default. Company workspaces pick this up the next time they regenerate diagram pages, or refresh the framework and regenerate the browser.
+
+### Added
+
+- Standalone diagram pages have a Fit width / Actual size control above each figure, matching the pattern detail page. Actual size restores the drawn width inside the scroll box so labels stay readable on wide diagrams.
+
+### Changed
+
+- `generate_diagram.py` no longer pins each inline SVG to its drawn width with an inline `min-width`. The stylesheet floor of 760px remains, so viewports narrower than that still scroll. The drawn width is stored as `data-natural-width` and `--natural-width`. The browser's Actual size mode reads that custom property, and still honors an older page's inline `min-width` until the page is regenerated.
+
+### Fixed
+
+- Generated diagram pages forced horizontal scrolling on a normal desktop window because each SVG's inline `min-width` was set to its drawn width, which is often wider than the 1280px content column. Diagrams now fit the column and scale through their `viewBox`. Fixes #497.
+
+### Migration Notes
+
+- After refreshing the framework, regenerate diagram pages (`generate_browser.py`, or `generate_diagram.py --all`) so published standalone pages drop the inline `min-width` and gain the Fit width control. Until those pages are regenerated, the browser's Fit width control still overrides the old inline style, and Actual size still uses that inline `min-width`.
+
 ## 1.23.0 - 2026-11-30
 
 ### Compatibility Impact

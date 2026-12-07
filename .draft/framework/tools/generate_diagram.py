@@ -714,6 +714,8 @@ class Model:
             # counts. Relationships that name no listener keep their flow and draw exactly as before.
             if target_listener or (not target and called and _is_listener_obj(catalog.get(called))):
                 flow = "outbound"
+            if target_listener:  # #504: the listener is the reference; targetInterface is only a fallback when none is set
+                target_interface = ""
             edge = DiagramEdge(
                 source=source,
                 target=end,
@@ -979,8 +981,12 @@ class Model:
     def _relationship_family(self, edge: DiagramEdge) -> tuple[str | None, str, str]:
         """(protocol family, surface protocol, surface name) an edge speaks to its target.
 
-        The family comes from the target interface the edge names; else from a derived edge's _interface hint, the
+        The family comes from the target listener the edge names; else from the target interface it names; else from a derived edge's _interface hint, the
         target's first surface and the technology in that order; ``other`` matches only itself."""
+        called = self.catalog.get(edge.target_listener) if edge.target_listener else None
+        if isinstance(called, dict) and called.get("type") == "listener" and clean(called.get("protocol")):  # #504: listener first
+            protocol = clean(called.get("protocol"))
+            return family(protocol), protocol, clean(called.get("name"))
         surfaces = declared_interfaces(self.catalog.get(edge.target) or {})
         named = [(n, p) for n, p in surfaces if n == edge.target_interface]
         name, protocol = (named or surfaces[:1] or [("", "")])[0]
@@ -1192,6 +1198,7 @@ def wrap(text: str, width: int) -> list[str]:
 # A vendored copy keeps draft-framework.yaml beside its tools/ inside the framework directory; the source repo keeps it at the root.
 FRAMEWORK_MANIFESTS = (TOOLS_ROOT.parent / "draft-framework.yaml", TOOLS_ROOT.parents[1] / "draft-framework.yaml")
 FIGURE_IDS = ("fig-logical", "fig-deployment")  # D19: the pin script finds both figures by these ids
+FIGURE_MIN_WIDTH = 760  # stylesheet floor; pages narrower than this still scroll horizontally
 
 
 def framework_version() -> str:
@@ -1383,11 +1390,25 @@ def questions_html(model: Model) -> str:
 def figure_html(svg: str, fig_id: str) -> str:
     """The figure SVG with its element id added to the inline copy only; the standalone SVG files are unchanged.
 
-    The inline copy never draws narrower than its own width, so a figure wider than the page column scrolls
-    horizontally inside its wrapper instead of shrinking its boxes and text."""
+    By default the inline copy scales to the content column through its viewBox. A stylesheet floor of
+    FIGURE_MIN_WIDTH keeps a readable size on small screens (those narrower than the floor still scroll).
+    The drawn width is stored as ``data-natural-width`` and ``--natural-width`` so the Fit width / Actual
+    size control can restore it inside the scroll box, without an inline min-width that would override
+    the stylesheet and force horizontal scrolling on a normal desktop window."""
     found = re.search(r'<svg [^>]*?width="(\d+)"', svg)
-    style = f' style="min-width:{max(760, int(found.group(1)))}px"' if found else ""
-    return '<div class="scroll">' + svg.replace("<svg ", '<svg id="' + fig_id + '"' + style + " ", 1) + "</div>"
+    attrs = f' id="{fig_id}"'
+    if found:
+        width = int(found.group(1))
+        attrs += f' data-natural-width="{width}" style="--natural-width:{width}px"'
+    return '<div class="scroll">' + svg.replace("<svg ", "<svg" + attrs + " ", 1) + "</div>"
+
+
+def figure_size_toggle(fig_id: str) -> str:
+    """Fit width / Actual size control for one figure; default is fit (aria-pressed true)."""
+    return (
+        f'<button type="button" class="fig-fit-toggle" data-fig-fit="{fig_id}" aria-pressed="true" '
+        'title="Scale the figure to the page width, or show it at actual size and scroll">Fit width</button>'
+    )
 
 
 CSS = """
@@ -1403,8 +1424,8 @@ h1{font-size:26px;line-height:1.2;margin:0;font-weight:600}h2{font-size:17px;mar
 .meta{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:13.5px;color:var(--muted)}.meta b{color:var(--fg);font-weight:600}
 .counts{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13.5px}.counts b{font-variant-numeric:tabular-nums}
 .scroll,.tw{overflow-x:auto;border:1px solid var(--zone-line);border-radius:6px;background:var(--surface)}
-svg{display:block;width:100%;min-width:760px;height:auto;color:var(--fg)}svg text{fill:currentColor;font-family:inherit}
-svg.quiet .edge:not(.on){display:none}svg.focus:not(.quiet) .edge:not(.on){opacity:.15}svg .edge.on .fl{display:inline}svg .edge.on .ln{stroke:var(--hi-edge);stroke-width:3}svg .edge.on text{fill:var(--hi-edge)}svg .mk{fill:context-stroke}svg .edge.on.out .ln{stroke:var(--hi-out)}svg .edge.on.out text{fill:var(--hi-out)}svg .edge.on.in .ln{stroke:var(--hi-in)}svg .edge.on.in text{fill:var(--hi-in)}.tog{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;color:var(--muted);margin:0 0 10px}.tog input{margin:0}.key{display:inline-flex;gap:14px;font-size:13px;color:var(--muted);margin-left:14px}.key i{display:inline-block;width:18px;height:0;border-top:3px solid;vertical-align:middle;margin-right:5px}.key .o i{border-color:var(--hi-out)}.key .i i{border-color:var(--hi-in)}
+svg{display:block;width:100%;min-width:760px;height:auto;max-width:100%;color:var(--fg)}svg.actual-size{width:var(--natural-width);min-width:var(--natural-width);max-width:none}svg text{fill:currentColor;font-family:inherit}
+svg.quiet .edge:not(.on){display:none}svg.focus:not(.quiet) .edge:not(.on){opacity:.15}svg .edge.on .fl{display:inline}svg .edge.on .ln{stroke:var(--hi-edge);stroke-width:3}svg .edge.on text{fill:var(--hi-edge)}svg .mk{fill:context-stroke}svg .edge.on.out .ln{stroke:var(--hi-out)}svg .edge.on.out text{fill:var(--hi-out)}svg .edge.on.in .ln{stroke:var(--hi-in)}svg .edge.on.in text{fill:var(--hi-in)}.tog{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;color:var(--muted);margin:0 0 10px}.fig-fit-toggle{font:inherit;font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--muted);cursor:pointer;margin:0 0 10px 14px;vertical-align:middle}.fig-fit-toggle[aria-pressed="true"]{color:var(--fg)}.tog input{margin:0}.key{display:inline-flex;gap:14px;font-size:13px;color:var(--muted);margin-left:14px}.key i{display:inline-block;width:18px;height:0;border-top:3px solid;vertical-align:middle;margin-right:5px}.key .o i{border-color:var(--hi-out)}.key .i i{border-color:var(--hi-in)}
 svg .node.on .box{stroke:var(--hi-node);stroke-width:2.6;fill:var(--hi-node-bg)}svg .group.on>.grp{stroke:var(--hi-node);stroke-width:2.6}
 svg [data-id]:focus{outline:none}svg [data-id]:focus>rect,svg .node.on:focus>.box,svg .group.on:focus>.grp{stroke:var(--accent);stroke-width:2.6}
 table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--zone-line)}
@@ -1449,6 +1470,16 @@ JS = """
   svg.addEventListener('focusout',function(){hover=null;paint()});
   svg.addEventListener('click',function(e){var id=uidOf(e.target);pinned=id&&pinned!==id?id:null;paint()});
   svg.addEventListener('keydown',function(e){var id=uidOf(e.target);if(id&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pinned=pinned===id?null:id;paint()}});
+ });
+ document.querySelectorAll('[data-fig-fit]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+   var svg=document.getElementById(btn.getAttribute('data-fig-fit'));
+   if(!svg)return;
+   var fit=btn.getAttribute('aria-pressed')!=='true';
+   svg.classList.toggle('actual-size',!fit);
+   btn.setAttribute('aria-pressed',fit?'true':'false');
+   btn.textContent=fit?'Fit width':'Actual size';
+  });
  });
  var q=document.getElementById('q'),lf=document.getElementById('lf'),pf=document.getElementById('pf'),cnt=document.getElementById('cnt');
  if(!q)return;
@@ -1693,7 +1724,8 @@ def render_page(model: Model, dm: DiagramModel, back_link: str | None = None, ed
         edit_panel_html(model) if editable else "",
         f'<section class="sec" id="logical"><h2>{E(LOGICAL_TITLE)}</h2>'
         '<label class="tog"><input type="checkbox" data-all="fig-logical" checked> Show all connections</label><span class="key"><span class="o"><i></i>calls it makes</span><span class="i"><i></i>calls it receives</span></span>'
-        "<p>Components and data components in bands by diagram tier; placed infrastructure (network, runtime, host, AI gateway and data store services) is drawn in the deployment diagram only. Dependencies that this pattern does not place sit in the right-hand lane, captioned with the pattern that places them. "
+        + ("" if logical_empty else figure_size_toggle(FIGURE_IDS[0]))
+        + "<p>Components and data components in bands by diagram tier; placed infrastructure (network, runtime, host, AI gateway and data store services) is drawn in the deployment diagram only. Dependencies that this pattern does not place sit in the right-hand lane, captioned with the pattern that places them. "
         "All connections are shown; hover over, focus or click a box to bring its own connections forward, purple for calls it makes and orange for calls it receives, while the others fade. "
         "Clear the checkbox to hide them until a box is selected. "
         "Click to pin. A dashed box has a derived tier.</p>"
@@ -1701,7 +1733,8 @@ def render_page(model: Model, dm: DiagramModel, back_link: str | None = None, ed
         + "</section>",
         f'<section class="sec" id="deployment"><h2>{E(DEPLOYMENT_TITLE)}</h2>'
         '<label class="tog"><input type="checkbox" data-all="fig-deployment" checked> Show all connections</label><span class="key"><span class="o"><i></i>calls it makes</span><span class="i"><i></i>calls it receives</span></span>'
-        "<p>Deployment targets hold service groups, each drawn as a container around its boxes, including the infrastructure the logical diagram leaves out. Data components sit inside a container named for the data store service they run on. All connections are shown and a selected box's own connections come forward while the others fade; pinning an object in one figure highlights it in the other.</p>"
+        + figure_size_toggle(FIGURE_IDS[1])
+        + "<p>Deployment targets hold service groups, each drawn as a container around its boxes, including the infrastructure the logical diagram leaves out. Data components sit inside a container named for the data store service they run on. All connections are shown and a selected box's own connections come forward while the others fade; pinning an object in one figure highlights it in the other.</p>"
         + figure_html(
             annotate_containers(render_deployment_svg(dm), marks["deployment"], "d", _deployment_store_uids(dm)) if editable else render_deployment_svg(dm),
             FIGURE_IDS[1],
@@ -1967,7 +2000,7 @@ class LogicalLayout:
     runs: dict[tuple, _Run] = field(default_factory=dict)  # bundle runs by key; see _plan_logical_tracks
     gap_bands: dict[tuple[str, int], tuple[int, int, int]] = field(default_factory=dict)  # D37: px of lb-s band, lb-t band, loop rise
     label_rows: dict[int, int] = field(default_factory=dict)  # edge index -> index among its same-ordered-pair siblings
-    entrance_rows: dict[int, int] = field(default_factory=dict)  # AC9: edge index -> target-end rows below its entrance's block
+    target_label_rows: dict[int, int] = field(default_factory=dict)  # AC9: edge index -> 0-based target-end label row (block offset + per-entrance index)
     gap_tech: set = field(default_factory=set)  # D37: gaps where a labelled edge records a technology (two-line label rows)
     band_starts: set = field(default_factory=set)  # main row index of the first row of every band after the first
 
@@ -2313,9 +2346,14 @@ def _sort_entrance_sides(layout: LogicalLayout, drawn: list, targets: dict, slot
 def _plan_label_bands(model: DiagramModel, layout: LogicalLayout, drawn: list) -> None:
     """D37: each row gap reserves a label band of LABEL_BAND px times the largest same-ordered-pair multiplicity at
     its top (labels of edges leaving the row above) and at its bottom (labels of edges entering the row below), and
-    the rise of the self-loops of the row below under the bottom band; tracks run between the bands."""
+    the rise of the self-loops of the row below under the bottom band; tracks run between the bands.
+
+    A side that would need more than LABEL_ROW_KEEP rows keeps that many. Edges that share a box already share the
+    taller stack (the max, not the sum); past the cap, duplicate verb/protocol labels collapse and the rest stay on
+    the hover callout, so a dense tier gap does not grow by one row per connection."""
+    faces = {n.uid: entrance_keys(n) for n in model.nodes}
     layout.label_rows, mult = _label_pairs(drawn)
-    layout.entrance_rows, needs = _entrance_rows(drawn, {n.uid: entrance_keys(n) for n in model.nodes})
+    layout.target_label_rows, needs = _target_label_rows(drawn, faces)
     rows_s: dict[tuple, int] = {}
     rows_t: dict[tuple, int] = {}
     layout.gap_tech = set()
@@ -2327,6 +2365,8 @@ def _plan_label_bands(model: DiagramModel, layout: LogicalLayout, drawn: list) -
                 layout.gap_tech.update((gs, gt))
             rows_s[gs] = max(rows_s.get(gs, 0), n)
             rows_t[gt] = max(rows_t.get(gt, 0), needs[e.target])  # AC9: one block of rows per entrance in use
+    rows_s = {gap: min(count, LABEL_ROW_KEEP) for gap, count in rows_s.items()}
+    rows_t = {gap: min(count, LABEL_ROW_KEEP) for gap, count in rows_t.items()}
     loops: dict[str, list] = {}
     for e in model.edges:
         if e.source == e.target and e.source in layout.pos:
@@ -2676,6 +2716,9 @@ def _flow_overlay(path: str, flow: str) -> str:
 LABEL_BAND = 18  # D37: one label row: 14 px of text plus 4 px of pad
 LABEL_PAD = 2
 LABEL_H = 14
+# A stack taller than this is capped. Shorter stacks keep today's row indexes, so small diagrams stay put.
+# The cap is one row per distinct verb/protocol beside that box; further copies keep the hover callout only.
+LABEL_ROW_KEEP = 6
 LABEL_ROW = 28  # D37 two-line amendment: a label row is two 14 px lines in a gap where a labelled edge records a technology
 LABEL_DX = 5  # a label starts this far right of its own box's left edge (a container end: the container's)
 LABEL_CHAR_W = 6.2  # D13 metrics: about 6.2 px a character, 14 px tall
@@ -2730,7 +2773,15 @@ def _label_parts(edge: DiagramEdge, limit: Any = None) -> tuple:
 
 
 def _clip(text: str, limit: int) -> str:
-    return text if len(text) <= limit else text[: limit - 3] + "..."
+    """Clip ``text`` to ``limit`` characters. An ellipsis is used when the unclipped text is longer and at
+    least 3 characters are available; shorter limits keep a prefix so the drawn text never exceeds ``limit``."""
+    if limit <= 0:
+        return ""
+    if len(text) <= limit:
+        return text
+    if limit < 3:
+        return text[:limit]
+    return text[: limit - 3] + "..."
 
 
 def _label_lines(edge: DiagramEdge, limit: int, far: bool = False) -> list:
@@ -2753,33 +2804,58 @@ def _label_box_at(x: float, top: float, edge: DiagramEdge, limit: Any, anchor: s
     return (x - 2 if anchor == "start" else x - w + 2, top, w, _row_h(_has_tech(edge)) if height is None else height)
 
 
+def _chars_clear_of_stub(room: float) -> int:
+    """Characters that fit in ``room`` px at LABEL_CHAR_W. There is no 4-character floor: on a dense entrance
+    pitch that floor would let a clipped label spill onto a stub (#511)."""
+    return max(0, int(room / LABEL_CHAR_W))
+
+
 def _stub_side(left: float, width: float, stub: float, others: tuple = ()) -> tuple:
     """D37: within its box a label sits on the side of its own stub with more room: left-aligned at the box's left
     edge plus LABEL_DX when the stub is right of the box centre, otherwise right-aligned at the right edge minus
     LABEL_DX; clipped to that side's width minus 6 px of clearance from the stub. ``others`` are the box's other
     stubs (one per interface): the label also keeps 6 px clear of every one of them on its side, so it is clipped
-    at the outermost. Returns (x, anchor, max chars)."""
+    at the outermost. Returns (x, anchor, max chars). The character count is whatever actually fits; it is not
+    raised to 4 when that would cross a stub."""
     if stub > left + width / 2:
         x = left + LABEL_DX
         stop = min([stub] + [s for s in others if s < stub])
-        return (x, "start", max(4, int((stop - 6 - x - 4) / LABEL_CHAR_W)))
+        return (x, "start", _chars_clear_of_stub(stop - 6 - x - 4))
     x = left + width - LABEL_DX
     stop = max([stub] + [s for s in others if s > stub])
-    return (x, "end", max(4, int((x - (stop + 6) - 4) / LABEL_CHAR_W)))
+    return (x, "end", _chars_clear_of_stub(x - (stop + 6) - 4))
 
 
-def _label_pairs(drawn: list) -> tuple:
-    """D37: for each labelled, non-loop edge its index among the edges of the same ordered pair (edge order), and
-    the count per ordered pair. ``drawn`` is a list of (edge number, edge)."""
+def _label_pairs(drawn: list, faces: dict | None = None) -> tuple[dict[int, int], dict[tuple, int]]:
+    """D37/AC9: for each labelled, non-loop edge its index among edges sharing the same ordered pair (or
+    (source, target, entrance) triple when ``faces`` is given), and the count per group. ``drawn`` is a list of
+    (edge number, edge)."""
     index: dict[int, int] = {}
     mult: dict[tuple, int] = {}
     for number, edge in drawn:
         if edge.source == edge.target or not _has_label(edge):
             continue
-        key = (edge.source, edge.target)
+        key: tuple = (edge.source, edge.target) if faces is None else (edge.source, edge.target, _slot(faces.get(edge.target, []), edge)[0])
         index[number] = mult.get(key, 0)
         mult[key] = index[number] + 1
     return index, mult
+
+
+def _entrance_blocks(drawn: list, faces: dict) -> tuple[dict[int, int], dict[int, int], dict[str, int]]:
+    """AC9: per-entrance sibling index, rows below each edge's entrance block, and total rows each target's top needs."""
+    slot_index, mult = _label_pairs(drawn, faces)
+    blocks: dict[str, dict[int, int]] = {}
+    for _number, edge in drawn:
+        if edge.source != edge.target and _has_label(edge):
+            k = _slot(faces.get(edge.target, []), edge)[0]
+            per = blocks.setdefault(edge.target, {})
+            per[k] = max(per.get(k, 0), mult[(edge.source, edge.target, k)])
+    offset: dict[int, int] = {}
+    for number, edge in drawn:
+        if edge.target in blocks and edge.source != edge.target:
+            k = _slot(faces.get(edge.target, []), edge)[0]
+            offset[number] = sum(n for s, n in blocks[edge.target].items() if s < k)
+    return slot_index, offset, {uid: sum(per.values()) for uid, per in blocks.items()}
 
 
 def _entrance_rows(drawn: list, faces: dict) -> tuple[dict[int, int], dict[str, int]]:
@@ -2788,19 +2864,15 @@ def _entrance_rows(drawn: list, faces: dict) -> tuple[dict[int, int], dict[str, 
     Each entrance's block is as tall as the largest same-ordered-pair multiplicity entering through it; blocks
     stack from the box upward in entrance order. Returns (edge number -> rows below its block, target uid -> rows
     its top needs). A box with one entrance in use has one block: offset 0 and the largest multiplicity, as before."""
-    _index, mult = _label_pairs(drawn)
-    blocks: dict[str, dict[int, int]] = {}
-    for _number, edge in drawn:
-        if edge.source != edge.target and _has_label(edge):
-            k = _slot(faces.get(edge.target, []), edge)[0]
-            per = blocks.setdefault(edge.target, {})
-            per[k] = max(per.get(k, 0), mult[(edge.source, edge.target)])
-    offset: dict[int, int] = {}
-    for number, edge in drawn:
-        if edge.target in blocks and edge.source != edge.target:
-            k = _slot(faces.get(edge.target, []), edge)[0]
-            offset[number] = sum(n for s, n in blocks[edge.target].items() if s < k)
-    return offset, {uid: sum(per.values()) for uid, per in blocks.items()}
+    _slot_index, offset, needs = _entrance_blocks(drawn, faces)
+    return offset, needs
+
+
+def _target_label_rows(drawn: list, faces: dict) -> tuple[dict[int, int], dict[str, int]]:
+    """AC9: 0-based target-end label row per labelled non-loop edge (block offset + per-entrance index) and total
+    rows each target's top needs."""
+    slot_index, offset, needs = _entrance_blocks(drawn, faces)
+    return {number: slot_index[number] + offset.get(number, 0) for number in slot_index}, needs
 
 
 def _longest_segments(pts: list) -> list:
@@ -2858,7 +2930,46 @@ def _loop_box(at: tuple, edge: DiagramEdge) -> tuple:
     return (at[0] - 2, at[1] - 10, _label_len(edge, at[2]) * LABEL_CHAR_W + 4, _row_h(_has_tech(edge)))
 
 
-def _edge_label(edge: DiagramEdge, ends: tuple, loop: Any, callout: tuple) -> str:
+def _end_text_key(edge: DiagramEdge, far: bool) -> str:
+    """The label text as drawn at one end, used to collapse duplicate verb/protocol rows."""
+    return "\n".join(text for text, _tech in _label_lines(edge, 10_000, far))
+
+
+def _fit_label_rows(naive: dict[int, int], edges: dict[int, DiagramEdge], far: bool) -> dict[int, int]:
+    """Edge number to the row its end label draws on.
+
+    A stack of fewer than LABEL_ROW_KEEP rows is returned unchanged, so a small diagram keeps its row indexes.
+    A taller stack beside one box keeps the rows below the cap, collapsing a repeated verb/protocol onto the
+    first copy, and leaves the rest to the hover callout. Labels on different boxes already share a row when
+    their naive indexes match, because the gap is sized to the tallest stack rather than the sum.
+    """
+    present = {number: row for number, row in naive.items() if number in edges}
+    if not present or max(present.values()) < LABEL_ROW_KEEP:
+        return present
+    by_box: dict[str, list[int]] = {}
+    for number in present:
+        edge = edges[number]
+        by_box.setdefault(edge.target if far else edge.source, []).append(number)
+    out: dict[int, int] = {}
+    for uid in sorted(by_box):
+        numbers = by_box[uid]
+        if max(present[n] for n in numbers) < LABEL_ROW_KEEP:
+            for number in numbers:
+                out[number] = present[number]
+            continue
+        seen: set[str] = set()
+        for number in sorted(numbers, key=lambda n: (present[n], n)):
+            if present[number] >= LABEL_ROW_KEEP:
+                continue
+            key = _end_text_key(edges[number], far)
+            if key in seen:
+                continue
+            seen.add(key)
+            out[number] = present[number]
+    return out
+
+
+def _edge_label(edge: DiagramEdge, ends: tuple, loop: Any, callout: tuple, show: tuple[bool, bool] = (True, True)) -> str:
     """Two labels per edge (D37): ``lb lb-s`` beside the source end and ``lb lb-t`` beside the target end, each
     (x, baseline, limit), left-aligned; a self-loop has one ``lb lb-t`` label (``loop``). The label text is clipped
     to its box and followed by the recorded technology in a lighter weight (D13); the callout repeats the full
@@ -2872,9 +2983,10 @@ def _edge_label(edge: DiagramEdge, ends: tuple, loop: Any, callout: tuple) -> st
 
     out = ""
     placed = [("lb-t", loop + ("start",))] if loop is not None else [("lb-s", ends[0]), ("lb-t", ends[1])]
-    for cls, (x, y, limit, anchor) in placed:
-        if not _label_lines(edge, limit, cls == "lb-t" and loop is None):
-            continue  # a port-only label has nothing at the source end
+    shown_ends = (True,) if loop is not None else show
+    for draw, (cls, (x, y, limit, anchor)) in zip(shown_ends, placed):
+        if not draw or not _label_lines(edge, limit, cls == "lb-t" and loop is None):
+            continue  # a port-only label has nothing at the source end; a capped stack keeps the callout only
         lines = "".join(
             f'<tspan class="tech" x="{x:.1f}" dy="{LABEL_H * k}">{xml_text(t)}</tspan>' if tech else f'<tspan x="{x:.1f}" dy="{LABEL_H * k}">{xml_text(t)}</tspan>'
             for k, (t, tech) in enumerate(_label_lines(edge, limit, cls == "lb-t" and loop is None))
@@ -2893,7 +3005,7 @@ def _in_stubs(shown: list, routes: dict) -> dict:
     return {uid: tuple(sorted(xs)) for uid, xs in found.items()}
 
 
-def _edge_label_svgs(edges: list, routes: dict, tops: dict, loops: dict, obstacles: list) -> dict:
+def _edge_label_svgs(edges: list, routes: dict, tops: dict, loops: dict, obstacles: list, show: dict | None = None) -> dict:
     """D37: the label and callout markup of every drawn edge, by edge number.
 
     ``edges`` is a list of (number, edge); ``routes`` the polyline of each non-loop edge; ``tops`` the row tops
@@ -2912,8 +3024,9 @@ def _edge_label_svgs(edges: list, routes: dict, tops: dict, loops: dict, obstacl
                 x, anchor, limit = _stub_side(left, width, stub, tuple(others[0]) if others else ())
                 ends.append((x, top, limit, anchor))
                 heights.append(row[0] if row else None)
+            visible = show.get(number, (True, True)) if show else (True, True)
             boxes[number] = [
-                _label_box_at(x, top, edge, limit, anchor, h, far=end == 1)
+                _label_box_at(x, top, edge, limit, anchor, h, far=end == 1) if visible[end] else (0, 0, 0, 0)
                 for end, ((x, top, limit, anchor), h) in enumerate(zip(ends, heights))
             ]
             texts[number] = tuple((x, top + 10, limit, anchor) for x, top, limit, anchor in ends)
@@ -2946,7 +3059,7 @@ def _edge_label_svgs(edges: list, routes: dict, tops: dict, loops: dict, obstacl
                         if e2.target == end:
                             shown.append(boxes[n2][0])
             shown += [b for uid, b in placed_loops if uid in (edge.source, edge.target)]
-            out[number] = _edge_label(edge, texts[number], None, _callout_at(routes[number], edge, shown))
+            out[number] = _edge_label(edge, texts[number], None, _callout_at(routes[number], edge, shown), show.get(number, (True, True)) if show else (True, True))
     return out
 
 
@@ -3025,6 +3138,10 @@ def render_logical_svg(model: DiagramModel) -> str:
     for _n, edge in shown:
         if edge.source == edge.target:
             loop_techs.setdefault(edge.source, []).append(bool(clean(edge.technology)))
+    edge_by = {number: edge for number, edge in shown}
+    source_fit = _fit_label_rows(layout.label_rows, edge_by, False)
+    target_fit = _fit_label_rows(layout.target_label_rows, edge_by, True)
+    show = {number: (number in source_fit, number in target_fit) for number in layout.label_rows}
     for number, edge in shown:
         if edge.source == edge.target:
             x, y = layout.pos[edge.source]
@@ -3032,18 +3149,19 @@ def render_logical_svg(model: DiagramModel) -> str:
             loops[edge.source] = loops.get(edge.source, 0) + 1
             loop_base[number] = (x, LOGICAL_BOX_W, y - lb_bottom - lb_height + 10, in_stubs.get(edge.source, ()))
         elif number in layout.label_rows:
-            k = layout.label_rows[number]
+            ks = source_fit.get(number, 0)
+            rt = target_fit.get(number, 0)
             gs, gt = _gap_of(layout, ("out", edge.source)), _gap_of(layout, ("in", edge.target))
             ps, pt = _pitch(gs in layout.gap_tech), _pitch(gt in layout.gap_tech)
-            top_s = layout.gaps[gs][0] + LABEL_PAD + ps * k
+            top_s = layout.gaps[gs][0] + LABEL_PAD + ps * ks
             gtop, gsize = layout.gaps[gt]
             own_rise = _loop_rise(loop_techs[edge.target]) if loop_techs.get(edge.target) else 0
             bottom_t = gtop + gsize - own_rise  # a target's own loops rise under its label
             tops[number] = (
                 ((layout.pos[edge.source][0], LOGICAL_BOX_W, routes[number][0][0]), top_s, _row_h(gs in layout.gap_tech)),
-                ((layout.pos[edge.target][0], LOGICAL_BOX_W, routes[number][-1][0], in_stubs.get(edge.target, ())), bottom_t - pt * (k + 1 + layout.entrance_rows.get(number, 0)) + LABEL_PAD, _row_h(gt in layout.gap_tech)),
+                ((layout.pos[edge.target][0], LOGICAL_BOX_W, routes[number][-1][0], in_stubs.get(edge.target, ())), bottom_t - pt * (rt + 1) + LABEL_PAD, _row_h(gt in layout.gap_tech)),
             )
-    labels = _edge_label_svgs(shown, routes, tops, loop_base, obstacles)
+    labels = _edge_label_svgs(shown, routes, tops, loop_base, obstacles, show)
     loops = {}
     for number, edge in shown:
         s, t = edge.source, edge.target
@@ -3170,6 +3288,9 @@ def _band_label_rows(drawn: list, pools: dict, bands: list, faces: dict) -> list
                 k = index[id(band)]
                 rows[k][slot] = max(rows[k][slot], n if slot == 0 else needs.get(target, n))
                 techs[k] = techs[k] or (source, target) in tech_pairs
+    for pair in rows:
+        pair[0] = min(pair[0], LABEL_ROW_KEEP)
+        pair[1] = min(pair[1], LABEL_ROW_KEEP)
     return [(a, b, t, t) for (a, b), t in zip(rows, techs)]
 
 
@@ -3760,8 +3881,13 @@ def render_deployment_svg(model: DiagramModel, order_out: dict[str, list[str]] |
     if outer:
         deploy_obstacles.append((lane_x, lane_top + 15, len("External interactions") * 7 + 4, 12))
     shown = [(n, e) for n, e in enumerate(all_edges) if e.source in rects and e.target in rects]
-    label_rows, _mult = _label_pairs([(n, e) for n, e in shown if e.source != e.target])
-    entrance_rows, _needs = _entrance_rows([(n, e) for n, e in shown if e.source != e.target], faces)
+    non_loop = [(n, e) for n, e in shown if e.source != e.target]
+    label_rows, _mult = _label_pairs(non_loop)
+    target_label_rows, _needs = _target_label_rows(non_loop, faces)
+    edge_by = {number: edge for number, edge in non_loop}
+    source_fit = _fit_label_rows(label_rows, edge_by, False)
+    target_fit = _fit_label_rows(target_label_rows, edge_by, True)
+    show = {number: (number in source_fit, number in target_fit) for number in label_rows}
     in_stubs = _in_stubs(shown, routes)
     tops: dict[int, tuple] = {}
     loop_base: dict[int, tuple] = {}
@@ -3773,16 +3899,17 @@ def render_deployment_svg(model: DiagramModel, order_out: dict[str, list[str]] |
             rx, ry, rw, _rh = rects[edge.source]
             loop_base[number] = (rx + rw - LOGICAL_BOX_W, LOGICAL_BOX_W, ry - lb_bottom - lb_height + 10, in_stubs.get(edge.source, ()))
         elif number in label_rows:
-            k = label_rows[number]
+            ks = source_fit.get(number, 0)
+            rt = target_fit.get(number, 0)
             band_s, band_t = pools[edge.source]["bottom"], pools[edge.target]["top"]
             ps, pt = _pitch(band_s.tech), _pitch(band_t.tech)
-            top_s = band_s.lo + LABEL_PAD + ps * k
+            top_s = band_s.lo + LABEL_PAD + ps * ks
             bottom_t = band_t.hi - rise([edge.target])  # a target's own loops rise under its label
             tops[number] = (
                 ((rects[edge.source][0], rects[edge.source][2], routes[number][0][0]), top_s, _row_h(band_s.tech)),
-                ((rects[edge.target][0], rects[edge.target][2], routes[number][-1][0], in_stubs.get(edge.target, ())), bottom_t - pt * (k + 1 + entrance_rows.get(number, 0)) + LABEL_PAD, _row_h(band_t.tech)),
+                ((rects[edge.target][0], rects[edge.target][2], routes[number][-1][0], in_stubs.get(edge.target, ())), bottom_t - pt * (rt + 1) + LABEL_PAD, _row_h(band_t.tech)),
             )
-    labels = _edge_label_svgs(shown, callout_routes, tops, loop_base, deploy_obstacles)
+    labels = _edge_label_svgs(shown, callout_routes, tops, loop_base, deploy_obstacles, show)
     loop_count = {}
     for number, edge in shown:
         s, t = edge.source, edge.target
