@@ -5694,8 +5694,41 @@ document.addEventListener('click', e => {
   btn.textContent = on ? 'Fit width' : 'Actual size';
 });
 
+// The application section is drawn in the browser from the pattern's service
+// groups and sdpConnections (draft-browser-diagram.js). The generated diagram
+// page stays one click away for the static, printable rendering.
 function _sdpApplicationMarkup(object) {
-  return _sdpDiagramSectionMarkup('sdp-s-application', '01 — Application', 'Logical application diagram', 'logical', object);
+  const page = object.diagramPage;
+  const link = page
+    ? `<a class="sdp-open-full" href="${escapeHtml(page)}" target="_blank" rel="noopener">Open full page &#8599;</a>`
+    : '';
+  return `
+<div class="sdp-section" id="sdp-s-application">
+  <div class="section-head">
+    <div><span class="eyebrow">01 — Application</span><h2>Logical application diagram</h2></div>
+    <div class="sdp-head-tools">${link}</div>
+  </div>
+  <div data-sdp-interactive><p class="sdp-embed-note">Loading diagram&hellip;</p></div>
+</div>`;
+}
+
+function _sdpMountInteractiveDiagram(object) {
+  const slot = pageRoot.querySelector('[data-sdp-interactive]');
+  if (!slot) return;
+  if (!window.DraftSdpDiagram) {
+    slot.innerHTML = '<p class="sdp-embed-note">The interactive diagram script did not load.</p>';
+    return;
+  }
+  try {
+    window.DraftSdpDiagram.mount(slot, object, {
+      lookup: objectLookup,
+      targets: browserData.vocabulary?.deploymentTargets?.values || [],
+      open: id => { if (objectLookup[id]) showDetailView(id); }
+    });
+  } catch (e) {
+    console.error('Interactive SDP diagram failed', e);
+    slot.innerHTML = '<p class="sdp-embed-note">The interactive diagram could not be drawn for this pattern.</p>';
+  }
 }
 function _sdpDeploymentMarkup(object) {
   return _sdpDiagramSectionMarkup('sdp-s-deployment', '02 — Deployment', 'Deployment pattern diagram', 'deployment', object);
@@ -5805,6 +5838,7 @@ function _sdpExtractFigureParts(doc, sectionId) {
   wrap.className = 'sec';
   Array.from(sec.children).forEach(child => {
     if (/^H[1-6]$/.test(child.tagName)) return; // the browser section supplies the heading
+    if (child.classList && child.classList.contains('fig-fit-toggle')) return; // standalone page control; the detail page has its own
     wrap.appendChild(document.importNode(child, true));
   });
   return wrap;
@@ -6018,7 +6052,7 @@ function _sdpConnectionsTableMarkup(vm) {
         ${escapeHtml(toSvc.name || c.to)}
       </span></td>
       <td><span class="proto ${proto}">${escapeHtml(c.protocol || '')}</span></td>
-      <td class="iface-cell">${escapeHtml(c.targetInterface || '')}</td>
+      <td class="iface-cell">${escapeHtml(c.targetListener || c.targetInterface || '')}</td>
       <td class="listener-cell">${escapeHtml(c.targetListener || '')}</td>
       <td class="label-cell">${escapeHtml(c.label || '')}</td>
     </tr>`;
@@ -6152,6 +6186,7 @@ function _sdpDetailMarkup(object) {
 function _sdpAttachHandlers(object, vm) {
   const root = pageRoot;
 
+  _sdpMountInteractiveDiagram(object);
   _sdpLoadDiagramEmbeds(object);
 
   // ── Section nav IntersectionObserver
