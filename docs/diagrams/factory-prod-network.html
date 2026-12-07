@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent Factory production network</title>
+<style>
+:root{--bg:#f5f7fa;--fg:#1a2230;--muted:#586374;--surface:#fff;--line:#9aa6b6;--zone:#eaeff5;--accent:#0b62c4}
+@media (prefers-color-scheme:dark){:root{--bg:#0e131a;--fg:#e4e9f0;--muted:#97a2b3;--surface:#18202b;--line:#3c485a;--zone:#121923;--accent:#5fadff;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 "IBM Plex Sans",system-ui,sans-serif;padding:28px 16px 56px}
+.wrap{max-width:1120px;margin:0 auto}
+h1{font-size:26px;margin:0 0 6px;font-weight:600}
+h2{font-size:17px;margin:28px 0 8px;font-weight:600}
+.lede,.meta{color:var(--muted);font-size:14px;max-width:78ch}
+.meta{margin:0 0 22px}
+img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--zone);font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+code{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Agent Factory production network</h1>
+<p class="meta">AWS account 566332862296 · us-east-1 · cluster factory-prod · verified read-only 2026-12-06 evening America/Phoenix</p>
+<p class="lede">VPC, subnets, route tables, security groups, the load balancer, NAT (there is none), and the three public hosts <code>auth.</code>, <code>api.</code>, and <code>factory.dalesackrider.com</code>. Source: <a href="factory-prod-network.svg">SVG</a>, <a href="factory-prod-network.dot">Graphviz</a>, <a href="../factory-prod-network.md">tables</a>.</p>
+</header>
+<p><img src="factory-prod-network.png" alt="Factory production network diagram showing Cloudflare in front of the ALB, the three public hosts forwarding to the console, the public service subnets with an Internet Gateway and no NAT, and the private agent subnets with a no-egress route table."></p>
+
+<h2>How traffic moves</h2>
+<p class="lede">Users reach the three hosts through Cloudflare. The ALB accepts ports 80 and 443 only from Cloudflare’s published IPv4 ranges, redirects HTTP to HTTPS, and priority 12 forwards all three names to the console on port 3000. The console proxies login, OIDC, <code>/api/v1</code>, and <code>/mcp</code> to <code>control-plane.factory.internal:8088</code>. Service subnets route <code>0.0.0.0/0</code> to an Internet Gateway; there is no NAT gateway. Agent subnets have only a local route and an S3 gateway endpoint.</p>
+
+<h2>Subnets and routes</h2>
+<table>
+<thead><tr><th>Subnet</th><th>AZ</th><th>CIDR</th><th>ID</th><th>Route table</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>factory-prod-service-0</td><td>us-east-1a</td><td>10.42.0.0/24</td><td><code>subnet-0ce818c09382bef3e</code></td><td><code>0.0.0.0/0</code> → IGW</td><td>Public service tier. ALB ENI and the running console task. ECS assigns a public IPv4.</td></tr>
+<tr><td>factory-prod-service-1</td><td>us-east-1b</td><td>10.42.1.0/24</td><td><code>subnet-0afdceb9e1326d74f</code></td><td>same IGW default route</td><td>Public service tier. ALB ENI and the running control-plane task.</td></tr>
+<tr><td>factory-prod-agents-0</td><td>us-east-1a</td><td>10.42.10.0/24</td><td><code>subnet-02ae265d3da89fd49</code></td><td>factory-prod-agents-no-egress (local + S3 gateway)</td><td>Private. No IGW, no NAT. Interface endpoints for ECR, Secrets Manager, Logs, and Bedrock Runtime.</td></tr>
+<tr><td>factory-prod-agents-1</td><td>us-east-1b</td><td>10.42.11.0/24</td><td><code>subnet-0ed9ccfc82d9a4e30</code></td><td>same no-egress table</td><td>Private HA pair. No agent tasks running at this snapshot.</td></tr>
+</tbody>
+</table>
+
+<h2>Security groups and key flows</h2>
+<table>
+<thead><tr><th>Security group</th><th>ID</th><th>Key rules</th></tr></thead>
+<tbody>
+<tr><td>factory-prod-alb</td><td><code>sg-09d34e87b0616dbf6</code></td><td>Inbound TCP 80 and 443 from Cloudflare’s official IPv4 list (15 CIDRs). No IPv6. Egress all.</td></tr>
+<tr><td>factory-prod-control-plane</td><td><code>sg-03ae7eb022cb95a13</code></td><td>Shared by console and control plane. Inbound 3000, 3001, 8088, 8089 from the ALB SG (8088 also from agent and gatekeeper SGs). Egress all.</td></tr>
+<tr><td>factory-prod-agents</td><td><code>sg-0358084eadfbde755</code></td><td>No inbound. Egress only to control-plane :8088, gatekeeper-egress :8081, VPC endpoints :443, the S3 prefix list, VPC DNS, and ECS metadata.</td></tr>
+<tr><td>factory-prod-endpoints</td><td><code>sg-0723824b3c55eaff3</code></td><td>Inbound TCP 443 from <code>10.42.0.0/16</code>.</td></tr>
+</tbody>
+</table>
+
+<table style="margin-top:16px">
+<thead><tr><th>Flow</th><th>Ports</th><th>Path</th></tr></thead>
+<tbody>
+<tr><td>Public ingress</td><td>TCP 80, 443</td><td>User → Cloudflare → IGW → ALB</td></tr>
+<tr><td>auth / api / factory</td><td>TCP 443 → 3000</td><td>ALB HTTPS host-rule priority 12 → console</td></tr>
+<tr><td>Console to control plane</td><td>TCP 8088</td><td><code>http://control-plane.factory.internal:8088</code></td></tr>
+<tr><td>Agent tasks (when running)</td><td>TCP 8088, 8081, 443, 53, 80</td><td>Private subnets → control plane, egress gatekeeper, VPC endpoints, S3, DNS, metadata</td></tr>
+</tbody>
+</table>
+
+<h2>Unverified and notable</h2>
+<ul class="lede">
+<li><strong>Unverified:</strong> public DNS for the three hosts (this account has only the private zone <code>factory.internal</code>). Cloudflare Access policies were not read.</li>
+<li><strong>No NAT gateway.</strong> Service-tier internet egress uses the IGW and public IPv4 on the tasks. Agent subnets have no default route.</li>
+<li>Console and control-plane tasks run in the public service subnets with public IPs. Inbound is limited by security groups.</li>
+<li>The ALB has no AWS WAF association. <code>factory-dashboard.dalesackrider.com</code> is a legacy alias (priority 10) and is still <code>FACTORY_LOGIN_BASE_URL</code>.</li>
+</ul>
+</div>
+</body>
+</html>

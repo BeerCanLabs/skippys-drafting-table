@@ -1,0 +1,80 @@
+// Focused factory-prod network view.
+// Prefer the hand-laid SVG/PNG (render_factory_prod_network.py) for reading.
+// This Graphviz source records the same scope: VPC, subnets, route tables,
+// security groups, ALB, NAT (none), and auth./api./factory.
+//
+// Verified read-only from AWS 566332862296 us-east-1 on 2026-12-06 evening America/Phoenix.
+// Render: dot -Tsvg -o factory-prod-network.graphviz.svg factory-prod-network.dot
+
+digraph factory_prod_network {
+  rankdir=TB;
+  fontname="Helvetica";
+  node [fontname="Helvetica", shape=box, style="rounded,filled", fontsize=10];
+  edge [fontname="Helvetica", fontsize=9];
+  label="Agent Factory production network — vpc-0da08e9cf1d484b35 10.42.0.0/16 — no NAT gateway\nVerified 2026-12-06 evening America/Phoenix. Public DNS unverified.";
+  labelloc=b;
+
+  users [label="Users & operators", fillcolor="#e2e8f0"];
+  cf [label="Cloudflare edge\nALB SG allows official Cloudflare IPv4 only\nPublic DNS: unverified", fillcolor="#ffedd5"];
+  hosts [label="auth.dalesackrider.com  (login / OIDC)\napi.dalesackrider.com  (API / MCP)\nfactory.dalesackrider.com  (console)", fillcolor="#dbeafe"];
+  igw [label="IGW igw-0bc8102065b3a100b\nNo NAT gateway", shape=hexagon, fillcolor="#fef08a"];
+
+  users -> cf -> hosts -> igw [color="#c2410c", label="HTTPS"];
+
+  subgraph cluster_vpc {
+    label="VPC factory-prod  vpc-0da08e9cf1d484b35  10.42.0.0/16";
+    style="rounded,filled";
+    fillcolor="#eff6ff";
+    color="#1d4ed8";
+
+    subgraph cluster_public {
+      label="Public service subnets — route 0.0.0.0/0 → IGW — ECS assignPublicIp=ENABLED";
+      style="rounded,filled";
+      fillcolor="#fffbeb";
+      color="#b45309";
+
+      alb [label="ALB factory-prod  (internet-facing, IPv4)\nSG factory-prod-alb  :80/:443 from Cloudflare IPv4\nHTTPS prio 12: auth, api, factory → console :3000", fillcolor="#dbeafe"];
+
+      subgraph cluster_svc0 {
+        label="us-east-1a  factory-prod-service-0\nsubnet-0ce818c09382bef3e  10.42.0.0/24";
+        style="rounded,filled";
+        fillcolor="#fef3c7";
+        console [label="console :165\n10.42.0.106 :3000\nSG factory-prod-control-plane"];
+        alb_a [label="ALB ENI 10.42.0.46"];
+      }
+      subgraph cluster_svc1 {
+        label="us-east-1b  factory-prod-service-1\nsubnet-0afdceb9e1326d74f  10.42.1.0/24";
+        style="rounded,filled";
+        fillcolor="#fef3c7";
+        cp [label="control-plane :243\n10.42.1.50 :8088\nSG factory-prod-control-plane\ncontrol-plane.factory.internal"];
+        alb_b [label="ALB ENI 10.42.1.232"];
+      }
+    }
+
+    subgraph cluster_private {
+      label="Private agent subnets — RT factory-prod-agents-no-egress — local + S3 gateway only — no IGW, no NAT";
+      style="rounded,filled";
+      fillcolor="#ecfdf5";
+      color="#047857";
+
+      subgraph cluster_ag0 {
+        label="us-east-1a  factory-prod-agents-0\nsubnet-02ae265d3da89fd49  10.42.10.0/24";
+        style="rounded,filled";
+        fillcolor="#d1fae5";
+        vpce [label="Interface endpoints\necr.api, ecr.dkr, secretsmanager,\nlogs, bedrock-runtime\nSG factory-prod-endpoints :443 from 10.42.0.0/16"];
+      }
+      s3 [label="S3 gateway vpce-0be8c05c678a1ab36\npl-63a5400a on the no-egress RT"];
+      agentsg [label="SG factory-prod-agents\nno inbound; egress only to\nCP :8088, egress GK :8081,\nVPCE :443, S3, DNS, metadata"];
+      subgraph cluster_ag1 {
+        label="us-east-1b  factory-prod-agents-1\nsubnet-0ed9ccfc82d9a4e30  10.42.11.0/24";
+        style="rounded,filled";
+        fillcolor="#d1fae5";
+        vpce2 [label="Same endpoints (HA pair)"];
+      }
+    }
+  }
+
+  igw -> alb [color="#c2410c", label=":80/:443"];
+  alb -> console [color="#1d4ed8", label="prio 12 :3000"];
+  console -> cp [color="#0369a1", label=":8088 factory.internal"];
+}

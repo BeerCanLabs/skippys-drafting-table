@@ -78,4 +78,5 @@ notes:
   edge: 'factory-dashboard, factory, auth, api, garrison, and agent-factory.beercanlabs.com answered through Cloudflare (server: cloudflare) on 2026-12-04. Public DNS was not read from Route53 (this account has only the private zone factory.internal); origin records were not read from Cloudflare.'
   provisioning: Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend);
     module not yet packaged as a DRAFT deployablePackage.
-  incomplete: Security group rules and WAF association were not reviewed.
+  incomplete: Other factory services behind this ALB (Garrison, Closing Climb, default-to-control-plane) are documented on the SDP deployment view, not the focused network view.
+  networkView: docs/diagrams/factory-prod-network.html and docs/factory-prod-network.md, verified 2026-12-06 evening America/Phoenix. Security group factory-prod-alb allows TCP 80/443 only from Cloudflare's official IPv4 ranges (15 CIDRs). No IPv6. No AWS WAF is associated with the ALB. There is no NAT gateway in the VPC.
