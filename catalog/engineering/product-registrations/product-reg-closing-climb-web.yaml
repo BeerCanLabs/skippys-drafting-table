@@ -2,6 +2,7 @@ schemaVersion: '1.0'
 uid: 01M1N137Q4-BNT8
 type: product_registration
 name: Closing Climb Web UI
+status: active
 catalogStatus: incomplete
 owner:
   team: real-estate-solutions
@@ -10,6 +11,8 @@ repository:
   provider: github
   url: https://github.com/BeerCanLabs/closing-climb-web
   defaultBranch: main
+  id: 1354682065
+  ownerId: 322817699
 sdpManifest:
   mode: git
   path: .draft/sdp.yaml

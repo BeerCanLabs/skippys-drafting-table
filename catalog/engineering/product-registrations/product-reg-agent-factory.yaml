@@ -2,6 +2,7 @@ schemaVersion: '1.0'
 uid: 01M1N137Q5-AFAC
 type: product_registration
 name: BeerCanLabs Agent Factory
+status: active
 description: >-
   Central product registration for the BeerCanLabs Agent Factory headless autonomous agent
   hosting platform (Headless Neck REST/MCP + OAuth 2.1 AS, Hot-Swappable Heads, 10 Cast
@@ -25,6 +26,8 @@ repository:
   name: agent-factory
   url: https://github.com/BeerCanLabs/agent-factory
   defaultBranch: main
+  id: 1368470524
+  ownerId: 322817699
 sdpManifest:
   mode: git
   path: .draft/sdp.yaml

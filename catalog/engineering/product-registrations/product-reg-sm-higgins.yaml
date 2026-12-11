@@ -2,6 +2,7 @@ schemaVersion: '1.0'
 uid: 01M7GWXKXW-DF11
 type: product_registration
 name: Higgins Submind
+status: active
 description: Higgins estate and executive manager submind, packaged as an Agent Factory cartridge.
 catalogStatus: incomplete
 owner:
@@ -15,6 +16,8 @@ repository:
   provider: github
   url: https://github.com/BeerCanLabs/SM-higgins
   defaultBranch: main
+  id: 1350846923
+  ownerId: 322817699
 notes:
   sdpStatus: No .draft/sdp.yaml in the repository (checked at 95f8b4a). An SDP is needed before this registration
     can be complete.

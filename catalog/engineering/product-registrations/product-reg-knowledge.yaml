@@ -2,11 +2,12 @@ schemaVersion: '1.0'
 uid: 01M7GWXKXW-70GF
 type: product_registration
 name: BeerCanLabs Knowledge Base
+status: active
 description: >-
   BeerCanLabs company knowledge base in Open Knowledge Format, served at
   knowledge.beercanlabs.ai. It holds generic BeerCanLabs concepts only. Deployment-specific
   knowledge (named agents, hosts, and personal setup) lives at knowledge.dalesackrider.com
-  (see product registration dalesackrider.com Knowledge Base).
+  (the dalesackrider/ bundle in this same repository).
 catalogStatus: incomplete
 owner:
   team: platform-ai-team
@@ -15,10 +16,13 @@ tags:
 - knowledge
 - static-site
 - cloudflare-pages
+- dalesackrider
 repository:
   provider: github
   url: https://github.com/BeerCanLabs/knowledge
   defaultBranch: main
+  id: 1410578840
+  ownerId: 322817699
 notes:
   sdpStatus: No .draft/sdp.yaml in the repository. An SDP is needed before this registration
     can be complete.
@@ -29,3 +33,13 @@ notes:
     https://knowledge.beercanlabs.ai/ on 2026-12-04 (America/Phoenix) returned 302 to the
     beercanlabs Cloudflare Access login. It does not use auth.dalesackrider.com.
   correction: The brief said GitHub Pages; the repository has no GitHub Pages site.
+  dalesackriderSite: >-
+    The dalesackrider/ folder in BeerCanLabs/knowledge is the deployment-specific knowledge base
+    for Dale Sackrider's Agent Factory landing zone (named agents, hosts, and personal setup),
+    served at knowledge.dalesackrider.com. It deploys to Cloudflare Pages project
+    dalesackrider-knowledge via CodeBuild project knowledge-ci (buildspec.yml). Sign-in is an
+    OAuth public client of auth.dalesackrider.com (documented in
+    dalesackrider/deployment/hosts-and-auth.md). HTTPS GET on 2026-12-04 (America/Phoenix)
+    returned 302 to https://auth.dalesackrider.com/authorize. No .draft/sdp.yaml in the
+    dalesackrider/ bundle. Merged from the former dalesackrider.com Knowledge Base registration
+    (01M8ZY05PH-BS0Q).
