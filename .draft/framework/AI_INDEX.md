@@ -81,6 +81,7 @@ the selected framework schemas/configurations, provider packs, and workspace YAM
 | docs/design-principles.md | Design Principles | DRAFT is opinionated. |
 | docs/draft-admins-onboarding.md | Draft Admins Onboarding Guide | As a Draft Admin, you own the DRAFT **platform configuration** and **governance layers** inside the repository. |
 | docs/drafting-sessions.md | DraftingSessions | A DraftingSession is a machine-readable record of partial architecture work. |
+| docs/drafting-table-bootstrap.md | Bootstrapping a Drafting Table | Who can set up an adopting company's drafting table for decentralized SDP sync, the minimum GitHub permissions, and t... |
 | docs/draftsman-ai-configuration.md | Draftsman AI Guidance | DRAFT does not include a built-in AI runtime. |
 | docs/draftsman.md | Draftsman Instructions | The Draftsman is an AI architecture-authoring agent for DRAFT. |
 | docs/engineering-onboarding.md | Engineering Onboarding Guide | As an Engineering representative, you are accountable for the **engineering layer** of the architecture catalog. |
@@ -97,6 +98,7 @@ the selected framework schemas/configurations, provider packs, and workspace YAM
 | docs/security-and-compliance-controls.md | Security And Compliance RequirementGroups | DRAFT treats compliance as an explicitly activated authoring and validation layer. |
 | docs/setup-mode.md | Draftsman Setup Mode | Setup mode is the first-run Draftsman conversation for a company DRAFT |
 | docs/shared-services-onboarding.md | Shared Services Onboarding Guide | As a Shared Services representative, you are accountable for the **shared-services layer** of the architecture catalog. |
+| docs/skill-and-command-audit.md | Skill and Slash-Command Audit (#521) | Which /draft verbs and Draftsman skills are kept, changed, added or removed, and the documentation claims that promis... |
 | docs/software-deployment-patterns.md | SoftwareDeploymentPatterns | A SoftwareDeploymentPattern is a declaration that a specific product is intended |
 | docs/standards.md | Deployable Objects | DRAFT previously used the word "Standard" for reusable deployable building |
 | docs/technology-components.md | TechnologyComponents | A TechnologyComponent is a discrete vendor product object. |
@@ -494,6 +496,8 @@ These are sample catalog objects used to validate and demonstrate the framework.
 | templates/drafting-session.yaml.tmpl | Reusable YAML authoring template. |
 | templates/github/drafting-table-receiver.yml.tmpl | DRAFT Framework 1.0 — Central Receiver GitHub Action |
 | templates/github/drafting-table-sync-merge.yml.tmpl | DRAFT Framework 1.0 — Merge a confined sync pull request after validation |
+| templates/github/drafting-table-validate.yml.tmpl | DRAFT Framework 1.0 — Validate the drafting table on every pull request and on the default branch |
+| templates/github/product-repo-draft-ci.yml.tmpl | DRAFT Framework: Team Repository CI (#519) |
 | templates/github/product-repo-sync.yml.tmpl | DRAFT Framework 1.0 — Product Repo Sync GitHub Action |
 | templates/host.yaml.tmpl | Reusable YAML authoring template. |
 | templates/network-service.yaml.tmpl | Reusable YAML authoring template. |
