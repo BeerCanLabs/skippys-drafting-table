@@ -1,0 +1,22 @@
+schemaVersion: '1.0'
+uid: 01M9HEAY4A-Z9DR
+type: product_registration
+name: BeerCanLabs Agent Factory
+status: active
+description: >-
+  BeerCanLabs/submind-aws, the AWS operational deployment repository for BeerCanLabs Agent Factory.
+  It owns and syncs SDP 01M15NEKT7-S14J (factory-prod, us-east-1).
+catalogStatus: complete
+owner:
+  team: platform-ai-team
+  contact: platform-ai@example.com
+repository:
+  provider: github
+  url: https://github.com/BeerCanLabs/submind-aws
+  defaultBranch: main
+  id: 1379138059
+  ownerId: 322817699
+sdpManifest:
+  mode: git
+  path: .draft/sdp.yaml
+  branch: main
