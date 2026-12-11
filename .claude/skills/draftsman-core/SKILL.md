@@ -2,7 +2,7 @@
 name: draftsman-core
 description: Use when an agent answers questions about a company's architecture catalog or authors DRAFT catalog and SDP files. Always load this skill first; it holds the Evidence Discipline and the two capability profiles.
 generated: true
-source_sha256: "b1ce2fc948119ec987d77ffb534c92433e3fe710e73d73f5064c7be050dcb817"
+source_sha256: "6c0c8bf6c9ff34d8f9f4f58e97d7da0cd0ca38366bda24bee04557b85cfa650d"
 ---
 
 # Draftsman Core
@@ -71,3 +71,4 @@ Load the one that matches the request, after this skill:
 - `draftsman-update`: upgrade the vendored framework (Author profile).
 - `draftsman-maturity`: engineering maturity checks for repositories (Author profile).
 - `draftsman-diagram`: the published diagram pages, layout records and Mermaid or C4 text (Author profile).
+- `draftsman-bootstrap`: set up or repair a company's drafting table for automatic product syncs (Author profile).

@@ -23,6 +23,8 @@ DRAFT 1.0 establishes a clean line of demarcation across three content groups:
 
 The product repository is the source of truth for its own content. The central workspace keeps a cached copy, checks it, and publishes it through a pull request. `drafting-table` never holds credentials for product repositories.
 
+Who can set up the drafting table, and how to check it before changing anything: [drafting-table-bootstrap.md](drafting-table-bootstrap.md).
+
 ## How a Sync Works
 
 All of the logic lives in one tested tool, `framework/tools/sdp_sync.py`. The two workflow templates only call it.
@@ -40,7 +42,7 @@ No step puts a payload value into shell text: values reach scripts only through 
 
 ### 1. Central workspace (`drafting-table`)
 
-1. Copy `templates/github/drafting-table-receiver.yml.tmpl` to `.github/workflows/draft-sdp-receiver.yml`. For an unattended merge, also copy `templates/github/drafting-table-sync-merge.yml.tmpl` to `.github/workflows/draft-sdp-sync-merge.yml` on the default branch. The workspace must have the framework vendored at `.draft/framework/` (both workflows run the tools from there).
+1. The drafting table needs `.github/workflows/draft-validate.yml`, `draft-sdp-receiver.yml` and, for an unattended merge, `draft-sdp-sync-merge.yml` on the default branch. A workspace created by `draft-table onboard` (which `install-draft-table.sh` runs) or by the [bootstrap](drafting-table-bootstrap.md) already has all three; an existing workspace adds any that are missing with `python3 .draft/framework/tools/sync_templates.py --workspace .`. They come from `templates/github/drafting-table-validate.yml.tmpl`, `drafting-table-receiver.yml.tmpl` and `drafting-table-sync-merge.yml.tmpl`. The workspace must have the framework vendored at `.draft/framework/` (the workflows run the tools from there).
 2. In **Settings → Actions → General**, enable **Allow GitHub Actions to create and approve pull requests**. Without it, a publish that uses `GITHUB_TOKEN` fails and the product run reports the failure. The receiver App path uses the App's own pull-request permission; leave the setting on so the `GITHUB_TOKEN` path still works.
 3. Optional: set the repository variable `DRAFT_SYNC_AUTO_MERGE` to `true`. With only `GITHUB_TOKEN`, also enable **Allow auto-merge** (Settings → General). That path arms auto-merge and still waits for a human approval when a review is required. To merge with no human review once `validate` is green, follow [Fully automatic merge](#fully-automatic-merge). See [Pull requests and required checks](#pull-requests-and-required-checks).
 
@@ -63,6 +65,7 @@ schemaVersion: '1.0'
 uid: 01M7EXMP01-PR01
 type: product_registration
 name: Absence Management
+status: active
 catalogStatus: complete
 owner:
   team: product-absence-time
@@ -83,12 +86,40 @@ sdpManifest:
 
 * `repository.url` decides which repository may sync this product. Any common GitHub form works (`https://…`, `.git`, `git@github.com:…`); names compare case-insensitively. Exactly one registration may name a repository.
 * `repository.defaultBranch` is **required**: only pushes to that branch can sync.
-* `repository.id` is GitHub's permanent numeric repository id (the OIDC `repository_id` claim). It is optional. When it is set, `receive` rejects a token whose `repository_id` is missing or different, so a repository that was deleted and recreated with the same name cannot sync as this product. A renamed repository still syncs: update `repository.url` to the new name and leave `repository.id` as it was. When it is omitted, `receive` still accepts the name match and the accepted result carries a warning asking a Draft Admin to pin it. Write a positive integer or a decimal digit string with no leading zeros. Look it up with `gh api repos/OWNER/NAME --jq .id`. The receiver never writes this field. Copying the id out of a sync warning would trust whoever sent that sync, so look the id up for the repository you mean to register.
-* `repository.ownerId` is GitHub's permanent numeric owner id (the OIDC `repository_owner_id` claim), from `gh api repos/OWNER/NAME --jq .owner.id`. It is optional and is checked only when set. It does not replace `repository.id`: a new repository in the same organization has a new repository id and the same owner id. The example numbers above are placeholders; replace them with the values GitHub returns, or omit both lines.
+* `status` is `pending`, `active` or `suspended`. Only an `active` registration syncs: `receive` refuses a `pending` one (registered, not yet approved) and a `suspended` one, and tells the product run why. The Draftsman skill writes `status: pending` for a new registration; the Draft Admin who approves it sets `active`, in the same pull request or right after. A registration without `status` is treated as `active` and warns that the missing field is deprecated. Set `status` per file, so one repository of a product can be suspended without touching its siblings.
+* `repository.id` is GitHub's permanent numeric repository id (the OIDC `repository_id` claim). It is **required** for a GitHub registration: validation fails without it (#518). `receive` rejects a token whose `repository_id` is missing or different, so a repository that was deleted and recreated with the same name cannot sync as this product. A renamed repository still syncs: update `repository.url` to the new name and leave `repository.id` as it was. A registration that was merged before this rule and still omits it keeps matching by name in `receive`, with a warning, but the drafting table's validation fails until it is pinned. Write a positive integer or a decimal digit string with no leading zeros. Look it up with `gh api repos/OWNER/NAME --jq .id`. The receiver never writes this field. Copying the id out of a sync warning would trust whoever sent that sync, so look the id up for the repository you mean to register.
+* `repository.ownerId` is GitHub's permanent numeric owner id (the OIDC `repository_owner_id` claim), from `gh api repos/OWNER/NAME --jq .owner.id`. It is required alongside `repository.id`. It does not replace `repository.id`: a new repository in the same organization has a new repository id and the same owner id. The example numbers above are placeholders; replace them with the values GitHub returns.
+
+**A product in several repositories** gets one registration per repository, all opened in one pull request and all with the same `name`, `owner` and `businessContext` (see [product-registration-model.md](proposals/product-registration-model.md)). The repository holding the product's `.draft/sdp.yaml` is the primary and its file is `product-reg-<product>.yaml`; each other repository's file is `product-reg-<product>-<repository>.yaml`.
+
+**Registration policy.** The defaults above can be changed per drafting table in `.draft/workspace.yaml`:
+
+```yaml
+productRegistrations:
+  requirePinnedRepository: true   # false: an unpinned GitHub registration only warns
+  missingStatus: active           # what a registration without status is treated as
+  newStatus: pending              # what the skill and discovery write for a new registration
+```
+
+`framework/tools/registration_policy.py` holds the same defaults and the status list.
+
+**Discovering a product's repositories.** `framework/tools/discover_product.py` does the discovery for the Draftsman skill. Give it every repository of the product, as local clones or `OWNER/NAME`:
+
+```bash
+python3 .draft/framework/tools/discover_product.py \
+  --repo ../absence-api --repo ../absence-worker --repo company/absence-infra \
+  --workspace . --name "Absence Management" --owner-team product-absence-time
+```
+
+For each repository it reads GitHub's permanent ids and default branch (`gh api repos/OWNER/NAME`) and scans the files (locally, or through the Git tree API) for an SDP, DRAFT catalog objects, containers, languages, infrastructure and API definitions. It picks the repository with `.draft/sdp.yaml` as the primary and prints one proposed registration per repository, plus only the questions it could not answer (the owner, the product name if not given, the primary when zero or several repositories have an SDP). Nothing is written until `--write`; `--open-pr` then commits the files on `draft-register/<product>` and opens one pull request whose body lists every repository with its pins. A repository that is already registered is left unchanged, so a rerun adds only what is missing, and an existing branch stops it rather than being overwritten.
 
 ### 4. Product repository
 
-1. Copy `templates/github/product-repo-sync.yml.tmpl` to `.github/workflows/draft-sync.yml`. Its job already has `permissions: id-token: write` (for the OIDC token) and `contents: read`.
+1. Copy **one** of the two product templates to `.github/workflows/`:
+   * `templates/github/product-repo-draft-ci.yml.tmpl` as `draft.yml`, the **team CI workflow** (recommended, see [Team Repository CI](#team-repository-ci)): drift check and preview on pull requests, then the sync and the YAML pull request on the default branch.
+   * `templates/github/product-repo-sync.yml.tmpl` as `draft-sync.yml`: the sync alone, on pushes that change `.draft/`.
+
+   Both sync jobs have `permissions: id-token: write` (for the OIDC token) and `contents: read`, and use the same pack, dispatch and await steps. Do not install both: each would sync the same commit.
 2. Optional repository variables:
    * `DRAFT_FRAMEWORK_REF`: the framework tag the sender's tool is checked out at (default `main`). Pin it to the central workspace's framework version.
    * `DRAFT_SYNC_AWAIT_MINUTES`: how long the run waits for the central result (default 20).
@@ -111,6 +142,35 @@ serviceGroups:
       - ref: 01M7EXMP02-PC01
         diagramTier: application
 ```
+
+## Team Repository CI
+
+`templates/github/product-repo-draft-ci.yml.tmpl` (workflow **DRAFT**) runs `framework/tools/team_ci.py` in the product team's repository (#519):
+
+| Job (check name) | When | What it does |
+| --- | --- | --- |
+| **DRAFT YAML drift** | Pull requests (also when labels change) | Flags a change to component paths (sources, Dockerfiles, compose, Terraform, Helm, Kubernetes, deploy and infra folders, OpenAPI and proto files, package manifests) that comes without a change to `.draft/sdp.yaml` or `.draft/catalog/`. A warning by default; `mode: fail` fails the check. The `draft-no-change` label records that the architecture did not change. |
+| **DRAFT preview** | Pull requests and pushes | Checks out the drafting table read-only with the dispatch App token, applies this commit's YAML to a temporary copy the way `receive` stores a sync (registration and its `status`, ownership, references), and runs the drafting table's full `validate.py`. Skipped with a notice when the App secret is not available, for example on a pull request from a fork. |
+| Sync DRAFT YAML to the drafting table | Pushes to the default branch, after the preview passes | When the push changed the DRAFT YAML: the same pack, dispatch and await steps as `product-repo-sync.yml.tmpl`. The receiver App then opens and auto-merges the sync pull request on the drafting table, shown as `<receiver-app-slug>[bot]`. |
+| Open the DRAFT YAML pull request | Pushes to the default branch | When components changed without YAML and the merged pull request had no `draft-no-change` label: opens a pull request from `draft-yaml/<sha>` that lists the unreviewed paths in `.draft/review.yaml` and asks the team to update the YAML on that branch, or to merge it as is to record the review. Later drift is added to the open pull request with new commits; nothing is force-pushed. |
+
+Make the drift or preview check required with a ruleset on the product repository if the team wants it to block merges. Rename the checks with the repository variables `DRAFT_DRIFT_CHECK_NAME` and `DRAFT_PREVIEW_CHECK_NAME`; a required check must then use the new name.
+
+**Settings.** The YAML pull request uses the workflow's `GITHUB_TOKEN` (`contents: write`, `pull-requests: write`) and needs **Allow GitHub Actions to create and approve pull requests** on the product repository. Its commits are authored as `github-actions[bot]`, the same identity `sdp_sync.py` commits with; the sync commits on the drafting table also stay `github-actions[bot]`.
+
+**Tunables** live in the product repository's `.draft/ci.yaml`; every key is optional and defaults to the value in `team_ci.DEFAULTS`:
+
+```yaml
+mode: warn                      # warn | fail (pull requests only; a push is never failed)
+componentPaths: [ "src/**", "**/Dockerfile", "**/*.tf" ]   # replaces the default list
+ignorePaths: [ "**/*.md", "docs/**", "tests/**" ]
+draftPaths: [ ".draft/sdp.yaml", ".draft/catalog/**" ]
+acknowledgeLabel: draft-no-change
+reviewFile: .draft/review.yaml
+yamlBranchPrefix: draft-yaml/
+```
+
+`.draft/review.yaml` is not sent to the drafting table: `pack` sends only `.draft/sdp.yaml` and `.draft/catalog/`.
 
 ## Tokens and Permissions
 
@@ -164,7 +224,7 @@ Accepted files are stored under `.draft/external_sdps/<owner>__<name>/` (lowerca
   catalog/...                 # from .draft/catalog/..., same relative paths
 ```
 
-Each sync replaces the folder as a snapshot, so a file removed from the product repository disappears from the cache. `validate.py` and the indexes read these folders with the rest of the workspace.
+Each sync replaces the folder as a snapshot, so a file removed from the product repository disappears from the cache. Every tool that reads the workspace loads these folders with the rest of it: `validate.py`, `generate_browser.py`, `generate_indexes.py`, `generate_c4.py`, `generate_backstage.py` and `repair_uids.py`. `repair_uids.py` treats the cache as read-only: synced UIDs count as used, so a new UID never collides with a product's, but it never rewrites a cached file. Fix a product's UIDs in the product repository and sync again.
 
 ## Pull Requests and Required Checks
 
@@ -199,7 +259,7 @@ Create a GitHub App used only by the central receiver:
 * **Install it on the central repository only.**
 * Store the App ID as the repository secret `DRAFT_RECEIVER_APP_ID` and the private key (the whole PEM) as `DRAFT_RECEIVER_APP_PRIVATE_KEY`. Set both, or neither. If only one is set, the receiver run fails instead of falling back in silence.
 
-Copy the current `templates/github/drafting-table-receiver.yml.tmpl` over `.github/workflows/draft-sdp-receiver.yml`, and `templates/github/drafting-table-sync-merge.yml.tmpl` over `.github/workflows/draft-sdp-sync-merge.yml`. When both secrets are set, before it stores the payload, the receiver:
+Copy the current `templates/github/drafting-table-receiver.yml.tmpl` over `.github/workflows/draft-sdp-receiver.yml`, and `templates/github/drafting-table-sync-merge.yml.tmpl` over `.github/workflows/draft-sdp-sync-merge.yml`, or write both with `sync_templates.py` (see [Validation workflow name](#validation-workflow-name)). When both secrets are set, before it stores the payload, the receiver:
 
 1. Mints an installation token with `actions/create-github-app-token`, scoped to this repository, with contents write and pull-requests write. The token step runs before checkout.
 2. Passes that token to `actions/checkout` as `token:` and leaves credential persistence on. `sdp_sync.py publish` force-pushes with the credentials checkout saved, not with `GH_TOKEN`. A `GITHUB_TOKEN` push's `pull_request` `synchronize` run is held for **Approve workflows to run** and does not go green unattended. The App token runs it without that prompt. If minting fails, checkout, Python setup, and the PyYAML install still run (`if: always()`), and checkout uses `GITHUB_TOKEN`. The report step can then import PyYAML and write the job summary. The token step is pinned to a commit of `actions/create-github-app-token` (the same pin is in the dispatch template and in **DRAFT Sync Pull Request Merge**), because that step receives the App private key.
@@ -221,7 +281,18 @@ A bypass actor skips every rule in its ruleset, including a required status chec
 
 Set the repository variable `DRAFT_SYNC_AUTO_MERGE` to `true`. **Allow auto-merge** is only for the `GITHUB_TOKEN` path that arms `gh pr merge --auto`. The receiver App calls `PUT /repos/{owner}/{repo}/pulls/{n}/merge` with `merge_method=squash` and `sha` set to the validated head. That call needs Contents write on the App token, and it honors the bypass. Auto-merge does not, so the pull request would stay `REVIEW_REQUIRED`.
 
-**DRAFT Sync Pull Request Merge** runs when the validation workflow completes with success (`workflow_run`). It uses concurrency group `draft-sdp-merge` (`cancel-in-progress: false`), separate from `draft-sdp-sync`, so one product's validation does not block the next sync and two merges do not race on the regenerated indexes. It checks out the default branch only, never the pull request head. It mints the receiver App token (contents write and pull-requests write) and reads `app-slug`. The validating run's `workflow_run.actor` must be `<app-slug>[bot]`. For a `synchronize` run, that account pushed the commit. For an `opened` run, `workflow_run.actor` is the account that opened the pull request, not the account that pushed the tip. `publish` therefore records the commit it force-pushed and, after it creates or edits the pull request, reads the branch tip and the pull request head. If either is a different commit, it comments on that pull request, closes it, tries to cancel in-progress and queued **Validate Catalog** runs for the other commit, force-pushes its own commit again, and fails. Closing the pull request is what stops **DRAFT Sync Pull Request Merge** from merging that commit, because the merge only accepts an open pull request. The cancel uses the same token as `publish` and looks for runs of the workflow named by `--validate-workflow` or `DRAFT_VALIDATE_WORKFLOW`, default `Validate Catalog`, including runs whose status or conclusion is `action_required`. The name is the workflow's display name and must match `[A-Za-z0-9][A-Za-z0-9 ._-]{0,200}`; a name that does not match skips the cancel, and the pull request is still closed and the receiver commit restored. The merge template passes that name from `VALIDATE_WORKFLOW`, which must stay the same string as its `workflows:` list, and the receiver's publish step passes the same name. That token has contents write and pull-requests write, not Actions write, so GitHub may refuse the cancel. A refused cancel does not change the failure, and a validation that already finished can still have started a merge. This does not stop the other token from pushing `draft-sync/**`. **Ruleset C remains required.** `triggering_actor` is whoever started the latest attempt and changes on a re-run, so it is not used. `sdp_sync.py merge` checks the actor again. A pull request opened by anyone else, including an older sync pull request from `github-actions[bot]`, is a logged skip, not a failed job. That skip, and a skip because the shared index files are not a fresh generation, each post one pull request comment: the head was not auto-merged and must not be merged by hand without a new sync. A later run for the same head sees that comment, only when `<app-slug>[bot]` wrote it, and does not post it again; a new head is warned about again. `sdp_sync.py merge` then fetches `draft-sync/<product>`, refuses a fork, refuses a head SHA that is not the SHA that just validated, and refuses a diff that is not confined to that product's cache folder plus the regenerated `docs/assets/draft-indexes.json` and `.draft/AI_INDEX.md`. The old flat file `.draft/external_sdps/<owner>_<name>.yaml` counts only when the diff deletes it: the same path is shared by different `owner/name` pairs, so an add or edit must not merge. If the pull request is behind the default branch, merge calls `PUT /repos/{owner}/{repo}/pulls/{n}/update-branch` with `expected_head_sha` set to the validated SHA and `update_method=merge`, and does not merge. That update merges the default branch into the sync branch, so the new head has two parents. `docs/assets/draft-indexes.json` and `.draft/AI_INDEX.md` can be a blend of the two sides rather than a fresh generation. The update is an App push, so `validate` runs again and `workflow_run.actor` is still the App. On that next success, before merging, `sdp_sync.py merge` checks the head out in a temporary worktree. When the head has more than one parent, it regenerates those two files with the trusted generators from the default-branch checkout (`generate_indexes.py` and `generate_ai_index.py`) and compares them with the head. If they differ, or the generators cannot be run, the merge is skipped and the job stays green. The next sync from that product rebuilds `draft-sync/<product>` on the current default branch and writes fresh indexes. The updated head is not rewritten in place, because that commit would not be the commit `validate` passed. A head with one parent is the receiver's own sync commit and is merged without that comparison. A multi-parent head whose shared index files match the generators is merged at that exact SHA. A 409 that says the head moved, or an `update-branch` HTTP 422 that names `expected_head_sha`, is left for the newer run. Any other API error fails the job. A change outside the cache folder stays open for a human. If the `workflows:` list does not match the validation workflow's `name:`, the merge never starts; change that one line.
+**DRAFT Sync Pull Request Merge** runs when the validation workflow completes with success (`workflow_run`). It uses concurrency group `draft-sdp-merge` (`cancel-in-progress: false`), separate from `draft-sdp-sync`, so one product's validation does not block the next sync and two merges do not race on the regenerated indexes. It checks out the default branch only, never the pull request head. It mints the receiver App token (contents write and pull-requests write) and reads `app-slug`. The validating run's `workflow_run.actor` must be `<app-slug>[bot]`. For a `synchronize` run, that account pushed the commit. For an `opened` run, `workflow_run.actor` is the account that opened the pull request, not the account that pushed the tip. `publish` therefore records the commit it force-pushed and, after it creates or edits the pull request, reads the branch tip and the pull request head. If either is a different commit, it comments on that pull request, closes it, tries to cancel in-progress and queued **Validate Catalog** runs for the other commit, force-pushes its own commit again, and fails. Closing the pull request is what stops **DRAFT Sync Pull Request Merge** from merging that commit, because the merge only accepts an open pull request. The cancel uses the same token as `publish` and looks for runs of the workflow named by `--validate-workflow` or `DRAFT_VALIDATE_WORKFLOW`, default `Validate Catalog`, including runs whose status or conclusion is `action_required`. The name is the workflow's display name and must match `[A-Za-z0-9][A-Za-z0-9 ._-]{0,200}`; a name that does not match skips the cancel, and the pull request is still closed and the receiver commit restored. The merge template passes that name from `VALIDATE_WORKFLOW`, which must stay the same string as its `workflows:` list, and the receiver's publish step passes the same name. That token has contents write and pull-requests write, not Actions write, so GitHub may refuse the cancel. A refused cancel does not change the failure, and a validation that already finished can still have started a merge. This does not stop the other token from pushing `draft-sync/**`. **Ruleset C remains required.** `triggering_actor` is whoever started the latest attempt and changes on a re-run, so it is not used. `sdp_sync.py merge` checks the actor again. A pull request opened by anyone else, including an older sync pull request from `github-actions[bot]`, is a logged skip, not a failed job. That skip, and a skip because the shared index files are not a fresh generation, each post one pull request comment: the head was not auto-merged and must not be merged by hand without a new sync. A later run for the same head sees that comment, only when `<app-slug>[bot]` wrote it, and does not post it again; a new head is warned about again. `sdp_sync.py merge` then fetches `draft-sync/<product>`, refuses a fork, refuses a head SHA that is not the SHA that just validated, and refuses a diff that is not confined to that product's cache folder plus the regenerated `docs/assets/draft-indexes.json` and `.draft/AI_INDEX.md`. The old flat file `.draft/external_sdps/<owner>_<name>.yaml` counts only when the diff deletes it: the same path is shared by different `owner/name` pairs, so an add or edit must not merge. If the pull request is behind the default branch, merge calls `PUT /repos/{owner}/{repo}/pulls/{n}/update-branch` with `expected_head_sha` set to the validated SHA and `update_method=merge`, and does not merge. That update merges the default branch into the sync branch, so the new head has two parents. `docs/assets/draft-indexes.json` and `.draft/AI_INDEX.md` can be a blend of the two sides rather than a fresh generation. The update is an App push, so `validate` runs again and `workflow_run.actor` is still the App. On that next success, before merging, `sdp_sync.py merge` checks the head out in a temporary worktree. When the head has more than one parent, it regenerates those two files with the trusted generators from the default-branch checkout (`generate_indexes.py` and `generate_ai_index.py`) and compares them with the head. If they differ, or the generators cannot be run, the merge is skipped and the job stays green. The next sync from that product rebuilds `draft-sync/<product>` on the current default branch and writes fresh indexes. The updated head is not rewritten in place, because that commit would not be the commit `validate` passed. A head with one parent is the receiver's own sync commit and is merged without that comparison. A multi-parent head whose shared index files match the generators is merged at that exact SHA. A 409 that says the head moved, or an `update-branch` HTTP 422 that names `expected_head_sha`, is left for the newer run. Any other API error fails the job. A change outside the cache folder stays open for a human. If the `workflows:` list does not match the validation workflow's `name:`, the merge never starts. GitHub does not expand expressions in `workflows:`, so the name is written into the copied files: render both workflows with `python3 .draft/framework/tools/sync_templates.py --validate-workflow "<name>"` (see [Validation workflow name](#validation-workflow-name)).
+
+### Validation workflow name
+
+Three settings must carry the drafting table's validation workflow display name (its `name:`): the merge workflow's `workflow_run` `workflows:` list, its `VALIDATE_WORKFLOW`, and the receiver publish step's `VALIDATE_WORKFLOW`. The templates ship with `Validate Catalog`, the name on this framework repository. A drafting table whose validation workflow has another name (for example `Validate DRAFT Workspace`) renders both files with that name:
+
+```bash
+python3 .draft/framework/tools/sync_templates.py --workspace . --validate-workflow "Validate DRAFT Workspace"
+python3 .draft/framework/tools/sync_templates.py --workspace . --validate-workflow "Validate DRAFT Workspace" --check
+```
+
+The first command writes `.github/workflows/draft-sdp-receiver.yml` and `.github/workflows/draft-sdp-sync-merge.yml`, and leaves a file that already matches untouched. `--check` writes nothing and exits 1 when either file is missing or differs. The name follows the same rule `sdp_sync.py` applies to `--validate-workflow`. Ruleset A still requires the check (job) name the workflow reports, which is separate from the workflow name.
 
 ### Registration is the main gate on receive
 
@@ -261,7 +332,10 @@ Deleting `.draft/sdp.yaml` from the product repository sends a `delete`. The rec
 | `the OIDC token's repository_id is …, not … pinned` | The sending repository is not the pinned GitHub repository. A recreated repository cannot sync as this product. After a rename, update `repository.url` and keep `repository.id`. |
 | `the OIDC token's repository_owner_id is …, not … pinned` | `repository.ownerId` does not match the token. Update it when the repository's owner changed, and keep `repository.id`. |
 | `repository.id … is not a GitHub id` / `repository.ownerId … is not a GitHub id` | Set the field to the positive integer from `gh api`, or remove it. |
-| `repository.id is not pinned` | Warning only; the sync was accepted. Pin `repository.id` and `repository.ownerId` on the registration. |
+| `repository.id is not pinned` | Warning only; the sync was accepted. Pin `repository.id` and `repository.ownerId` on the registration; validation fails until you do. |
+| `ProductRegistration … is pending` | The registration is not approved to sync yet. A Draft Admin sets `status: active`, then rerun the product's sync. |
+| `ProductRegistration … is suspended` | Syncs from this repository are switched off. A Draft Admin sets `status: active` to resume. |
+| `… has no status; it is treated as 'active'` | Warning only. Add `status: active` to the registration. |
 | `the payload carries no OIDC token` / `old sdp_content format` | Update the product's sync workflow from the current template. |
 | `the OIDC token is for audience …, not this central workspace` | `DRAFT_CENTRAL_REPO_NAME` names a different central repository. |
 | `the OIDC token has expired` | The receiver was queued too long; re-run the product's sync workflow. |
@@ -282,7 +356,7 @@ Deleting `.draft/sdp.yaml` from the product repository sends a `delete`. The rec
 
 The original templates sent only `.draft/sdp.yaml` as a JSON string, wrote it to a flat file `.draft/external_sdps/<owner>_<name>.yaml`, and committed straight to the central default branch. To upgrade:
 
-1. **Register every syncing product** with `repository.url` and `repository.defaultBranch` (above). Unregistered products are rejected. Set `repository.id` and `repository.ownerId` from `gh api repos/OWNER/NAME` when you can. Until `repository.id` is set, syncs are accepted with a warning and still match by name.
+1. **Register every syncing product** with `repository.url` and `repository.defaultBranch` (above). Unregistered products are rejected. Set `repository.id` and `repository.ownerId` from `gh api repos/OWNER/NAME`; validation fails without them. Set `status: active` when the product may sync.
 2. **Check content ownership.** Products must not sync copies of objects the central catalog already holds; reference them instead. Every UID a product's files mention must resolve.
 3. **Update the central receiver first** from the current template, and enable the pull-request setting. From then on, products on the old template are rejected with a request to update.
 4. **Update each product repository's workflow** from the current template. No new secrets are needed.
@@ -291,4 +365,4 @@ The original templates sent only `.draft/sdp.yaml` as a JSON string, wrote it to
 ## Capability Profiles
 
 * **Query profile**: Strictly read-only. Queries pre-compiled `catalog_indexes.json` to answer questions about architecture, ports, DB engines, and dependencies. Directs engineers to the Author profile for authoring.
-* **Author profile**: Interactively scaffolds `.draft/sdp.yaml`, runs validation, and helps engineers edit product architecture directly inside their code repos.
+* **Author profile**: Scans the code repository first and proposes `.draft/sdp.yaml`, asks only what the code does not show, validates with `team_ci.py preview` against a drafting table checkout, and helps engineers edit product architecture directly inside their code repos.
