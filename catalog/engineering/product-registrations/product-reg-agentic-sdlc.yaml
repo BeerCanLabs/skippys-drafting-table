@@ -2,6 +2,7 @@ schemaVersion: '1.0'
 uid: 01M7GWXKXW-TTMR
 type: product_registration
 name: Agentic SDLC Fleet
+status: active
 description: Governed multi-agent SDLC fleet (conductor, coder, juror, PR reviewer) packaged as Agent
   Factory cartridges.
 catalogStatus: incomplete
@@ -16,6 +17,8 @@ repository:
   provider: github
   url: https://github.com/BeerCanLabs/agentic-sdlc
   defaultBranch: main
+  id: 1429868940
+  ownerId: 322817699
 notes:
   sdpStatus: No .draft/sdp.yaml in the repository (checked at 6c75e89). An SDP is needed before this registration
     can be complete.

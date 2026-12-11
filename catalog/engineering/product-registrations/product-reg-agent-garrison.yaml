@@ -2,6 +2,7 @@ schemaVersion: '1.0'
 uid: 01M7QCKQX8-V20K
 type: product_registration
 name: Agent Garrison
+status: active
 description: >-
   3D autonomous agent command-and-control center and forward operating base consuming the
   BeerCanLabs Agent Factory Headless Neck.
@@ -20,6 +21,8 @@ repository:
   name: agent-garrison
   url: https://github.com/BeerCanLabs/agent-garrison
   defaultBranch: main
+  id: 1368470634
+  ownerId: 322817699
 notes:
   deployment: >-
     Deployed as ECS service garrison (01M7GWXKXW-Z0Z4) on shared ECS cluster factory-prod in
