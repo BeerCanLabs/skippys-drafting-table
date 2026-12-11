@@ -17289,12 +17289,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[4].deployableObjects[2].ref"
-        },
-        {
           "source": "01M7QCKQX8-MBBY",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[4].deployableObjects[2].ref"
         },
         {
           "source": "1MGD05YPYX-39QQ",
@@ -17451,12 +17451,12 @@ window.DRAFT_BROWSER_DATA = {
           "path": "owner.ref"
         },
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[4].deployableObjects[5].ref"
-        },
-        {
           "source": "01M8NH524D-5R1C",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[4].deployableObjects[5].ref"
         },
         {
           "source": "0N2ZJ7B3H6-3JKN",
@@ -17597,12 +17597,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[4].deployableObjects[0].ref"
-        },
-        {
           "source": "01M7KQAQCD-XTFV",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[4].deployableObjects[0].ref"
         },
         {
           "source": "PQVGPZ3N7F-95K7",
@@ -17742,12 +17742,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[4].deployableObjects[4].ref"
-        },
-        {
           "source": "01M7KQAQCD-RGE7",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[4].deployableObjects[4].ref"
         },
         {
           "source": "XVK972KEXM-QJ4V",
@@ -17888,12 +17888,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[4].deployableObjects[3].ref"
-        },
-        {
           "source": "01M7QCKQX8-V5TC",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[4].deployableObjects[3].ref"
         },
         {
           "source": "74WW0N0X6H-X8S7",
@@ -18036,12 +18036,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[4].deployableObjects[1].ref"
-        },
-        {
           "source": "01M7KQAQCD-ZD19",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[4].deployableObjects[1].ref"
         },
         {
           "source": "3KWF9A6P5T-RFCT",
@@ -18886,12 +18886,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[1].ref"
-        },
-        {
           "source": "01M7QD4DVC-5MJX",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[1].ref"
         },
         {
           "source": "1PTBYR71K5-FDMH",
@@ -19032,12 +19032,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[5].deployableObjects[1].ref"
-        },
-        {
           "source": "01M7QD4DVC-GYVQ",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[5].deployableObjects[1].ref"
         },
         {
           "source": "444V8ZYGJW-FTH2",
@@ -19175,16 +19175,16 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[2].ref"
-        },
-        {
           "source": "01M7QD4DVC-F9GQ",
           "path": "target"
         },
         {
           "source": "01M7QD4DVC-2JWW",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[2].ref"
         },
         {
           "source": "KYSWRVSZF7-H60Q",
@@ -19339,10 +19339,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[3].ref"
-        },
-        {
           "source": "01M8NH524D-5R1C",
           "path": "source"
         },
@@ -19353,6 +19349,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7QD4DVC-WYD1",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[3].ref"
         },
         {
           "source": "1ZGY58ZPYQ-1TC3",
@@ -19698,10 +19698,6 @@ window.DRAFT_BROWSER_DATA = {
           "path": "owner.ref"
         },
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[2].deployableObjects[0].ref"
-        },
-        {
           "source": "01M8ZY05PH-M0NW",
           "path": "target"
         },
@@ -19720,6 +19716,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-GQNC",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[2].deployableObjects[0].ref"
         },
         {
           "source": "K3K6BX46KE-5MV9",
@@ -19954,10 +19954,6 @@ window.DRAFT_BROWSER_DATA = {
           "path": "runtimeSpec.dependencies[1].ref"
         },
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[0].ref"
-        },
-        {
           "source": "01M7QD4DVC-GYVQ",
           "path": "target"
         },
@@ -20048,6 +20044,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7QD4DVC-YZRW",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[0].ref"
         },
         {
           "source": "ZA4E6M9Z1H-V5Q2",
@@ -20445,16 +20445,16 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[1].deployableObjects[2].ref"
-        },
-        {
           "source": "01M7QD4DVC-8154",
           "path": "source"
         },
         {
           "source": "01M7QD4DVC-D9A0",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[1].deployableObjects[2].ref"
         },
         {
           "source": "RKWVMXHNY6-6ZMF",
@@ -20609,10 +20609,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[1].deployableObjects[1].ref"
-        },
-        {
           "source": "01M7KQAQCD-HNYQ",
           "path": "target"
         },
@@ -20655,6 +20651,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-BE9V",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[1].deployableObjects[1].ref"
         },
         {
           "source": "HZPHDW059V-S1NS",
@@ -20900,10 +20900,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[1].deployableObjects[0].ref"
-        },
-        {
           "source": "01M7KQAQCD-CWYV",
           "path": "target"
         },
@@ -20918,6 +20914,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-1AM0",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[1].deployableObjects[0].ref"
         },
         {
           "source": "TGH5YT0GBB-SQPY",
@@ -21090,10 +21090,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[3].deployableObjects[2].ref"
-        },
-        {
           "source": "01M7QAG5KJ-2PKT",
           "path": "source"
         },
@@ -21108,6 +21104,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7QD4DVC-7HK8",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[3].deployableObjects[2].ref"
         },
         {
           "source": "Q5XVR9WN2T-MBBQ",
@@ -21281,10 +21281,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[3].deployableObjects[1].ref"
-        },
-        {
           "source": "01M7QAG5KJ-DF1H",
           "path": "source"
         },
@@ -21295,6 +21291,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-RGE7",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[3].deployableObjects[1].ref"
         },
         {
           "source": "NVQSCVAQC5-D67Y",
@@ -21453,16 +21453,16 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[9].ref"
-        },
-        {
           "source": "01M7KQAQCD-Z7TV",
           "path": "source"
         },
         {
           "source": "01M7QD4DVC-3K3H",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[9].ref"
         },
         {
           "source": "0APN7KVKPK-VJ7N",
@@ -21611,10 +21611,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[4].ref"
-        },
-        {
           "source": "01M7QD4DVC-80P6",
           "path": "target"
         },
@@ -21625,6 +21621,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7QAES9Q-95DZ",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[4].ref"
         },
         {
           "source": "V3ZBQSQQY0-H9WJ",
@@ -21788,10 +21788,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[5].ref"
-        },
-        {
           "source": "01M7QD4DVC-6K7H",
           "path": "target"
         },
@@ -21806,6 +21802,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-XTFV",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[5].ref"
         },
         {
           "source": "M7HT8MY4PY-Z2PV",
@@ -22086,10 +22086,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[6].ref"
-        },
-        {
           "source": "01M7QD4DVC-W1A6",
           "path": "target"
         },
@@ -22100,6 +22096,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7QD4DVC-SPJP",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[6].ref"
         },
         {
           "source": "NPE2KFQXPY-WXYR",
@@ -22261,10 +22261,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[7].ref"
-        },
-        {
           "source": "01M7QD4DVC-VS9V",
           "path": "target"
         },
@@ -22283,6 +22279,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-4GN2",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[7].ref"
         },
         {
           "source": "CCMFRA93GV-JPV5",
@@ -22467,10 +22467,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[3].deployableObjects[0].ref"
-        },
-        {
           "source": "01M7QD4DVC-HM6P",
           "path": "target"
         },
@@ -22485,6 +22481,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-BE9V",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[3].deployableObjects[0].ref"
         },
         {
           "source": "N42482MC9H-V4TZ",
@@ -22657,12 +22657,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[8].ref"
-        },
-        {
           "source": "01M7QD4DVC-YZRW",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[8].ref"
         },
         {
           "source": "HJDNJZ1HEN-J6N1",
@@ -23473,28 +23473,23 @@ window.DRAFT_BROWSER_DATA = {
       "inboundRelationships": []
     },
     {
-      "id": "01M15NEKT7-S14J",
-      "uid": "01M15NEKT7-S14J",
-      "name": "BeerCanLabs Agent Factory Deployment Pattern",
-      "aliases": [
-        "Skippy's Submind Agent Factory Deployment Pattern",
-        "BeerCanLabs Agent Factory"
-      ],
-      "type": "software_deployment_pattern",
-      "typeLabel": "SoftwareDeploymentPattern",
-      "filterType": "software_deployment_pattern",
+      "id": "01M9HEAY4A-Z9DR",
+      "uid": "01M9HEAY4A-Z9DR",
+      "name": "BeerCanLabs Agent Factory",
+      "aliases": [],
+      "type": "product_registration",
+      "typeLabel": "Product Registration",
+      "filterType": "product_registration",
       "category": "",
       "deliveryModel": "",
       "domain": "",
-      "description": "Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).",
+      "description": "BeerCanLabs/submind-aws, the AWS operational deployment repository for BeerCanLabs Agent Factory. It owns and syncs SDP 01M15NEKT7-S14J (factory-prod, us-east-1).",
       "icon": "",
-      "version": "2.1.0",
-      "catalogStatus": "incomplete",
-      "lifecycleStatus": "preferred",
-      "status": "",
-      "businessContext": {
-        "productFamily": "Skippy / Agent Factory"
-      },
+      "version": "",
+      "catalogStatus": "complete",
+      "lifecycleStatus": "unknown",
+      "status": "active",
+      "businessContext": {},
       "product": "",
       "runsOn": "",
       "subtype": "",
@@ -23509,74 +23504,7 @@ window.DRAFT_BROWSER_DATA = {
       "patchingOwner": "",
       "complianceCerts": [],
       "requirementGroups": [],
-      "requirementImplementations": [
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-expand-contract-migrations",
-          "status": "not-compliant",
-          "notes": "The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW."
-        },
-        {
-          "requirementGroup": "01M15XYZXT-KTJA",
-          "requirementId": "req-asvs-parameterized-queries",
-          "status": "satisfied",
-          "notes": "Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-no-gate-suppressions",
-          "status": "not-compliant",
-          "notes": "packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-rollback-mechanism",
-          "status": "not-compliant",
-          "notes": "Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-l3-composable-iac",
-          "status": "not-compliant",
-          "notes": "Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-l3-ephemeral-preview-environments",
-          "status": "not-compliant",
-          "notes": "No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-l3-json-structured-logging",
-          "status": "not-compliant",
-          "notes": "Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-l3-slo-error-budget",
-          "status": "not-compliant",
-          "notes": "No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-l3-zero-downtime-deployment",
-          "status": "not-compliant",
-          "notes": "Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-l3-automated-security-gates",
-          "status": "not-compliant",
-          "notes": "No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV."
-        },
-        {
-          "requirementGroup": "01M15XYZXT-KTJA",
-          "requirementId": "req-asvs-third-party-component-security",
-          "status": "not-compliant",
-          "notes": "No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV."
-        }
-      ],
+      "requirementImplementations": [],
       "dataLeavesInfrastructure": null,
       "dataResidencyCommitment": "",
       "dpaNotes": "",
@@ -23590,708 +23518,24 @@ window.DRAFT_BROWSER_DATA = {
       "definitionOwner": {},
       "provider": {},
       "authority": {},
-      "shape": "star",
-      "color": "#1f8a5b",
-      "source": "catalog/engineering/software-deployment-patterns/sdp-agent-factory.yaml",
-      "tags": [
-        "software-deployment-pattern",
-        "agent-factory",
-        "aws",
-        "ecs-fargate",
-        "headless-neck",
-        "mcp",
-        "oauth21"
-      ],
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/product-registrations/product-reg-submind-aws.yaml",
+      "tags": [],
       "ardCategory": "",
       "internalComponents": [],
-      "notes": {
-        "verification": "Verified read-only on 2026-11-15, 2026-11-18, and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory kernel and console images are tagged 0198d34 (control-plane:243 and gatekeeper-egress:158 registered 2026-11-30 3:28 PM America/Phoenix; console:165 and gatekeeper-ingress:155 registered 2026-11-30 1:24 PM America/Phoenix). garrison remains factory-prod-garrison:45 (registered 2026-11-16 1:33 PM America/Phoenix). agent-factory main (ae514b532876) is ahead of the running image.",
-        "deploymentTargets": "AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).",
-        "availabilityRequirement": "Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.",
-        "dataClassification": "Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).",
-        "failureDomain": {
-          "scope": "platform-wide",
-          "description": "Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory."
-        },
-        "externalDependencies": "Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); CodeBuild platform CI and deploy fallback (01M8ZY05PM-S5FQ); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR); Buzz relay at buzz.dalesackrider.com (01M8ZY05PK-YSRA) on Lightsail host buzz-relay. The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.",
-        "interServiceConnections": "The ALB host rules are the public front door: factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) share priority 12 to the Web Console; factory-dashboard.dalesackrider.com is the legacy alias at priority 10, still FACTORY_LOGIN_BASE_URL until agent-factory #669; garrison.dalesackrider.com goes to Agent Garrison (priority 20, still Cloudflare Access); cc.dalesackrider.com goes to Closing Climb (priority 30); the default host, including agent-factory.beercanlabs.com, goes to the Control Plane (still Cloudflare Access). The Web Console proxies /api/v1, /login, OAuth, and MCP to the Control Plane and /garrison to garrison.factory.internal:3000. Gatekeeper Ingress holds a WebSocket to the self-hosted Buzz relay at wss://buzz.dalesackrider.com. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.",
-        "secretsManagement": "AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).",
-        "iacAutomation": "Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).",
-        "loginAndIdentity": "Running control-plane task factory-prod-control-plane:243 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET probes on 2026-12-04 (America/Phoenix): the four factory shell hosts return 302 to /login; auth.dalesackrider.com serves /login, /.well-known/openid-configuration, and /jwks with 200; knowledge.dalesackrider.com returns 302 to https://auth.dalesackrider.com/authorize; garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task.",
-        "observability": "CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.",
-        "patternDeviations": "Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).",
-        "productRegistration": "Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).",
-        "incomplete": "Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. The running console task (factory-prod-console:165, image 0198d34) has no FACTORY_HEADS environment variable; Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. agent-factory main (ae514b532876) is ahead of the running image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are now authored for the Web Console front door, Control Plane /api/v1, /mcp, and OIDC discovery, and Garrison. Gatekeeper Ingress and Egress still need listener objects. FACTORY_DEFAULT_MODEL is empty on the running control-plane and gatekeeper-egress tasks; the live FACTORY_MODEL_CATALOG is Bedrock Converse only (including claude-haiku-4-5-bedrock and claude-sonnet-4-6-bedrock). Which catalog entry is the factory default was not determined from the task environment. Public DNS records were not read (Route53 in this account has only the private zone factory.internal)."
-      },
+      "notes": {},
       "requirements": [],
       "implementations": [],
       "appliesTo": {},
       "inherits": "",
       "scalingUnits": [],
-      "networkZones": [
-        {
-          "id": "edge",
-          "name": "Edge & Identity-Aware Ingress",
-          "tier": "frontend",
-          "description": "Cloudflare edge proxy and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs. Public front-door hosts are factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck), plus the legacy alias factory-dashboard.dalesackrider.com. Cloudflare Access still fronts garrison.dalesackrider.com and agent-factory.beercanlabs.com (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0)."
-        },
-        {
-          "id": "mailbox",
-          "name": "Mailbox, Headless Neck & Console Services",
-          "tier": "application",
-          "description": "Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal)."
-        },
-        {
-          "id": "agents",
-          "name": "Zero-Egress Agent Cartridge Compute",
-          "tier": "application",
-          "description": "Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \u2014 see decision record 01M7GYV3B6-8VN0)."
-        },
-        {
-          "id": "data",
-          "name": "Durable Mind, WORM Ledger, Config & Skill Storage",
-          "tier": "data",
-          "description": "Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds."
-        },
-        {
-          "id": "operator",
-          "name": "Operator workstations",
-          "description": "Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone."
-        }
-      ],
+      "networkZones": [],
       "ownedListeners": [],
-      "sdpConnections": [
-        {
-          "from": "01M7QCY010-KSCT",
-          "to": "01M8NH524D-9QMP",
-          "protocol": "S3 (:443)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "reads cost and usage exports from",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": "AWS Data Exports S3 prefix (S3 443 /exports)"
-        },
-        {
-          "from": "01M7QCY010-ZX4T",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "HTTPS (/api/v1/*)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "runs bench.yaml evaluations via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-VPCD",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "Headless Neck REST & OpenAPI 3.1",
-          "targetListener": "Headless Neck REST /api/v1 (REST 8088 /api/v1)"
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7QCY010-CDPG",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "admits cartridges & skills via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7QCY010-1NAQ",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "checks privileges & holds via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7QCY010-YM3F",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "records attested events in",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7GWXKXW-BPBV",
-          "protocol": "HTTP (:8081)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7QCY010-PF3F",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "brokers OAuth & App credentials via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7QCY010-KSCT",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "tracks & enforces spend via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7GWXKXW-7W49",
-          "protocol": "HTTP (:8090)",
-          "direction": "asynchronous",
-          "port": "",
-          "label": "sends events to",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7QCY010-8E7R",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "orchestrates wakes & lifecycle via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7QCY010-ZYH3",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "verifies identity & mints tokens via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-BPBV",
-          "to": "01M7QCY010-1NAQ",
-          "protocol": "In-Process / HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "enforces outbound holds via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-BPBV",
-          "to": "01M7QCY010-KSCT",
-          "protocol": "In-Process / HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "enforces spend limits via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-BPBV",
-          "to": "01M7QCY010-PF3F",
-          "protocol": "In-Process / HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "resolves OAuth & App tokens via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-BPBV",
-          "to": "01M7QCY010-M2ZX",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "routes model inference via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-BPBV",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-7W49",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QAES9Q-MX3M",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QAES9Q-MX3M",
-          "to": "01M7GWXKXW-BPBV",
-          "protocol": "HTTP Reverse Proxy & CONNECT (:8081)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-83KN",
-          "to": "01M7QAES9Q-MX3M",
-          "protocol": "In-Container Process Supervision (PID 1)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "wraps & hydrates $MEMORY_DIR for",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-83KN",
-          "to": "01M7GWXKXW-4ZJF",
-          "protocol": "In-Container Process Supervision (PID 1)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "wraps & hydrates $MEMORY_DIR for",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-83KN",
-          "to": "01M7QAES9Q-FFCP",
-          "protocol": "HTTPS via S3 Gateway VPC Endpoint (:443)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "hydrates & pushes mind in",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-VTXC",
-          "to": "01M7QCY010-YM3F",
-          "protocol": "In-Process Stream Tap",
-          "direction": "event",
-          "port": "",
-          "label": "taps committed rows from",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-YM3F",
-          "to": "01M7QAES9Q-M4R9",
-          "protocol": "HTTPS (:443)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "checkpoints ledger to",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-YM3F",
-          "to": "01M7QAES9Q-10ZE",
-          "protocol": "NFSv4.1 over TLS (:2049)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "appends hash-chain to",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-8E7R",
-          "to": "01M7QAES9Q-MX3M",
-          "protocol": "AWS ECS RunTask API (:443)",
-          "direction": "asynchronous",
-          "port": "",
-          "label": "launches ECS RunTask for",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-8E7R",
-          "to": "01M7GWXKXW-4ZJF",
-          "protocol": "AWS ECS RunTask API (:443)",
-          "direction": "asynchronous",
-          "port": "",
-          "label": "launches ECS RunTask for",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-CDPG",
-          "to": "01M7QCKQX8-5W8P",
-          "protocol": "HTTPS (:443)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "reads & versions configs in",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-CDPG",
-          "to": "01M7QCKQX8-W76J",
-          "protocol": "HTTPS (:443)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "stores & resolves skills in",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-4ZJF",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-4ZJF",
-          "to": "01M7GWXKXW-BPBV",
-          "protocol": "HTTP Reverse Proxy & CONNECT (:8081)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-HVC7",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "In-Process Callback",
-          "direction": "event",
-          "port": "",
-          "label": "fires scheduled wakes in",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7KQAQCD-01CD",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "",
-          "direction": "outbound",
-          "port": "",
-          "label": "/api/v1/* and /mcp",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        }
-      ],
-      "serviceGroups": [
-        {
-          "name": "Control Plane & Cast kernel",
-          "deploymentTarget": "aws-us-east-1",
-          "substrate": "01M7GWTG2S-AC3R",
-          "exposedThrough": [
-            "01M7GTBMQS-YRGF",
-            "01M7GWTG2T-M2Q0"
-          ],
-          "deployableObjects": [
-            {
-              "ref": "01M7GWXKXW-EJWB",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-ZYH3",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-1NAQ",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-KSCT",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-PF3F",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-YM3F",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-8E7R",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-CDPG",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-HVC7",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-VTXC",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            }
-          ]
-        },
-        {
-          "name": "Gatekeeper zero-trust perimeter",
-          "deploymentTarget": "aws-us-east-1",
-          "substrate": "01M7GWTG2S-AC3R",
-          "deployableObjects": [
-            {
-              "ref": "01M7GWXKXW-7W49",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7GWXKXW-BPBV",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-M2ZX",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            }
-          ]
-        },
-        {
-          "name": "Factory web console (factory, auth, api)",
-          "deploymentTarget": "aws-us-east-1",
-          "substrate": "01M7GWTG2S-AC3R",
-          "exposedThrough": [
-            "01M7GTBMQS-YRGF",
-            "01M7GWTG2T-M2Q0"
-          ],
-          "deployableObjects": [
-            {
-              "ref": "01M7GWXKXW-VPCD",
-              "networkZone": "mailbox",
-              "diagramTier": "presentation"
-            }
-          ]
-        },
-        {
-          "name": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
-          "deploymentTarget": "aws-us-east-1",
-          "substrate": "01M7GWTG2S-AC3R",
-          "deployableObjects": [
-            {
-              "ref": "01M7GWXKXW-4ZJF",
-              "networkZone": "agents",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-83KN",
-              "networkZone": "agents",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QAES9Q-MX3M",
-              "networkZone": "agents",
-              "diagramTier": "application"
-            }
-          ]
-        },
-        {
-          "name": "Factory durable stores",
-          "deploymentTarget": "aws-us-east-1",
-          "deployableObjects": [
-            {
-              "ref": "01M7QAES9Q-10ZE",
-              "networkZone": "data",
-              "diagramTier": "data"
-            },
-            {
-              "ref": "01M7QAES9Q-M4R9",
-              "networkZone": "data",
-              "diagramTier": "data"
-            },
-            {
-              "ref": "01M7QCKQX8-5W8P",
-              "networkZone": "data",
-              "diagramTier": "data"
-            },
-            {
-              "ref": "01M7QCKQX8-W76J",
-              "networkZone": "data",
-              "diagramTier": "data"
-            },
-            {
-              "ref": "01M7QAES9Q-FFCP",
-              "networkZone": "data",
-              "diagramTier": "data"
-            },
-            {
-              "ref": "01M8NH524D-9QMP",
-              "networkZone": "data",
-              "diagramTier": "data"
-            }
-          ]
-        },
-        {
-          "name": "Operator & benchmark clients",
-          "deploymentTarget": "operator-workstation",
-          "substrate": "01M8NAJG0S-K39E",
-          "deployableObjects": [
-            {
-              "ref": "01M7KQAQCD-01CD",
-              "networkZone": "operator",
-              "diagramTier": "presentation"
-            },
-            {
-              "ref": "01M7QCY010-ZX4T",
-              "networkZone": "operator",
-              "diagramTier": "utility"
-            }
-          ]
-        }
-      ],
-      "groupExposure": [
-        {
-          "name": "Control Plane & Cast kernel",
-          "state": "devices",
-          "devices": [
-            "Cloudflare Global Anycast Edge Proxy Service",
-            "ALB factory-prod (auth, api, factory)"
-          ]
-        },
-        {
-          "name": "Gatekeeper zero-trust perimeter",
-          "state": "",
-          "devices": []
-        },
-        {
-          "name": "Factory web console (factory, auth, api)",
-          "state": "devices",
-          "devices": [
-            "Cloudflare Global Anycast Edge Proxy Service",
-            "ALB factory-prod (auth, api, factory)"
-          ]
-        },
-        {
-          "name": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
-          "state": "",
-          "devices": []
-        },
-        {
-          "name": "Factory durable stores",
-          "state": "",
-          "devices": []
-        },
-        {
-          "name": "Operator & benchmark clients",
-          "state": "",
-          "devices": []
-        }
-      ],
-      "tierVariants": [
-        {
-          "tier": "01M7KQAQCC-T9DS",
-          "deploymentTarget": {
-            "provider": "aws",
-            "region": "us-east-1"
-          },
-          "serviceGroupVariants": [
-            {
-              "serviceGroup": "Control Plane & Cast kernel",
-              "replicaCount": 1,
-              "notes": "Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1)."
-            },
-            {
-              "serviceGroup": "Gatekeeper zero-trust perimeter",
-              "replicaCount": 1,
-              "notes": "Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1."
-            },
-            {
-              "serviceGroup": "Factory web console (factory, auth, api)",
-              "replicaCount": 1,
-              "notes": "Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com."
-            },
-            {
-              "serviceGroup": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
-              "autoscaling": {
-                "enabled": true,
-                "min": 0,
-                "max": 50
-              },
-              "notes": "Disposable scale-to-zero ECS Fargate RunTask execution per wake."
-            }
-          ]
-        },
-        {
-          "tier": "01M7KQAQCC-EG06",
-          "deploymentTarget": {
-            "provider": "other"
-          },
-          "notes": "Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification."
-        }
-      ],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
       "tierId": "",
       "purpose": "",
       "availabilityExpectation": "",
@@ -24299,76 +23543,7 @@ window.DRAFT_BROWSER_DATA = {
       "complianceScope": [],
       "parameterSurface": [],
       "followsReferenceArchitecture": "",
-      "decisionRecords": [
-        {
-          "ref": "01M7GTBMQS-SZBH",
-          "key": "edgeProxyDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-K9CZ",
-          "key": "deploymentTargets"
-        },
-        {
-          "ref": "01M7GYV3B6-K9CZ",
-          "key": "patternDeviations"
-        },
-        {
-          "ref": "01M7GYV3B6-8VN0",
-          "key": "interServiceConnections"
-        },
-        {
-          "ref": "01M7GYV3B6-8VN0",
-          "key": "externalDependencies"
-        },
-        {
-          "ref": "01M7GYV3B6-EEZ3",
-          "key": "accessControlModelDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-YE24",
-          "key": "secretsManagementDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-FASW",
-          "key": "dataClassification"
-        },
-        {
-          "ref": "01M7GYV3B6-FASW",
-          "key": "queryParameterizationDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-083M",
-          "key": "cryptographyStandardDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-RYSP",
-          "key": "availabilityRequirement"
-        },
-        {
-          "ref": "01M7GYV3B6-RYSP",
-          "key": "failureDomain"
-        },
-        {
-          "ref": "01M7GYV3B6-KB8Q",
-          "key": "errorHandlingLoggingDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-Q5NV",
-          "key": "iacAutomationDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-Q5NV",
-          "key": "productRegistrationDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-H03D",
-          "key": "aiGatewayRoutingDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-H03D",
-          "key": "modelInferenceSpecDecision"
-        }
-      ],
+      "decisionRecords": [],
       "affectedComponent": "",
       "impact": "",
       "mitigationPath": "",
@@ -24384,303 +23559,12 @@ window.DRAFT_BROWSER_DATA = {
       "defaultSelection": false,
       "requirementCount": 0,
       "hasRiskRef": false,
-      "outboundRefs": [
-        {
-          "target": "01M7GWTG2S-AC3R",
-          "path": "serviceGroups[0].substrate"
-        },
-        {
-          "target": "01M7GTBMQS-YRGF",
-          "path": "serviceGroups[0].exposedThrough[0]"
-        },
-        {
-          "target": "01M7GWTG2T-M2Q0",
-          "path": "serviceGroups[0].exposedThrough[1]"
-        },
-        {
-          "target": "01M7GWXKXW-EJWB",
-          "path": "serviceGroups[0].deployableObjects[0].ref"
-        },
-        {
-          "target": "01M7QCY010-ZYH3",
-          "path": "serviceGroups[0].deployableObjects[1].ref"
-        },
-        {
-          "target": "01M7QCY010-1NAQ",
-          "path": "serviceGroups[0].deployableObjects[2].ref"
-        },
-        {
-          "target": "01M7QCY010-KSCT",
-          "path": "serviceGroups[0].deployableObjects[3].ref"
-        },
-        {
-          "target": "01M7QCY010-PF3F",
-          "path": "serviceGroups[0].deployableObjects[4].ref"
-        },
-        {
-          "target": "01M7QCY010-YM3F",
-          "path": "serviceGroups[0].deployableObjects[5].ref"
-        },
-        {
-          "target": "01M7QCY010-8E7R",
-          "path": "serviceGroups[0].deployableObjects[6].ref"
-        },
-        {
-          "target": "01M7QCY010-CDPG",
-          "path": "serviceGroups[0].deployableObjects[7].ref"
-        },
-        {
-          "target": "01M7QCY010-HVC7",
-          "path": "serviceGroups[0].deployableObjects[8].ref"
-        },
-        {
-          "target": "01M7QCY010-VTXC",
-          "path": "serviceGroups[0].deployableObjects[9].ref"
-        },
-        {
-          "target": "01M7GWTG2S-AC3R",
-          "path": "serviceGroups[1].substrate"
-        },
-        {
-          "target": "01M7GWXKXW-7W49",
-          "path": "serviceGroups[1].deployableObjects[0].ref"
-        },
-        {
-          "target": "01M7GWXKXW-BPBV",
-          "path": "serviceGroups[1].deployableObjects[1].ref"
-        },
-        {
-          "target": "01M7QCY010-M2ZX",
-          "path": "serviceGroups[1].deployableObjects[2].ref"
-        },
-        {
-          "target": "01M7GWTG2S-AC3R",
-          "path": "serviceGroups[2].substrate"
-        },
-        {
-          "target": "01M7GTBMQS-YRGF",
-          "path": "serviceGroups[2].exposedThrough[0]"
-        },
-        {
-          "target": "01M7GWTG2T-M2Q0",
-          "path": "serviceGroups[2].exposedThrough[1]"
-        },
-        {
-          "target": "01M7GWXKXW-VPCD",
-          "path": "serviceGroups[2].deployableObjects[0].ref"
-        },
-        {
-          "target": "01M7GWTG2S-AC3R",
-          "path": "serviceGroups[3].substrate"
-        },
-        {
-          "target": "01M7GWXKXW-4ZJF",
-          "path": "serviceGroups[3].deployableObjects[0].ref"
-        },
-        {
-          "target": "01M7QCY010-83KN",
-          "path": "serviceGroups[3].deployableObjects[1].ref"
-        },
-        {
-          "target": "01M7QAES9Q-MX3M",
-          "path": "serviceGroups[3].deployableObjects[2].ref"
-        },
-        {
-          "target": "01M7QAES9Q-10ZE",
-          "path": "serviceGroups[4].deployableObjects[0].ref"
-        },
-        {
-          "target": "01M7QAES9Q-M4R9",
-          "path": "serviceGroups[4].deployableObjects[1].ref"
-        },
-        {
-          "target": "01M7QCKQX8-5W8P",
-          "path": "serviceGroups[4].deployableObjects[2].ref"
-        },
-        {
-          "target": "01M7QCKQX8-W76J",
-          "path": "serviceGroups[4].deployableObjects[3].ref"
-        },
-        {
-          "target": "01M7QAES9Q-FFCP",
-          "path": "serviceGroups[4].deployableObjects[4].ref"
-        },
-        {
-          "target": "01M8NH524D-9QMP",
-          "path": "serviceGroups[4].deployableObjects[5].ref"
-        },
-        {
-          "target": "01M8NAJG0S-K39E",
-          "path": "serviceGroups[5].substrate"
-        },
-        {
-          "target": "01M7KQAQCD-01CD",
-          "path": "serviceGroups[5].deployableObjects[0].ref"
-        },
-        {
-          "target": "01M7QCY010-ZX4T",
-          "path": "serviceGroups[5].deployableObjects[1].ref"
-        },
-        {
-          "target": "01M7GTBMQS-SZBH",
-          "path": "decisionRecords[0].ref"
-        },
-        {
-          "target": "01M7GYV3B6-K9CZ",
-          "path": "decisionRecords[1].ref"
-        },
-        {
-          "target": "01M7GYV3B6-K9CZ",
-          "path": "decisionRecords[2].ref"
-        },
-        {
-          "target": "01M7GYV3B6-8VN0",
-          "path": "decisionRecords[3].ref"
-        },
-        {
-          "target": "01M7GYV3B6-8VN0",
-          "path": "decisionRecords[4].ref"
-        },
-        {
-          "target": "01M7GYV3B6-EEZ3",
-          "path": "decisionRecords[5].ref"
-        },
-        {
-          "target": "01M7GYV3B6-YE24",
-          "path": "decisionRecords[6].ref"
-        },
-        {
-          "target": "01M7GYV3B6-FASW",
-          "path": "decisionRecords[7].ref"
-        },
-        {
-          "target": "01M7GYV3B6-FASW",
-          "path": "decisionRecords[8].ref"
-        },
-        {
-          "target": "01M7GYV3B6-083M",
-          "path": "decisionRecords[9].ref"
-        },
-        {
-          "target": "01M7GYV3B6-RYSP",
-          "path": "decisionRecords[10].ref"
-        },
-        {
-          "target": "01M7GYV3B6-RYSP",
-          "path": "decisionRecords[11].ref"
-        },
-        {
-          "target": "01M7GYV3B6-KB8Q",
-          "path": "decisionRecords[12].ref"
-        },
-        {
-          "target": "01M7GYV3B6-Q5NV",
-          "path": "decisionRecords[13].ref"
-        },
-        {
-          "target": "01M7GYV3B6-Q5NV",
-          "path": "decisionRecords[14].ref"
-        },
-        {
-          "target": "01M7GYV3B6-H03D",
-          "path": "decisionRecords[15].ref"
-        },
-        {
-          "target": "01M7GYV3B6-H03D",
-          "path": "decisionRecords[16].ref"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[0].requirementGroup"
-        },
-        {
-          "target": "01M15XYZXT-KTJA",
-          "path": "requirementImplementations[1].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[2].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[3].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[4].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[5].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[6].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[7].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[8].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[9].requirementGroup"
-        },
-        {
-          "target": "01M15XYZXT-KTJA",
-          "path": "requirementImplementations[10].requirementGroup"
-        }
-      ],
-      "referencedBy": [
-        {
-          "source": "01M7GYV3B6-K9CZ",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-083M",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-FASW",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-Q5NV",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-EEZ3",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-H03D",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-8VN0",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-KB8Q",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-RYSP",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-YE24",
-          "path": "linkedObject"
-        }
-      ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M15NEKT7-S14J\",\n  \"type\": \"software_deployment_pattern\",\n  \"name\": \"BeerCanLabs Agent Factory Deployment Pattern\",\n  \"aliases\": [\n    \"Skippy's Submind Agent Factory Deployment Pattern\",\n    \"BeerCanLabs Agent Factory\"\n  ],\n  \"description\": \"Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).\",\n  \"version\": \"2.1.0\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"software-deployment-pattern\",\n    \"agent-factory\",\n    \"aws\",\n    \"ecs-fargate\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"networkZones\": [\n    {\n      \"id\": \"edge\",\n      \"name\": \"Edge & Identity-Aware Ingress\",\n      \"tier\": \"frontend\",\n      \"description\": \"Cloudflare edge proxy and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs. Public front-door hosts are factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck), plus the legacy alias factory-dashboard.dalesackrider.com. Cloudflare Access still fronts garrison.dalesackrider.com and agent-factory.beercanlabs.com (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"mailbox\",\n      \"name\": \"Mailbox, Headless Neck & Console Services\",\n      \"tier\": \"application\",\n      \"description\": \"Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal).\"\n    },\n    {\n      \"id\": \"agents\",\n      \"name\": \"Zero-Egress Agent Cartridge Compute\",\n      \"tier\": \"application\",\n      \"description\": \"Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \\u2014 see decision record 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"data\",\n      \"name\": \"Durable Mind, WORM Ledger, Config & Skill Storage\",\n      \"tier\": \"data\",\n      \"description\": \"Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds.\"\n    },\n    {\n      \"id\": \"operator\",\n      \"name\": \"Operator workstations\",\n      \"description\": \"Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone.\"\n    }\n  ],\n  \"serviceGroups\": [\n    {\n      \"name\": \"Control Plane & Cast kernel\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"exposedThrough\": [\n        \"01M7GTBMQS-YRGF\",\n        \"01M7GWTG2T-M2Q0\"\n      ],\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-EJWB\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZYH3\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-1NAQ\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-KSCT\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-PF3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-YM3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-8E7R\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-CDPG\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-HVC7\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-VTXC\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Gatekeeper zero-trust perimeter\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-7W49\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7GWXKXW-BPBV\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-M2ZX\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory web console (factory, auth, api)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"exposedThrough\": [\n        \"01M7GTBMQS-YRGF\",\n        \"01M7GWTG2T-M2Q0\"\n      ],\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-VPCD\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"presentation\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-4ZJF\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-83KN\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-MX3M\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory durable stores\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7QAES9Q-10ZE\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-M4R9\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-5W8P\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-W76J\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-FFCP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M8NH524D-9QMP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Operator & benchmark clients\",\n      \"deploymentTarget\": \"operator-workstation\",\n      \"substrate\": \"01M8NAJG0S-K39E\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7KQAQCD-01CD\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"presentation\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZX4T\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"utility\"\n        }\n      ]\n    }\n  ],\n  \"tierVariants\": [\n    {\n      \"tier\": \"01M7KQAQCC-T9DS\",\n      \"deploymentTarget\": {\n        \"provider\": \"aws\",\n        \"region\": \"us-east-1\"\n      },\n      \"serviceGroupVariants\": [\n        {\n          \"serviceGroup\": \"Control Plane & Cast kernel\",\n          \"replicaCount\": 1,\n          \"notes\": \"Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1).\"\n        },\n        {\n          \"serviceGroup\": \"Gatekeeper zero-trust perimeter\",\n          \"replicaCount\": 1,\n          \"notes\": \"Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1.\"\n        },\n        {\n          \"serviceGroup\": \"Factory web console (factory, auth, api)\",\n          \"replicaCount\": 1,\n          \"notes\": \"Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com.\"\n        },\n        {\n          \"serviceGroup\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n          \"autoscaling\": {\n            \"enabled\": true,\n            \"min\": 0,\n            \"max\": 50\n          },\n          \"notes\": \"Disposable scale-to-zero ECS Fargate RunTask execution per wake.\"\n        }\n      ]\n    },\n    {\n      \"tier\": \"01M7KQAQCC-EG06\",\n      \"deploymentTarget\": {\n        \"provider\": \"other\"\n      },\n      \"notes\": \"Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification.\"\n    }\n  ],\n  \"decisionRecords\": [\n    {\n      \"ref\": \"01M7GTBMQS-SZBH\",\n      \"key\": \"edgeProxyDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"deploymentTargets\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"patternDeviations\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"interServiceConnections\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"externalDependencies\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-EEZ3\",\n      \"key\": \"accessControlModelDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-YE24\",\n      \"key\": \"secretsManagementDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"dataClassification\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"queryParameterizationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-083M\",\n      \"key\": \"cryptographyStandardDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"availabilityRequirement\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"failureDomain\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-KB8Q\",\n      \"key\": \"errorHandlingLoggingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"iacAutomationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"productRegistrationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"aiGatewayRoutingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"modelInferenceSpecDecision\"\n    }\n  ],\n  \"requirementImplementations\": [\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-expand-contract-migrations\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-parameterized-queries\",\n      \"status\": \"satisfied\",\n      \"notes\": \"Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-no-gate-suppressions\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-rollback-mechanism\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-composable-iac\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-ephemeral-preview-environments\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-json-structured-logging\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-slo-error-budget\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-zero-downtime-deployment\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-automated-security-gates\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-third-party-component-security\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only on 2026-11-15, 2026-11-18, and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory kernel and console images are tagged 0198d34 (control-plane:243 and gatekeeper-egress:158 registered 2026-11-30 3:28 PM America/Phoenix; console:165 and gatekeeper-ingress:155 registered 2026-11-30 1:24 PM America/Phoenix). garrison remains factory-prod-garrison:45 (registered 2026-11-16 1:33 PM America/Phoenix). agent-factory main (ae514b532876) is ahead of the running image.\",\n    \"deploymentTargets\": \"AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).\",\n    \"availabilityRequirement\": \"Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.\",\n    \"dataClassification\": \"Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).\",\n    \"failureDomain\": {\n      \"scope\": \"platform-wide\",\n      \"description\": \"Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory.\"\n    },\n    \"externalDependencies\": \"Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); CodeBuild platform CI and deploy fallback (01M8ZY05PM-S5FQ); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR); Buzz relay at buzz.dalesackrider.com (01M8ZY05PK-YSRA) on Lightsail host buzz-relay. The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.\",\n    \"interServiceConnections\": \"The ALB host rules are the public front door: factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) share priority 12 to the Web Console; factory-dashboard.dalesackrider.com is the legacy alias at priority 10, still FACTORY_LOGIN_BASE_URL until agent-factory #669; garrison.dalesackrider.com goes to Agent Garrison (priority 20, still Cloudflare Access); cc.dalesackrider.com goes to Closing Climb (priority 30); the default host, including agent-factory.beercanlabs.com, goes to the Control Plane (still Cloudflare Access). The Web Console proxies /api/v1, /login, OAuth, and MCP to the Control Plane and /garrison to garrison.factory.internal:3000. Gatekeeper Ingress holds a WebSocket to the self-hosted Buzz relay at wss://buzz.dalesackrider.com. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.\",\n    \"secretsManagement\": \"AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).\",\n    \"iacAutomation\": \"Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).\",\n    \"loginAndIdentity\": \"Running control-plane task factory-prod-control-plane:243 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET probes on 2026-12-04 (America/Phoenix): the four factory shell hosts return 302 to /login; auth.dalesackrider.com serves /login, /.well-known/openid-configuration, and /jwks with 200; knowledge.dalesackrider.com returns 302 to https://auth.dalesackrider.com/authorize; garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task.\",\n    \"observability\": \"CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.\",\n    \"patternDeviations\": \"Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).\",\n    \"productRegistration\": \"Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).\",\n    \"incomplete\": \"Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. The running console task (factory-prod-console:165, image 0198d34) has no FACTORY_HEADS environment variable; Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. agent-factory main (ae514b532876) is ahead of the running image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are now authored for the Web Console front door, Control Plane /api/v1, /mcp, and OIDC discovery, and Garrison. Gatekeeper Ingress and Egress still need listener objects. FACTORY_DEFAULT_MODEL is empty on the running control-plane and gatekeeper-egress tasks; the live FACTORY_MODEL_CATALOG is Bedrock Converse only (including claude-haiku-4-5-bedrock and claude-sonnet-4-6-bedrock). Which catalog entry is the factory default was not determined from the task environment. Public DNS records were not read (Route53 in this account has only the private zone factory.internal).\"\n  },\n  \"_source\": \"catalog/engineering/software-deployment-patterns/sdp-agent-factory.yaml\"\n}",
+      "outboundRefs": [],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M9HEAY4A-Z9DR\",\n  \"type\": \"product_registration\",\n  \"name\": \"BeerCanLabs Agent Factory\",\n  \"status\": \"active\",\n  \"description\": \"BeerCanLabs/submind-aws, the AWS operational deployment repository for BeerCanLabs Agent Factory. It owns and syncs SDP 01M15NEKT7-S14J (factory-prod, us-east-1).\",\n  \"catalogStatus\": \"complete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"repository\": {\n    \"provider\": \"github\",\n    \"url\": \"https://github.com/BeerCanLabs/submind-aws\",\n    \"defaultBranch\": \"main\",\n    \"id\": 1379138059,\n    \"ownerId\": 322817699\n  },\n  \"sdpManifest\": {\n    \"mode\": \"git\",\n    \"path\": \".draft/sdp.yaml\",\n    \"branch\": \"main\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-submind-aws.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
-      "inboundRelationships": [],
-      "diagramPage": "diagrams/beercanlabs-agent-factory-deployment-pattern.html"
+      "inboundRelationships": []
     },
     {
       "id": "01M7GTBMQR-GB2Z",
@@ -26192,11 +25076,11 @@ window.DRAFT_BROWSER_DATA = {
       "outboundRefs": [],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
+          "source": "01M7GTBMQS-YRGF",
           "path": "decisionRecords[0].ref"
         },
         {
-          "source": "01M7GTBMQS-YRGF",
+          "source": "01M15NEKT7-S14J",
           "path": "decisionRecords[0].ref"
         }
       ],
@@ -34424,14 +33308,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].exposedThrough[1]"
-        },
-        {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[2].exposedThrough[1]"
-        },
-        {
           "source": "01M8ZY05PH-M0NW",
           "path": "source"
         },
@@ -34454,6 +33330,14 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-9JK7",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].exposedThrough[1]"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[2].exposedThrough[1]"
         }
       ],
       "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-M2Q0\",\n  \"type\": \"network_service\",\n  \"name\": \"ALB factory-prod (auth, api, factory)\",\n  \"aliases\": [\n    \"AWS Application Load Balancer - factory-prod\",\n    \"factory-prod ALB\"\n  ],\n  \"description\": \"Internet-facing ALB that is the AWS origin behind the Cloudflare edge for Agent Factory and Closing Climb hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"alb\",\n    \"load-balancer\",\n    \"ingress\",\n    \"agent-factory\",\n    \"closing-climb\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Elastic Load Balancing Application Load Balancer\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"networkFunction\": \"Layer 7 host-based routing and TLS termination for the factory-prod ECS services.\",\n  \"protocols\": [\n    \"HTTPS\",\n    \"HTTP\"\n  ],\n  \"capabilities\": [\n    \"01KSWVZSZ5-M0FR\",\n    \"01KT0XNZEY-RVTG\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"listeners\": [\n    {\n      \"name\": \"factory.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Browser console and UX heads. Host-header rule priority 12 forwards to the Web Console.\"\n    },\n    {\n      \"name\": \"auth.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Factory sign-in and OAuth 2.1 / OIDC front door. Host-header rule priority 12 forwards to the Web Console, which proxies login and OIDC to the Control Plane.\"\n    },\n    {\n      \"name\": \"api.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Public API and MCP neck (FACTORY_PUBLIC_BASE_URL). Host-header rule priority 12 forwards to the Web Console, which proxies /api/v1, /mcp, OAuth, and webhooks to the Control Plane.\"\n    },\n    {\n      \"name\": \"factory-dashboard.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Legacy console alias and current FACTORY_LOGIN_BASE_URL until agent-factory\"\n    },\n    {\n      \"name\": \"garrison.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Agent Garrison UI. Host-header rule priority 20 forwards to the garrison target group.\"\n    },\n    {\n      \"name\": \"cc.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Closing Climb. Host-header rule priority 30 forwards to the closing-climb-prod target group.\"\n    },\n    {\n      \"name\": \"default HTTPS\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Default action (and a dummy ECS-validation path at priority 99) forwards to the control-plane target group, including agent-factory.beercanlabs.com.\"\n    },\n    {\n      \"name\": \"HTTP to HTTPS redirect\",\n      \"protocol\": \"HTTP\",\n      \"port\": 80,\n      \"description\": \"Default action redirects to HTTPS 443.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).\",\n    \"listeners\": \"HTTP 80 (default action 301 redirect to HTTPS 443, verified 2026-11-29) and HTTPS 443.\",\n    \"routing\": \"Host rules on the HTTPS listener: prio 10 factory-dashboard.dalesackrider.com -> console; prio 12 factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com -> console; prio 20 garrison.dalesackrider.com -> garrison; prio 30 cc.dalesackrider.com -> closing-climb-prod; default and a dummy ECS-validation path -> control-plane (factory-prod-cp).\",\n    \"certificates\": \"ACM certificates attached to the HTTPS listener, re-read on 2026-12-04 \\u2014 *.dalesackrider.com, submind-aws.dalesackrider.com, and agent-factory.beercanlabs.com (default).\",\n    \"edge\": \"factory-dashboard, factory, auth, api, garrison, and agent-factory.beercanlabs.com answered through Cloudflare (server: cloudflare) on 2026-12-04. Public DNS was not read from Route53 (this account has only the private zone factory.internal); origin records were not read from Cloudflare.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage.\",\n    \"incomplete\": \"Other factory services behind this ALB (Garrison, Closing Climb, default-to-control-plane) are documented on the SDP deployment view, not the focused network view.\",\n    \"networkView\": \"docs/diagrams/factory-prod-network.html and docs/factory-prod-network.md, verified 2026-12-06 evening America/Phoenix. Security group factory-prod-alb allows TCP 80/443 only from Cloudflare's official IPv4 ranges (15 CIDRs). No IPv6. No AWS WAF is associated with the ALB. There is no NAT gateway in the VPC.\"\n  },\n  \"_source\": \"catalog/shared-services/network-services/network-service-aws-alb-factory-prod.yaml\"\n}",
@@ -34753,16 +33637,16 @@ window.DRAFT_BROWSER_DATA = {
           "path": "runtimeSpec.dependencies[0].ref"
         },
         {
+          "source": "01M7QAES9Q-RHA3",
+          "path": "source"
+        },
+        {
           "source": "01M15NEKT7-S14J",
           "path": "serviceGroups[0].exposedThrough[0]"
         },
         {
           "source": "01M15NEKT7-S14J",
           "path": "serviceGroups[2].exposedThrough[0]"
-        },
-        {
-          "source": "01M7QAES9Q-RHA3",
-          "path": "source"
         },
         {
           "source": "0C2JQD5S29-RJNY",
@@ -37619,6 +36503,1216 @@ window.DRAFT_BROWSER_DATA = {
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
+    },
+    {
+      "id": "01M15NEKT7-S14J",
+      "uid": "01M15NEKT7-S14J",
+      "name": "BeerCanLabs Agent Factory Deployment Pattern",
+      "aliases": [
+        "Skippy's Submind Agent Factory Deployment Pattern",
+        "BeerCanLabs Agent Factory"
+      ],
+      "type": "software_deployment_pattern",
+      "typeLabel": "SoftwareDeploymentPattern",
+      "filterType": "software_deployment_pattern",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).",
+      "icon": "",
+      "version": "2.1.0",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {
+        "productFamily": "Skippy / Agent Factory"
+      },
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-expand-contract-migrations",
+          "status": "not-compliant",
+          "notes": "The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW."
+        },
+        {
+          "requirementGroup": "01M15XYZXT-KTJA",
+          "requirementId": "req-asvs-parameterized-queries",
+          "status": "satisfied",
+          "notes": "Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-no-gate-suppressions",
+          "status": "not-compliant",
+          "notes": "packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-rollback-mechanism",
+          "status": "not-compliant",
+          "notes": "Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-l3-composable-iac",
+          "status": "not-compliant",
+          "notes": "Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-l3-ephemeral-preview-environments",
+          "status": "not-compliant",
+          "notes": "No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-l3-json-structured-logging",
+          "status": "not-compliant",
+          "notes": "Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-l3-slo-error-budget",
+          "status": "not-compliant",
+          "notes": "No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-l3-zero-downtime-deployment",
+          "status": "not-compliant",
+          "notes": "Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-l3-automated-security-gates",
+          "status": "not-compliant",
+          "notes": "No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV."
+        },
+        {
+          "requirementGroup": "01M15XYZXT-KTJA",
+          "requirementId": "req-asvs-third-party-component-security",
+          "status": "not-compliant",
+          "notes": "No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV."
+        }
+      ],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "star",
+      "color": "#1f8a5b",
+      "source": "external_sdps/beercanlabs__submind-aws/sdp.yaml",
+      "tags": [
+        "software-deployment-pattern",
+        "agent-factory",
+        "aws",
+        "ecs-fargate",
+        "headless-neck",
+        "mcp",
+        "oauth21"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "Verified read-only on 2026-11-15, 2026-11-18, and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory kernel and console images are tagged 0198d34 (control-plane:243 and gatekeeper-egress:158 registered 2026-11-30 3:28 PM America/Phoenix; console:165 and gatekeeper-ingress:155 registered 2026-11-30 1:24 PM America/Phoenix). garrison remains factory-prod-garrison:45 (registered 2026-11-16 1:33 PM America/Phoenix). agent-factory main (ae514b532876) is ahead of the running image.",
+        "deploymentTargets": "AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).",
+        "availabilityRequirement": "Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.",
+        "dataClassification": "Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).",
+        "failureDomain": {
+          "scope": "platform-wide",
+          "description": "Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory."
+        },
+        "externalDependencies": "Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); CodeBuild platform CI and deploy fallback (01M8ZY05PM-S5FQ); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR); Buzz relay at buzz.dalesackrider.com (01M8ZY05PK-YSRA) on Lightsail host buzz-relay. The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.",
+        "interServiceConnections": "The ALB host rules are the public front door: factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) share priority 12 to the Web Console; factory-dashboard.dalesackrider.com is the legacy alias at priority 10, still FACTORY_LOGIN_BASE_URL until agent-factory #669; garrison.dalesackrider.com goes to Agent Garrison (priority 20, still Cloudflare Access); cc.dalesackrider.com goes to Closing Climb (priority 30); the default host, including agent-factory.beercanlabs.com, goes to the Control Plane (still Cloudflare Access). The Web Console proxies /api/v1, /login, OAuth, and MCP to the Control Plane and /garrison to garrison.factory.internal:3000. Gatekeeper Ingress holds a WebSocket to the self-hosted Buzz relay at wss://buzz.dalesackrider.com. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.",
+        "secretsManagement": "AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).",
+        "iacAutomation": "Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).",
+        "loginAndIdentity": "Running control-plane task factory-prod-control-plane:243 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET probes on 2026-12-04 (America/Phoenix): the four factory shell hosts return 302 to /login; auth.dalesackrider.com serves /login, /.well-known/openid-configuration, and /jwks with 200; knowledge.dalesackrider.com returns 302 to https://auth.dalesackrider.com/authorize; garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task.",
+        "observability": "CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.",
+        "patternDeviations": "Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).",
+        "productRegistration": "Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).",
+        "incomplete": "Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. The running console task (factory-prod-console:165, image 0198d34) has no FACTORY_HEADS environment variable; Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. agent-factory main (ae514b532876) is ahead of the running image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are now authored for the Web Console front door, Control Plane /api/v1, /mcp, and OIDC discovery, and Garrison. Gatekeeper Ingress and Egress still need listener objects. FACTORY_DEFAULT_MODEL is empty on the running control-plane and gatekeeper-egress tasks; the live FACTORY_MODEL_CATALOG is Bedrock Converse only (including claude-haiku-4-5-bedrock and claude-sonnet-4-6-bedrock). Which catalog entry is the factory default was not determined from the task environment. Public DNS records were not read (Route53 in this account has only the private zone factory.internal)."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [
+        {
+          "id": "edge",
+          "name": "Edge & Identity-Aware Ingress",
+          "tier": "frontend",
+          "description": "Cloudflare edge proxy and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs. Public front-door hosts are factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck), plus the legacy alias factory-dashboard.dalesackrider.com. Cloudflare Access still fronts garrison.dalesackrider.com and agent-factory.beercanlabs.com (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0)."
+        },
+        {
+          "id": "mailbox",
+          "name": "Mailbox, Headless Neck & Console Services",
+          "tier": "application",
+          "description": "Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal)."
+        },
+        {
+          "id": "agents",
+          "name": "Zero-Egress Agent Cartridge Compute",
+          "tier": "application",
+          "description": "Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \u2014 see decision record 01M7GYV3B6-8VN0)."
+        },
+        {
+          "id": "data",
+          "name": "Durable Mind, WORM Ledger, Config & Skill Storage",
+          "tier": "data",
+          "description": "Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds."
+        },
+        {
+          "id": "operator",
+          "name": "Operator workstations",
+          "description": "Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone."
+        }
+      ],
+      "ownedListeners": [],
+      "sdpConnections": [
+        {
+          "from": "01M7QCY010-KSCT",
+          "to": "01M8NH524D-9QMP",
+          "protocol": "S3 (:443)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "reads cost and usage exports from",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": "AWS Data Exports S3 prefix (S3 443 /exports)"
+        },
+        {
+          "from": "01M7QCY010-ZX4T",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "HTTPS (/api/v1/*)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "runs bench.yaml evaluations via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-VPCD",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "Headless Neck REST & OpenAPI 3.1",
+          "targetListener": "Headless Neck REST /api/v1 (REST 8088 /api/v1)"
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7QCY010-CDPG",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "admits cartridges & skills via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7QCY010-1NAQ",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "checks privileges & holds via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7QCY010-YM3F",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "records attested events in",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7GWXKXW-BPBV",
+          "protocol": "HTTP (:8081)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7QCY010-PF3F",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "brokers OAuth & App credentials via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7QCY010-KSCT",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "tracks & enforces spend via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7GWXKXW-7W49",
+          "protocol": "HTTP (:8090)",
+          "direction": "asynchronous",
+          "port": "",
+          "label": "sends events to",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7QCY010-8E7R",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "orchestrates wakes & lifecycle via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7QCY010-ZYH3",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "verifies identity & mints tokens via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-BPBV",
+          "to": "01M7QCY010-1NAQ",
+          "protocol": "In-Process / HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "enforces outbound holds via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-BPBV",
+          "to": "01M7QCY010-KSCT",
+          "protocol": "In-Process / HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "enforces spend limits via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-BPBV",
+          "to": "01M7QCY010-PF3F",
+          "protocol": "In-Process / HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "resolves OAuth & App tokens via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-BPBV",
+          "to": "01M7QCY010-M2ZX",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "routes model inference via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-BPBV",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-7W49",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QAES9Q-MX3M",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QAES9Q-MX3M",
+          "to": "01M7GWXKXW-BPBV",
+          "protocol": "HTTP Reverse Proxy & CONNECT (:8081)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-83KN",
+          "to": "01M7QAES9Q-MX3M",
+          "protocol": "In-Container Process Supervision (PID 1)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "wraps & hydrates $MEMORY_DIR for",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-83KN",
+          "to": "01M7GWXKXW-4ZJF",
+          "protocol": "In-Container Process Supervision (PID 1)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "wraps & hydrates $MEMORY_DIR for",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-83KN",
+          "to": "01M7QAES9Q-FFCP",
+          "protocol": "HTTPS via S3 Gateway VPC Endpoint (:443)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "hydrates & pushes mind in",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-VTXC",
+          "to": "01M7QCY010-YM3F",
+          "protocol": "In-Process Stream Tap",
+          "direction": "event",
+          "port": "",
+          "label": "taps committed rows from",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-YM3F",
+          "to": "01M7QAES9Q-M4R9",
+          "protocol": "HTTPS (:443)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "checkpoints ledger to",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-YM3F",
+          "to": "01M7QAES9Q-10ZE",
+          "protocol": "NFSv4.1 over TLS (:2049)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "appends hash-chain to",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-8E7R",
+          "to": "01M7QAES9Q-MX3M",
+          "protocol": "AWS ECS RunTask API (:443)",
+          "direction": "asynchronous",
+          "port": "",
+          "label": "launches ECS RunTask for",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-8E7R",
+          "to": "01M7GWXKXW-4ZJF",
+          "protocol": "AWS ECS RunTask API (:443)",
+          "direction": "asynchronous",
+          "port": "",
+          "label": "launches ECS RunTask for",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-CDPG",
+          "to": "01M7QCKQX8-5W8P",
+          "protocol": "HTTPS (:443)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "reads & versions configs in",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-CDPG",
+          "to": "01M7QCKQX8-W76J",
+          "protocol": "HTTPS (:443)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "stores & resolves skills in",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-4ZJF",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-4ZJF",
+          "to": "01M7GWXKXW-BPBV",
+          "protocol": "HTTP Reverse Proxy & CONNECT (:8081)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-HVC7",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "In-Process Callback",
+          "direction": "event",
+          "port": "",
+          "label": "fires scheduled wakes in",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7KQAQCD-01CD",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "",
+          "direction": "outbound",
+          "port": "",
+          "label": "/api/v1/* and /mcp",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        }
+      ],
+      "serviceGroups": [
+        {
+          "name": "Control Plane & Cast kernel",
+          "deploymentTarget": "aws-us-east-1",
+          "substrate": "01M7GWTG2S-AC3R",
+          "exposedThrough": [
+            "01M7GTBMQS-YRGF",
+            "01M7GWTG2T-M2Q0"
+          ],
+          "deployableObjects": [
+            {
+              "ref": "01M7GWXKXW-EJWB",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-ZYH3",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-1NAQ",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-KSCT",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-PF3F",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-YM3F",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-8E7R",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-CDPG",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-HVC7",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-VTXC",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            }
+          ]
+        },
+        {
+          "name": "Gatekeeper zero-trust perimeter",
+          "deploymentTarget": "aws-us-east-1",
+          "substrate": "01M7GWTG2S-AC3R",
+          "deployableObjects": [
+            {
+              "ref": "01M7GWXKXW-7W49",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7GWXKXW-BPBV",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-M2ZX",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            }
+          ]
+        },
+        {
+          "name": "Factory web console (factory, auth, api)",
+          "deploymentTarget": "aws-us-east-1",
+          "substrate": "01M7GWTG2S-AC3R",
+          "exposedThrough": [
+            "01M7GTBMQS-YRGF",
+            "01M7GWTG2T-M2Q0"
+          ],
+          "deployableObjects": [
+            {
+              "ref": "01M7GWXKXW-VPCD",
+              "networkZone": "mailbox",
+              "diagramTier": "presentation"
+            }
+          ]
+        },
+        {
+          "name": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
+          "deploymentTarget": "aws-us-east-1",
+          "substrate": "01M7GWTG2S-AC3R",
+          "deployableObjects": [
+            {
+              "ref": "01M7GWXKXW-4ZJF",
+              "networkZone": "agents",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-83KN",
+              "networkZone": "agents",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QAES9Q-MX3M",
+              "networkZone": "agents",
+              "diagramTier": "application"
+            }
+          ]
+        },
+        {
+          "name": "Factory durable stores",
+          "deploymentTarget": "aws-us-east-1",
+          "deployableObjects": [
+            {
+              "ref": "01M7QAES9Q-10ZE",
+              "networkZone": "data",
+              "diagramTier": "data"
+            },
+            {
+              "ref": "01M7QAES9Q-M4R9",
+              "networkZone": "data",
+              "diagramTier": "data"
+            },
+            {
+              "ref": "01M7QCKQX8-5W8P",
+              "networkZone": "data",
+              "diagramTier": "data"
+            },
+            {
+              "ref": "01M7QCKQX8-W76J",
+              "networkZone": "data",
+              "diagramTier": "data"
+            },
+            {
+              "ref": "01M7QAES9Q-FFCP",
+              "networkZone": "data",
+              "diagramTier": "data"
+            },
+            {
+              "ref": "01M8NH524D-9QMP",
+              "networkZone": "data",
+              "diagramTier": "data"
+            }
+          ]
+        },
+        {
+          "name": "Operator & benchmark clients",
+          "deploymentTarget": "operator-workstation",
+          "substrate": "01M8NAJG0S-K39E",
+          "deployableObjects": [
+            {
+              "ref": "01M7KQAQCD-01CD",
+              "networkZone": "operator",
+              "diagramTier": "presentation"
+            },
+            {
+              "ref": "01M7QCY010-ZX4T",
+              "networkZone": "operator",
+              "diagramTier": "utility"
+            }
+          ]
+        }
+      ],
+      "groupExposure": [
+        {
+          "name": "Control Plane & Cast kernel",
+          "state": "devices",
+          "devices": [
+            "Cloudflare Global Anycast Edge Proxy Service",
+            "ALB factory-prod (auth, api, factory)"
+          ]
+        },
+        {
+          "name": "Gatekeeper zero-trust perimeter",
+          "state": "",
+          "devices": []
+        },
+        {
+          "name": "Factory web console (factory, auth, api)",
+          "state": "devices",
+          "devices": [
+            "Cloudflare Global Anycast Edge Proxy Service",
+            "ALB factory-prod (auth, api, factory)"
+          ]
+        },
+        {
+          "name": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
+          "state": "",
+          "devices": []
+        },
+        {
+          "name": "Factory durable stores",
+          "state": "",
+          "devices": []
+        },
+        {
+          "name": "Operator & benchmark clients",
+          "state": "",
+          "devices": []
+        }
+      ],
+      "tierVariants": [
+        {
+          "tier": "01M7KQAQCC-T9DS",
+          "deploymentTarget": {
+            "provider": "aws",
+            "region": "us-east-1"
+          },
+          "serviceGroupVariants": [
+            {
+              "serviceGroup": "Control Plane & Cast kernel",
+              "replicaCount": 1,
+              "notes": "Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1)."
+            },
+            {
+              "serviceGroup": "Gatekeeper zero-trust perimeter",
+              "replicaCount": 1,
+              "notes": "Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1."
+            },
+            {
+              "serviceGroup": "Factory web console (factory, auth, api)",
+              "replicaCount": 1,
+              "notes": "Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com."
+            },
+            {
+              "serviceGroup": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
+              "autoscaling": {
+                "enabled": true,
+                "min": 0,
+                "max": 50
+              },
+              "notes": "Disposable scale-to-zero ECS Fargate RunTask execution per wake."
+            }
+          ]
+        },
+        {
+          "tier": "01M7KQAQCC-EG06",
+          "deploymentTarget": {
+            "provider": "other"
+          },
+          "notes": "Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification."
+        }
+      ],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [
+        {
+          "ref": "01M7GTBMQS-SZBH",
+          "key": "edgeProxyDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-K9CZ",
+          "key": "deploymentTargets"
+        },
+        {
+          "ref": "01M7GYV3B6-K9CZ",
+          "key": "patternDeviations"
+        },
+        {
+          "ref": "01M7GYV3B6-8VN0",
+          "key": "interServiceConnections"
+        },
+        {
+          "ref": "01M7GYV3B6-8VN0",
+          "key": "externalDependencies"
+        },
+        {
+          "ref": "01M7GYV3B6-EEZ3",
+          "key": "accessControlModelDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-YE24",
+          "key": "secretsManagementDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-FASW",
+          "key": "dataClassification"
+        },
+        {
+          "ref": "01M7GYV3B6-FASW",
+          "key": "queryParameterizationDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-083M",
+          "key": "cryptographyStandardDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-RYSP",
+          "key": "availabilityRequirement"
+        },
+        {
+          "ref": "01M7GYV3B6-RYSP",
+          "key": "failureDomain"
+        },
+        {
+          "ref": "01M7GYV3B6-KB8Q",
+          "key": "errorHandlingLoggingDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-Q5NV",
+          "key": "iacAutomationDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-Q5NV",
+          "key": "productRegistrationDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-H03D",
+          "key": "aiGatewayRoutingDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-H03D",
+          "key": "modelInferenceSpecDecision"
+        }
+      ],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWTG2S-AC3R",
+          "path": "serviceGroups[0].substrate"
+        },
+        {
+          "target": "01M7GTBMQS-YRGF",
+          "path": "serviceGroups[0].exposedThrough[0]"
+        },
+        {
+          "target": "01M7GWTG2T-M2Q0",
+          "path": "serviceGroups[0].exposedThrough[1]"
+        },
+        {
+          "target": "01M7GWXKXW-EJWB",
+          "path": "serviceGroups[0].deployableObjects[0].ref"
+        },
+        {
+          "target": "01M7QCY010-ZYH3",
+          "path": "serviceGroups[0].deployableObjects[1].ref"
+        },
+        {
+          "target": "01M7QCY010-1NAQ",
+          "path": "serviceGroups[0].deployableObjects[2].ref"
+        },
+        {
+          "target": "01M7QCY010-KSCT",
+          "path": "serviceGroups[0].deployableObjects[3].ref"
+        },
+        {
+          "target": "01M7QCY010-PF3F",
+          "path": "serviceGroups[0].deployableObjects[4].ref"
+        },
+        {
+          "target": "01M7QCY010-YM3F",
+          "path": "serviceGroups[0].deployableObjects[5].ref"
+        },
+        {
+          "target": "01M7QCY010-8E7R",
+          "path": "serviceGroups[0].deployableObjects[6].ref"
+        },
+        {
+          "target": "01M7QCY010-CDPG",
+          "path": "serviceGroups[0].deployableObjects[7].ref"
+        },
+        {
+          "target": "01M7QCY010-HVC7",
+          "path": "serviceGroups[0].deployableObjects[8].ref"
+        },
+        {
+          "target": "01M7QCY010-VTXC",
+          "path": "serviceGroups[0].deployableObjects[9].ref"
+        },
+        {
+          "target": "01M7GWTG2S-AC3R",
+          "path": "serviceGroups[1].substrate"
+        },
+        {
+          "target": "01M7GWXKXW-7W49",
+          "path": "serviceGroups[1].deployableObjects[0].ref"
+        },
+        {
+          "target": "01M7GWXKXW-BPBV",
+          "path": "serviceGroups[1].deployableObjects[1].ref"
+        },
+        {
+          "target": "01M7QCY010-M2ZX",
+          "path": "serviceGroups[1].deployableObjects[2].ref"
+        },
+        {
+          "target": "01M7GWTG2S-AC3R",
+          "path": "serviceGroups[2].substrate"
+        },
+        {
+          "target": "01M7GTBMQS-YRGF",
+          "path": "serviceGroups[2].exposedThrough[0]"
+        },
+        {
+          "target": "01M7GWTG2T-M2Q0",
+          "path": "serviceGroups[2].exposedThrough[1]"
+        },
+        {
+          "target": "01M7GWXKXW-VPCD",
+          "path": "serviceGroups[2].deployableObjects[0].ref"
+        },
+        {
+          "target": "01M7GWTG2S-AC3R",
+          "path": "serviceGroups[3].substrate"
+        },
+        {
+          "target": "01M7GWXKXW-4ZJF",
+          "path": "serviceGroups[3].deployableObjects[0].ref"
+        },
+        {
+          "target": "01M7QCY010-83KN",
+          "path": "serviceGroups[3].deployableObjects[1].ref"
+        },
+        {
+          "target": "01M7QAES9Q-MX3M",
+          "path": "serviceGroups[3].deployableObjects[2].ref"
+        },
+        {
+          "target": "01M7QAES9Q-10ZE",
+          "path": "serviceGroups[4].deployableObjects[0].ref"
+        },
+        {
+          "target": "01M7QAES9Q-M4R9",
+          "path": "serviceGroups[4].deployableObjects[1].ref"
+        },
+        {
+          "target": "01M7QCKQX8-5W8P",
+          "path": "serviceGroups[4].deployableObjects[2].ref"
+        },
+        {
+          "target": "01M7QCKQX8-W76J",
+          "path": "serviceGroups[4].deployableObjects[3].ref"
+        },
+        {
+          "target": "01M7QAES9Q-FFCP",
+          "path": "serviceGroups[4].deployableObjects[4].ref"
+        },
+        {
+          "target": "01M8NH524D-9QMP",
+          "path": "serviceGroups[4].deployableObjects[5].ref"
+        },
+        {
+          "target": "01M8NAJG0S-K39E",
+          "path": "serviceGroups[5].substrate"
+        },
+        {
+          "target": "01M7KQAQCD-01CD",
+          "path": "serviceGroups[5].deployableObjects[0].ref"
+        },
+        {
+          "target": "01M7QCY010-ZX4T",
+          "path": "serviceGroups[5].deployableObjects[1].ref"
+        },
+        {
+          "target": "01M7GTBMQS-SZBH",
+          "path": "decisionRecords[0].ref"
+        },
+        {
+          "target": "01M7GYV3B6-K9CZ",
+          "path": "decisionRecords[1].ref"
+        },
+        {
+          "target": "01M7GYV3B6-K9CZ",
+          "path": "decisionRecords[2].ref"
+        },
+        {
+          "target": "01M7GYV3B6-8VN0",
+          "path": "decisionRecords[3].ref"
+        },
+        {
+          "target": "01M7GYV3B6-8VN0",
+          "path": "decisionRecords[4].ref"
+        },
+        {
+          "target": "01M7GYV3B6-EEZ3",
+          "path": "decisionRecords[5].ref"
+        },
+        {
+          "target": "01M7GYV3B6-YE24",
+          "path": "decisionRecords[6].ref"
+        },
+        {
+          "target": "01M7GYV3B6-FASW",
+          "path": "decisionRecords[7].ref"
+        },
+        {
+          "target": "01M7GYV3B6-FASW",
+          "path": "decisionRecords[8].ref"
+        },
+        {
+          "target": "01M7GYV3B6-083M",
+          "path": "decisionRecords[9].ref"
+        },
+        {
+          "target": "01M7GYV3B6-RYSP",
+          "path": "decisionRecords[10].ref"
+        },
+        {
+          "target": "01M7GYV3B6-RYSP",
+          "path": "decisionRecords[11].ref"
+        },
+        {
+          "target": "01M7GYV3B6-KB8Q",
+          "path": "decisionRecords[12].ref"
+        },
+        {
+          "target": "01M7GYV3B6-Q5NV",
+          "path": "decisionRecords[13].ref"
+        },
+        {
+          "target": "01M7GYV3B6-Q5NV",
+          "path": "decisionRecords[14].ref"
+        },
+        {
+          "target": "01M7GYV3B6-H03D",
+          "path": "decisionRecords[15].ref"
+        },
+        {
+          "target": "01M7GYV3B6-H03D",
+          "path": "decisionRecords[16].ref"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[0].requirementGroup"
+        },
+        {
+          "target": "01M15XYZXT-KTJA",
+          "path": "requirementImplementations[1].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[2].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[3].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[4].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[5].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[6].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[7].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[8].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[9].requirementGroup"
+        },
+        {
+          "target": "01M15XYZXT-KTJA",
+          "path": "requirementImplementations[10].requirementGroup"
+        }
+      ],
+      "referencedBy": [
+        {
+          "source": "01M7GYV3B6-K9CZ",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-083M",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-FASW",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-Q5NV",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-EEZ3",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-H03D",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-8VN0",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-KB8Q",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-RYSP",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-YE24",
+          "path": "linkedObject"
+        }
+      ],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M15NEKT7-S14J\",\n  \"type\": \"software_deployment_pattern\",\n  \"name\": \"BeerCanLabs Agent Factory Deployment Pattern\",\n  \"aliases\": [\n    \"Skippy's Submind Agent Factory Deployment Pattern\",\n    \"BeerCanLabs Agent Factory\"\n  ],\n  \"description\": \"Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).\",\n  \"version\": \"2.1.0\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"software-deployment-pattern\",\n    \"agent-factory\",\n    \"aws\",\n    \"ecs-fargate\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"networkZones\": [\n    {\n      \"id\": \"edge\",\n      \"name\": \"Edge & Identity-Aware Ingress\",\n      \"tier\": \"frontend\",\n      \"description\": \"Cloudflare edge proxy and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs. Public front-door hosts are factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck), plus the legacy alias factory-dashboard.dalesackrider.com. Cloudflare Access still fronts garrison.dalesackrider.com and agent-factory.beercanlabs.com (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"mailbox\",\n      \"name\": \"Mailbox, Headless Neck & Console Services\",\n      \"tier\": \"application\",\n      \"description\": \"Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal).\"\n    },\n    {\n      \"id\": \"agents\",\n      \"name\": \"Zero-Egress Agent Cartridge Compute\",\n      \"tier\": \"application\",\n      \"description\": \"Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \\u2014 see decision record 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"data\",\n      \"name\": \"Durable Mind, WORM Ledger, Config & Skill Storage\",\n      \"tier\": \"data\",\n      \"description\": \"Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds.\"\n    },\n    {\n      \"id\": \"operator\",\n      \"name\": \"Operator workstations\",\n      \"description\": \"Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone.\"\n    }\n  ],\n  \"serviceGroups\": [\n    {\n      \"name\": \"Control Plane & Cast kernel\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"exposedThrough\": [\n        \"01M7GTBMQS-YRGF\",\n        \"01M7GWTG2T-M2Q0\"\n      ],\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-EJWB\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZYH3\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-1NAQ\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-KSCT\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-PF3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-YM3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-8E7R\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-CDPG\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-HVC7\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-VTXC\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Gatekeeper zero-trust perimeter\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-7W49\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7GWXKXW-BPBV\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-M2ZX\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory web console (factory, auth, api)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"exposedThrough\": [\n        \"01M7GTBMQS-YRGF\",\n        \"01M7GWTG2T-M2Q0\"\n      ],\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-VPCD\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"presentation\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-4ZJF\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-83KN\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-MX3M\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory durable stores\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7QAES9Q-10ZE\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-M4R9\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-5W8P\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-W76J\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-FFCP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M8NH524D-9QMP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Operator & benchmark clients\",\n      \"deploymentTarget\": \"operator-workstation\",\n      \"substrate\": \"01M8NAJG0S-K39E\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7KQAQCD-01CD\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"presentation\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZX4T\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"utility\"\n        }\n      ]\n    }\n  ],\n  \"tierVariants\": [\n    {\n      \"tier\": \"01M7KQAQCC-T9DS\",\n      \"deploymentTarget\": {\n        \"provider\": \"aws\",\n        \"region\": \"us-east-1\"\n      },\n      \"serviceGroupVariants\": [\n        {\n          \"serviceGroup\": \"Control Plane & Cast kernel\",\n          \"replicaCount\": 1,\n          \"notes\": \"Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1).\"\n        },\n        {\n          \"serviceGroup\": \"Gatekeeper zero-trust perimeter\",\n          \"replicaCount\": 1,\n          \"notes\": \"Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1.\"\n        },\n        {\n          \"serviceGroup\": \"Factory web console (factory, auth, api)\",\n          \"replicaCount\": 1,\n          \"notes\": \"Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com.\"\n        },\n        {\n          \"serviceGroup\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n          \"autoscaling\": {\n            \"enabled\": true,\n            \"min\": 0,\n            \"max\": 50\n          },\n          \"notes\": \"Disposable scale-to-zero ECS Fargate RunTask execution per wake.\"\n        }\n      ]\n    },\n    {\n      \"tier\": \"01M7KQAQCC-EG06\",\n      \"deploymentTarget\": {\n        \"provider\": \"other\"\n      },\n      \"notes\": \"Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification.\"\n    }\n  ],\n  \"decisionRecords\": [\n    {\n      \"ref\": \"01M7GTBMQS-SZBH\",\n      \"key\": \"edgeProxyDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"deploymentTargets\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"patternDeviations\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"interServiceConnections\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"externalDependencies\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-EEZ3\",\n      \"key\": \"accessControlModelDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-YE24\",\n      \"key\": \"secretsManagementDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"dataClassification\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"queryParameterizationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-083M\",\n      \"key\": \"cryptographyStandardDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"availabilityRequirement\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"failureDomain\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-KB8Q\",\n      \"key\": \"errorHandlingLoggingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"iacAutomationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"productRegistrationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"aiGatewayRoutingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"modelInferenceSpecDecision\"\n    }\n  ],\n  \"requirementImplementations\": [\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-expand-contract-migrations\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-parameterized-queries\",\n      \"status\": \"satisfied\",\n      \"notes\": \"Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-no-gate-suppressions\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-rollback-mechanism\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-composable-iac\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-ephemeral-preview-environments\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-json-structured-logging\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-slo-error-budget\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-zero-downtime-deployment\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-automated-security-gates\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-third-party-component-security\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only on 2026-11-15, 2026-11-18, and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory kernel and console images are tagged 0198d34 (control-plane:243 and gatekeeper-egress:158 registered 2026-11-30 3:28 PM America/Phoenix; console:165 and gatekeeper-ingress:155 registered 2026-11-30 1:24 PM America/Phoenix). garrison remains factory-prod-garrison:45 (registered 2026-11-16 1:33 PM America/Phoenix). agent-factory main (ae514b532876) is ahead of the running image.\",\n    \"deploymentTargets\": \"AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).\",\n    \"availabilityRequirement\": \"Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.\",\n    \"dataClassification\": \"Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).\",\n    \"failureDomain\": {\n      \"scope\": \"platform-wide\",\n      \"description\": \"Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory.\"\n    },\n    \"externalDependencies\": \"Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); CodeBuild platform CI and deploy fallback (01M8ZY05PM-S5FQ); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR); Buzz relay at buzz.dalesackrider.com (01M8ZY05PK-YSRA) on Lightsail host buzz-relay. The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.\",\n    \"interServiceConnections\": \"The ALB host rules are the public front door: factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) share priority 12 to the Web Console; factory-dashboard.dalesackrider.com is the legacy alias at priority 10, still FACTORY_LOGIN_BASE_URL until agent-factory #669; garrison.dalesackrider.com goes to Agent Garrison (priority 20, still Cloudflare Access); cc.dalesackrider.com goes to Closing Climb (priority 30); the default host, including agent-factory.beercanlabs.com, goes to the Control Plane (still Cloudflare Access). The Web Console proxies /api/v1, /login, OAuth, and MCP to the Control Plane and /garrison to garrison.factory.internal:3000. Gatekeeper Ingress holds a WebSocket to the self-hosted Buzz relay at wss://buzz.dalesackrider.com. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.\",\n    \"secretsManagement\": \"AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).\",\n    \"iacAutomation\": \"Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).\",\n    \"loginAndIdentity\": \"Running control-plane task factory-prod-control-plane:243 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET probes on 2026-12-04 (America/Phoenix): the four factory shell hosts return 302 to /login; auth.dalesackrider.com serves /login, /.well-known/openid-configuration, and /jwks with 200; knowledge.dalesackrider.com returns 302 to https://auth.dalesackrider.com/authorize; garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task.\",\n    \"observability\": \"CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.\",\n    \"patternDeviations\": \"Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).\",\n    \"productRegistration\": \"Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).\",\n    \"incomplete\": \"Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. The running console task (factory-prod-console:165, image 0198d34) has no FACTORY_HEADS environment variable; Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. agent-factory main (ae514b532876) is ahead of the running image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are now authored for the Web Console front door, Control Plane /api/v1, /mcp, and OIDC discovery, and Garrison. Gatekeeper Ingress and Egress still need listener objects. FACTORY_DEFAULT_MODEL is empty on the running control-plane and gatekeeper-egress tasks; the live FACTORY_MODEL_CATALOG is Bedrock Converse only (including claude-haiku-4-5-bedrock and claude-sonnet-4-6-bedrock). Which catalog entry is the factory default was not determined from the task environment. Public DNS records were not read (Route53 in this account has only the private zone factory.internal).\"\n  },\n  \"_source\": \"external_sdps/beercanlabs__submind-aws/sdp.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": [],
+      "diagramPage": "diagrams/beercanlabs-agent-factory-deployment-pattern.html"
     },
     {
       "id": "1MGD05YPYX-39QQ",
@@ -58011,12 +58105,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[4].deployableObjects[2].ref"
-        },
-        {
           "source": "01M7QCKQX8-MBBY",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[4].deployableObjects[2].ref"
         },
         {
           "source": "1MGD05YPYX-39QQ",
@@ -58173,12 +58267,12 @@ window.DRAFT_BROWSER_DATA = {
           "path": "owner.ref"
         },
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[4].deployableObjects[5].ref"
-        },
-        {
           "source": "01M8NH524D-5R1C",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[4].deployableObjects[5].ref"
         },
         {
           "source": "0N2ZJ7B3H6-3JKN",
@@ -58319,12 +58413,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[4].deployableObjects[0].ref"
-        },
-        {
           "source": "01M7KQAQCD-XTFV",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[4].deployableObjects[0].ref"
         },
         {
           "source": "PQVGPZ3N7F-95K7",
@@ -58464,12 +58558,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[4].deployableObjects[4].ref"
-        },
-        {
           "source": "01M7KQAQCD-RGE7",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[4].deployableObjects[4].ref"
         },
         {
           "source": "XVK972KEXM-QJ4V",
@@ -58610,12 +58704,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[4].deployableObjects[3].ref"
-        },
-        {
           "source": "01M7QCKQX8-V5TC",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[4].deployableObjects[3].ref"
         },
         {
           "source": "74WW0N0X6H-X8S7",
@@ -58758,12 +58852,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[4].deployableObjects[1].ref"
-        },
-        {
           "source": "01M7KQAQCD-ZD19",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[4].deployableObjects[1].ref"
         },
         {
           "source": "3KWF9A6P5T-RFCT",
@@ -59608,12 +59702,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[1].ref"
-        },
-        {
           "source": "01M7QD4DVC-5MJX",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[1].ref"
         },
         {
           "source": "1PTBYR71K5-FDMH",
@@ -59754,12 +59848,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[5].deployableObjects[1].ref"
-        },
-        {
           "source": "01M7QD4DVC-GYVQ",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[5].deployableObjects[1].ref"
         },
         {
           "source": "444V8ZYGJW-FTH2",
@@ -59897,16 +59991,16 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[2].ref"
-        },
-        {
           "source": "01M7QD4DVC-F9GQ",
           "path": "target"
         },
         {
           "source": "01M7QD4DVC-2JWW",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[2].ref"
         },
         {
           "source": "KYSWRVSZF7-H60Q",
@@ -60061,10 +60155,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[3].ref"
-        },
-        {
           "source": "01M8NH524D-5R1C",
           "path": "source"
         },
@@ -60075,6 +60165,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7QD4DVC-WYD1",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[3].ref"
         },
         {
           "source": "1ZGY58ZPYQ-1TC3",
@@ -60420,10 +60514,6 @@ window.DRAFT_BROWSER_DATA = {
           "path": "owner.ref"
         },
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[2].deployableObjects[0].ref"
-        },
-        {
           "source": "01M8ZY05PH-M0NW",
           "path": "target"
         },
@@ -60442,6 +60532,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-GQNC",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[2].deployableObjects[0].ref"
         },
         {
           "source": "K3K6BX46KE-5MV9",
@@ -60676,10 +60770,6 @@ window.DRAFT_BROWSER_DATA = {
           "path": "runtimeSpec.dependencies[1].ref"
         },
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[0].ref"
-        },
-        {
           "source": "01M7QD4DVC-GYVQ",
           "path": "target"
         },
@@ -60770,6 +60860,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7QD4DVC-YZRW",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[0].ref"
         },
         {
           "source": "ZA4E6M9Z1H-V5Q2",
@@ -61167,16 +61261,16 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[1].deployableObjects[2].ref"
-        },
-        {
           "source": "01M7QD4DVC-8154",
           "path": "source"
         },
         {
           "source": "01M7QD4DVC-D9A0",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[1].deployableObjects[2].ref"
         },
         {
           "source": "RKWVMXHNY6-6ZMF",
@@ -61331,10 +61425,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[1].deployableObjects[1].ref"
-        },
-        {
           "source": "01M7KQAQCD-HNYQ",
           "path": "target"
         },
@@ -61377,6 +61467,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-BE9V",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[1].deployableObjects[1].ref"
         },
         {
           "source": "HZPHDW059V-S1NS",
@@ -61622,10 +61716,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[1].deployableObjects[0].ref"
-        },
-        {
           "source": "01M7KQAQCD-CWYV",
           "path": "target"
         },
@@ -61640,6 +61730,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-1AM0",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[1].deployableObjects[0].ref"
         },
         {
           "source": "TGH5YT0GBB-SQPY",
@@ -61812,10 +61906,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[3].deployableObjects[2].ref"
-        },
-        {
           "source": "01M7QAG5KJ-2PKT",
           "path": "source"
         },
@@ -61830,6 +61920,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7QD4DVC-7HK8",
           "path": "target"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[3].deployableObjects[2].ref"
         },
         {
           "source": "Q5XVR9WN2T-MBBQ",
@@ -62003,10 +62097,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[3].deployableObjects[1].ref"
-        },
-        {
           "source": "01M7QAG5KJ-DF1H",
           "path": "source"
         },
@@ -62017,6 +62107,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-RGE7",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[3].deployableObjects[1].ref"
         },
         {
           "source": "NVQSCVAQC5-D67Y",
@@ -62175,16 +62269,16 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[9].ref"
-        },
-        {
           "source": "01M7KQAQCD-Z7TV",
           "path": "source"
         },
         {
           "source": "01M7QD4DVC-3K3H",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[9].ref"
         },
         {
           "source": "0APN7KVKPK-VJ7N",
@@ -62333,10 +62427,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[4].ref"
-        },
-        {
           "source": "01M7QD4DVC-80P6",
           "path": "target"
         },
@@ -62347,6 +62437,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7QAES9Q-95DZ",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[4].ref"
         },
         {
           "source": "V3ZBQSQQY0-H9WJ",
@@ -62510,10 +62604,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[5].ref"
-        },
-        {
           "source": "01M7QD4DVC-6K7H",
           "path": "target"
         },
@@ -62528,6 +62618,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-XTFV",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[5].ref"
         },
         {
           "source": "M7HT8MY4PY-Z2PV",
@@ -62808,10 +62902,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[6].ref"
-        },
-        {
           "source": "01M7QD4DVC-W1A6",
           "path": "target"
         },
@@ -62822,6 +62912,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7QD4DVC-SPJP",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[6].ref"
         },
         {
           "source": "NPE2KFQXPY-WXYR",
@@ -62983,10 +63077,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[7].ref"
-        },
-        {
           "source": "01M7QD4DVC-VS9V",
           "path": "target"
         },
@@ -63005,6 +63095,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-4GN2",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[7].ref"
         },
         {
           "source": "CCMFRA93GV-JPV5",
@@ -63189,10 +63283,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[3].deployableObjects[0].ref"
-        },
-        {
           "source": "01M7QD4DVC-HM6P",
           "path": "target"
         },
@@ -63207,6 +63297,10 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-BE9V",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[3].deployableObjects[0].ref"
         },
         {
           "source": "N42482MC9H-V4TZ",
@@ -63379,12 +63473,12 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].deployableObjects[8].ref"
-        },
-        {
           "source": "01M7QD4DVC-YZRW",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].deployableObjects[8].ref"
         },
         {
           "source": "HJDNJZ1HEN-J6N1",
@@ -64194,29 +64288,24 @@ window.DRAFT_BROWSER_DATA = {
       "outboundRelationships": [],
       "inboundRelationships": []
     },
-    "01M15NEKT7-S14J": {
-      "id": "01M15NEKT7-S14J",
-      "uid": "01M15NEKT7-S14J",
-      "name": "BeerCanLabs Agent Factory Deployment Pattern",
-      "aliases": [
-        "Skippy's Submind Agent Factory Deployment Pattern",
-        "BeerCanLabs Agent Factory"
-      ],
-      "type": "software_deployment_pattern",
-      "typeLabel": "SoftwareDeploymentPattern",
-      "filterType": "software_deployment_pattern",
+    "01M9HEAY4A-Z9DR": {
+      "id": "01M9HEAY4A-Z9DR",
+      "uid": "01M9HEAY4A-Z9DR",
+      "name": "BeerCanLabs Agent Factory",
+      "aliases": [],
+      "type": "product_registration",
+      "typeLabel": "Product Registration",
+      "filterType": "product_registration",
       "category": "",
       "deliveryModel": "",
       "domain": "",
-      "description": "Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).",
+      "description": "BeerCanLabs/submind-aws, the AWS operational deployment repository for BeerCanLabs Agent Factory. It owns and syncs SDP 01M15NEKT7-S14J (factory-prod, us-east-1).",
       "icon": "",
-      "version": "2.1.0",
-      "catalogStatus": "incomplete",
-      "lifecycleStatus": "preferred",
-      "status": "",
-      "businessContext": {
-        "productFamily": "Skippy / Agent Factory"
-      },
+      "version": "",
+      "catalogStatus": "complete",
+      "lifecycleStatus": "unknown",
+      "status": "active",
+      "businessContext": {},
       "product": "",
       "runsOn": "",
       "subtype": "",
@@ -64231,74 +64320,7 @@ window.DRAFT_BROWSER_DATA = {
       "patchingOwner": "",
       "complianceCerts": [],
       "requirementGroups": [],
-      "requirementImplementations": [
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-expand-contract-migrations",
-          "status": "not-compliant",
-          "notes": "The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW."
-        },
-        {
-          "requirementGroup": "01M15XYZXT-KTJA",
-          "requirementId": "req-asvs-parameterized-queries",
-          "status": "satisfied",
-          "notes": "Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-no-gate-suppressions",
-          "status": "not-compliant",
-          "notes": "packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-rollback-mechanism",
-          "status": "not-compliant",
-          "notes": "Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-l3-composable-iac",
-          "status": "not-compliant",
-          "notes": "Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-l3-ephemeral-preview-environments",
-          "status": "not-compliant",
-          "notes": "No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-l3-json-structured-logging",
-          "status": "not-compliant",
-          "notes": "Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-l3-slo-error-budget",
-          "status": "not-compliant",
-          "notes": "No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-l3-zero-downtime-deployment",
-          "status": "not-compliant",
-          "notes": "Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV."
-        },
-        {
-          "requirementGroup": "01M15WPEFV-ZMA9",
-          "requirementId": "req-l3-automated-security-gates",
-          "status": "not-compliant",
-          "notes": "No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV."
-        },
-        {
-          "requirementGroup": "01M15XYZXT-KTJA",
-          "requirementId": "req-asvs-third-party-component-security",
-          "status": "not-compliant",
-          "notes": "No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV."
-        }
-      ],
+      "requirementImplementations": [],
       "dataLeavesInfrastructure": null,
       "dataResidencyCommitment": "",
       "dpaNotes": "",
@@ -64312,708 +64334,24 @@ window.DRAFT_BROWSER_DATA = {
       "definitionOwner": {},
       "provider": {},
       "authority": {},
-      "shape": "star",
-      "color": "#1f8a5b",
-      "source": "catalog/engineering/software-deployment-patterns/sdp-agent-factory.yaml",
-      "tags": [
-        "software-deployment-pattern",
-        "agent-factory",
-        "aws",
-        "ecs-fargate",
-        "headless-neck",
-        "mcp",
-        "oauth21"
-      ],
+      "shape": "round-rectangle",
+      "color": "#7a6e60",
+      "source": "catalog/engineering/product-registrations/product-reg-submind-aws.yaml",
+      "tags": [],
       "ardCategory": "",
       "internalComponents": [],
-      "notes": {
-        "verification": "Verified read-only on 2026-11-15, 2026-11-18, and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory kernel and console images are tagged 0198d34 (control-plane:243 and gatekeeper-egress:158 registered 2026-11-30 3:28 PM America/Phoenix; console:165 and gatekeeper-ingress:155 registered 2026-11-30 1:24 PM America/Phoenix). garrison remains factory-prod-garrison:45 (registered 2026-11-16 1:33 PM America/Phoenix). agent-factory main (ae514b532876) is ahead of the running image.",
-        "deploymentTargets": "AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).",
-        "availabilityRequirement": "Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.",
-        "dataClassification": "Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).",
-        "failureDomain": {
-          "scope": "platform-wide",
-          "description": "Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory."
-        },
-        "externalDependencies": "Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); CodeBuild platform CI and deploy fallback (01M8ZY05PM-S5FQ); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR); Buzz relay at buzz.dalesackrider.com (01M8ZY05PK-YSRA) on Lightsail host buzz-relay. The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.",
-        "interServiceConnections": "The ALB host rules are the public front door: factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) share priority 12 to the Web Console; factory-dashboard.dalesackrider.com is the legacy alias at priority 10, still FACTORY_LOGIN_BASE_URL until agent-factory #669; garrison.dalesackrider.com goes to Agent Garrison (priority 20, still Cloudflare Access); cc.dalesackrider.com goes to Closing Climb (priority 30); the default host, including agent-factory.beercanlabs.com, goes to the Control Plane (still Cloudflare Access). The Web Console proxies /api/v1, /login, OAuth, and MCP to the Control Plane and /garrison to garrison.factory.internal:3000. Gatekeeper Ingress holds a WebSocket to the self-hosted Buzz relay at wss://buzz.dalesackrider.com. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.",
-        "secretsManagement": "AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).",
-        "iacAutomation": "Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).",
-        "loginAndIdentity": "Running control-plane task factory-prod-control-plane:243 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET probes on 2026-12-04 (America/Phoenix): the four factory shell hosts return 302 to /login; auth.dalesackrider.com serves /login, /.well-known/openid-configuration, and /jwks with 200; knowledge.dalesackrider.com returns 302 to https://auth.dalesackrider.com/authorize; garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task.",
-        "observability": "CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.",
-        "patternDeviations": "Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).",
-        "productRegistration": "Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).",
-        "incomplete": "Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. The running console task (factory-prod-console:165, image 0198d34) has no FACTORY_HEADS environment variable; Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. agent-factory main (ae514b532876) is ahead of the running image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are now authored for the Web Console front door, Control Plane /api/v1, /mcp, and OIDC discovery, and Garrison. Gatekeeper Ingress and Egress still need listener objects. FACTORY_DEFAULT_MODEL is empty on the running control-plane and gatekeeper-egress tasks; the live FACTORY_MODEL_CATALOG is Bedrock Converse only (including claude-haiku-4-5-bedrock and claude-sonnet-4-6-bedrock). Which catalog entry is the factory default was not determined from the task environment. Public DNS records were not read (Route53 in this account has only the private zone factory.internal)."
-      },
+      "notes": {},
       "requirements": [],
       "implementations": [],
       "appliesTo": {},
       "inherits": "",
       "scalingUnits": [],
-      "networkZones": [
-        {
-          "id": "edge",
-          "name": "Edge & Identity-Aware Ingress",
-          "tier": "frontend",
-          "description": "Cloudflare edge proxy and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs. Public front-door hosts are factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck), plus the legacy alias factory-dashboard.dalesackrider.com. Cloudflare Access still fronts garrison.dalesackrider.com and agent-factory.beercanlabs.com (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0)."
-        },
-        {
-          "id": "mailbox",
-          "name": "Mailbox, Headless Neck & Console Services",
-          "tier": "application",
-          "description": "Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal)."
-        },
-        {
-          "id": "agents",
-          "name": "Zero-Egress Agent Cartridge Compute",
-          "tier": "application",
-          "description": "Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \u2014 see decision record 01M7GYV3B6-8VN0)."
-        },
-        {
-          "id": "data",
-          "name": "Durable Mind, WORM Ledger, Config & Skill Storage",
-          "tier": "data",
-          "description": "Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds."
-        },
-        {
-          "id": "operator",
-          "name": "Operator workstations",
-          "description": "Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone."
-        }
-      ],
+      "networkZones": [],
       "ownedListeners": [],
-      "sdpConnections": [
-        {
-          "from": "01M7QCY010-KSCT",
-          "to": "01M8NH524D-9QMP",
-          "protocol": "S3 (:443)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "reads cost and usage exports from",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": "AWS Data Exports S3 prefix (S3 443 /exports)"
-        },
-        {
-          "from": "01M7QCY010-ZX4T",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "HTTPS (/api/v1/*)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "runs bench.yaml evaluations via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-VPCD",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "Headless Neck REST & OpenAPI 3.1",
-          "targetListener": "Headless Neck REST /api/v1 (REST 8088 /api/v1)"
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7QCY010-CDPG",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "admits cartridges & skills via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7QCY010-1NAQ",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "checks privileges & holds via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7QCY010-YM3F",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "records attested events in",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7GWXKXW-BPBV",
-          "protocol": "HTTP (:8081)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7QCY010-PF3F",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "brokers OAuth & App credentials via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7QCY010-KSCT",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "tracks & enforces spend via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7GWXKXW-7W49",
-          "protocol": "HTTP (:8090)",
-          "direction": "asynchronous",
-          "port": "",
-          "label": "sends events to",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7QCY010-8E7R",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "orchestrates wakes & lifecycle via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-EJWB",
-          "to": "01M7QCY010-ZYH3",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "verifies identity & mints tokens via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-BPBV",
-          "to": "01M7QCY010-1NAQ",
-          "protocol": "In-Process / HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "enforces outbound holds via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-BPBV",
-          "to": "01M7QCY010-KSCT",
-          "protocol": "In-Process / HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "enforces spend limits via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-BPBV",
-          "to": "01M7QCY010-PF3F",
-          "protocol": "In-Process / HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "resolves OAuth & App tokens via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-BPBV",
-          "to": "01M7QCY010-M2ZX",
-          "protocol": "In-Process TypeScript Module",
-          "direction": "synchronous",
-          "port": "",
-          "label": "routes model inference via",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-BPBV",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-7W49",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QAES9Q-MX3M",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QAES9Q-MX3M",
-          "to": "01M7GWXKXW-BPBV",
-          "protocol": "HTTP Reverse Proxy & CONNECT (:8081)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-83KN",
-          "to": "01M7QAES9Q-MX3M",
-          "protocol": "In-Container Process Supervision (PID 1)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "wraps & hydrates $MEMORY_DIR for",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-83KN",
-          "to": "01M7GWXKXW-4ZJF",
-          "protocol": "In-Container Process Supervision (PID 1)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "wraps & hydrates $MEMORY_DIR for",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-83KN",
-          "to": "01M7QAES9Q-FFCP",
-          "protocol": "HTTPS via S3 Gateway VPC Endpoint (:443)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "hydrates & pushes mind in",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-VTXC",
-          "to": "01M7QCY010-YM3F",
-          "protocol": "In-Process Stream Tap",
-          "direction": "event",
-          "port": "",
-          "label": "taps committed rows from",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-YM3F",
-          "to": "01M7QAES9Q-M4R9",
-          "protocol": "HTTPS (:443)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "checkpoints ledger to",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-YM3F",
-          "to": "01M7QAES9Q-10ZE",
-          "protocol": "NFSv4.1 over TLS (:2049)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "appends hash-chain to",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-8E7R",
-          "to": "01M7QAES9Q-MX3M",
-          "protocol": "AWS ECS RunTask API (:443)",
-          "direction": "asynchronous",
-          "port": "",
-          "label": "launches ECS RunTask for",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-8E7R",
-          "to": "01M7GWXKXW-4ZJF",
-          "protocol": "AWS ECS RunTask API (:443)",
-          "direction": "asynchronous",
-          "port": "",
-          "label": "launches ECS RunTask for",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-CDPG",
-          "to": "01M7QCKQX8-5W8P",
-          "protocol": "HTTPS (:443)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "reads & versions configs in",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-CDPG",
-          "to": "01M7QCKQX8-W76J",
-          "protocol": "HTTPS (:443)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "stores & resolves skills in",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-4ZJF",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "HTTP (:8088)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7GWXKXW-4ZJF",
-          "to": "01M7GWXKXW-BPBV",
-          "protocol": "HTTP Reverse Proxy & CONNECT (:8081)",
-          "direction": "synchronous",
-          "port": "",
-          "label": "calls",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7QCY010-HVC7",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "In-Process Callback",
-          "direction": "event",
-          "port": "",
-          "label": "fires scheduled wakes in",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        },
-        {
-          "from": "01M7KQAQCD-01CD",
-          "to": "01M7GWXKXW-EJWB",
-          "protocol": "",
-          "direction": "outbound",
-          "port": "",
-          "label": "/api/v1/* and /mcp",
-          "serviceGroup": "",
-          "targetInterface": "",
-          "targetListener": ""
-        }
-      ],
-      "serviceGroups": [
-        {
-          "name": "Control Plane & Cast kernel",
-          "deploymentTarget": "aws-us-east-1",
-          "substrate": "01M7GWTG2S-AC3R",
-          "exposedThrough": [
-            "01M7GTBMQS-YRGF",
-            "01M7GWTG2T-M2Q0"
-          ],
-          "deployableObjects": [
-            {
-              "ref": "01M7GWXKXW-EJWB",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-ZYH3",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-1NAQ",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-KSCT",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-PF3F",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-YM3F",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-8E7R",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-CDPG",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-HVC7",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-VTXC",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            }
-          ]
-        },
-        {
-          "name": "Gatekeeper zero-trust perimeter",
-          "deploymentTarget": "aws-us-east-1",
-          "substrate": "01M7GWTG2S-AC3R",
-          "deployableObjects": [
-            {
-              "ref": "01M7GWXKXW-7W49",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7GWXKXW-BPBV",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-M2ZX",
-              "networkZone": "mailbox",
-              "diagramTier": "application"
-            }
-          ]
-        },
-        {
-          "name": "Factory web console (factory, auth, api)",
-          "deploymentTarget": "aws-us-east-1",
-          "substrate": "01M7GWTG2S-AC3R",
-          "exposedThrough": [
-            "01M7GTBMQS-YRGF",
-            "01M7GWTG2T-M2Q0"
-          ],
-          "deployableObjects": [
-            {
-              "ref": "01M7GWXKXW-VPCD",
-              "networkZone": "mailbox",
-              "diagramTier": "presentation"
-            }
-          ]
-        },
-        {
-          "name": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
-          "deploymentTarget": "aws-us-east-1",
-          "substrate": "01M7GWTG2S-AC3R",
-          "deployableObjects": [
-            {
-              "ref": "01M7GWXKXW-4ZJF",
-              "networkZone": "agents",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QCY010-83KN",
-              "networkZone": "agents",
-              "diagramTier": "application"
-            },
-            {
-              "ref": "01M7QAES9Q-MX3M",
-              "networkZone": "agents",
-              "diagramTier": "application"
-            }
-          ]
-        },
-        {
-          "name": "Factory durable stores",
-          "deploymentTarget": "aws-us-east-1",
-          "deployableObjects": [
-            {
-              "ref": "01M7QAES9Q-10ZE",
-              "networkZone": "data",
-              "diagramTier": "data"
-            },
-            {
-              "ref": "01M7QAES9Q-M4R9",
-              "networkZone": "data",
-              "diagramTier": "data"
-            },
-            {
-              "ref": "01M7QCKQX8-5W8P",
-              "networkZone": "data",
-              "diagramTier": "data"
-            },
-            {
-              "ref": "01M7QCKQX8-W76J",
-              "networkZone": "data",
-              "diagramTier": "data"
-            },
-            {
-              "ref": "01M7QAES9Q-FFCP",
-              "networkZone": "data",
-              "diagramTier": "data"
-            },
-            {
-              "ref": "01M8NH524D-9QMP",
-              "networkZone": "data",
-              "diagramTier": "data"
-            }
-          ]
-        },
-        {
-          "name": "Operator & benchmark clients",
-          "deploymentTarget": "operator-workstation",
-          "substrate": "01M8NAJG0S-K39E",
-          "deployableObjects": [
-            {
-              "ref": "01M7KQAQCD-01CD",
-              "networkZone": "operator",
-              "diagramTier": "presentation"
-            },
-            {
-              "ref": "01M7QCY010-ZX4T",
-              "networkZone": "operator",
-              "diagramTier": "utility"
-            }
-          ]
-        }
-      ],
-      "groupExposure": [
-        {
-          "name": "Control Plane & Cast kernel",
-          "state": "devices",
-          "devices": [
-            "Cloudflare Global Anycast Edge Proxy Service",
-            "ALB factory-prod (auth, api, factory)"
-          ]
-        },
-        {
-          "name": "Gatekeeper zero-trust perimeter",
-          "state": "",
-          "devices": []
-        },
-        {
-          "name": "Factory web console (factory, auth, api)",
-          "state": "devices",
-          "devices": [
-            "Cloudflare Global Anycast Edge Proxy Service",
-            "ALB factory-prod (auth, api, factory)"
-          ]
-        },
-        {
-          "name": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
-          "state": "",
-          "devices": []
-        },
-        {
-          "name": "Factory durable stores",
-          "state": "",
-          "devices": []
-        },
-        {
-          "name": "Operator & benchmark clients",
-          "state": "",
-          "devices": []
-        }
-      ],
-      "tierVariants": [
-        {
-          "tier": "01M7KQAQCC-T9DS",
-          "deploymentTarget": {
-            "provider": "aws",
-            "region": "us-east-1"
-          },
-          "serviceGroupVariants": [
-            {
-              "serviceGroup": "Control Plane & Cast kernel",
-              "replicaCount": 1,
-              "notes": "Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1)."
-            },
-            {
-              "serviceGroup": "Gatekeeper zero-trust perimeter",
-              "replicaCount": 1,
-              "notes": "Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1."
-            },
-            {
-              "serviceGroup": "Factory web console (factory, auth, api)",
-              "replicaCount": 1,
-              "notes": "Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com."
-            },
-            {
-              "serviceGroup": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
-              "autoscaling": {
-                "enabled": true,
-                "min": 0,
-                "max": 50
-              },
-              "notes": "Disposable scale-to-zero ECS Fargate RunTask execution per wake."
-            }
-          ]
-        },
-        {
-          "tier": "01M7KQAQCC-EG06",
-          "deploymentTarget": {
-            "provider": "other"
-          },
-          "notes": "Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification."
-        }
-      ],
+      "sdpConnections": [],
+      "serviceGroups": [],
+      "groupExposure": [],
+      "tierVariants": [],
       "tierId": "",
       "purpose": "",
       "availabilityExpectation": "",
@@ -65021,76 +64359,7 @@ window.DRAFT_BROWSER_DATA = {
       "complianceScope": [],
       "parameterSurface": [],
       "followsReferenceArchitecture": "",
-      "decisionRecords": [
-        {
-          "ref": "01M7GTBMQS-SZBH",
-          "key": "edgeProxyDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-K9CZ",
-          "key": "deploymentTargets"
-        },
-        {
-          "ref": "01M7GYV3B6-K9CZ",
-          "key": "patternDeviations"
-        },
-        {
-          "ref": "01M7GYV3B6-8VN0",
-          "key": "interServiceConnections"
-        },
-        {
-          "ref": "01M7GYV3B6-8VN0",
-          "key": "externalDependencies"
-        },
-        {
-          "ref": "01M7GYV3B6-EEZ3",
-          "key": "accessControlModelDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-YE24",
-          "key": "secretsManagementDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-FASW",
-          "key": "dataClassification"
-        },
-        {
-          "ref": "01M7GYV3B6-FASW",
-          "key": "queryParameterizationDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-083M",
-          "key": "cryptographyStandardDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-RYSP",
-          "key": "availabilityRequirement"
-        },
-        {
-          "ref": "01M7GYV3B6-RYSP",
-          "key": "failureDomain"
-        },
-        {
-          "ref": "01M7GYV3B6-KB8Q",
-          "key": "errorHandlingLoggingDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-Q5NV",
-          "key": "iacAutomationDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-Q5NV",
-          "key": "productRegistrationDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-H03D",
-          "key": "aiGatewayRoutingDecision"
-        },
-        {
-          "ref": "01M7GYV3B6-H03D",
-          "key": "modelInferenceSpecDecision"
-        }
-      ],
+      "decisionRecords": [],
       "affectedComponent": "",
       "impact": "",
       "mitigationPath": "",
@@ -65106,303 +64375,12 @@ window.DRAFT_BROWSER_DATA = {
       "defaultSelection": false,
       "requirementCount": 0,
       "hasRiskRef": false,
-      "outboundRefs": [
-        {
-          "target": "01M7GWTG2S-AC3R",
-          "path": "serviceGroups[0].substrate"
-        },
-        {
-          "target": "01M7GTBMQS-YRGF",
-          "path": "serviceGroups[0].exposedThrough[0]"
-        },
-        {
-          "target": "01M7GWTG2T-M2Q0",
-          "path": "serviceGroups[0].exposedThrough[1]"
-        },
-        {
-          "target": "01M7GWXKXW-EJWB",
-          "path": "serviceGroups[0].deployableObjects[0].ref"
-        },
-        {
-          "target": "01M7QCY010-ZYH3",
-          "path": "serviceGroups[0].deployableObjects[1].ref"
-        },
-        {
-          "target": "01M7QCY010-1NAQ",
-          "path": "serviceGroups[0].deployableObjects[2].ref"
-        },
-        {
-          "target": "01M7QCY010-KSCT",
-          "path": "serviceGroups[0].deployableObjects[3].ref"
-        },
-        {
-          "target": "01M7QCY010-PF3F",
-          "path": "serviceGroups[0].deployableObjects[4].ref"
-        },
-        {
-          "target": "01M7QCY010-YM3F",
-          "path": "serviceGroups[0].deployableObjects[5].ref"
-        },
-        {
-          "target": "01M7QCY010-8E7R",
-          "path": "serviceGroups[0].deployableObjects[6].ref"
-        },
-        {
-          "target": "01M7QCY010-CDPG",
-          "path": "serviceGroups[0].deployableObjects[7].ref"
-        },
-        {
-          "target": "01M7QCY010-HVC7",
-          "path": "serviceGroups[0].deployableObjects[8].ref"
-        },
-        {
-          "target": "01M7QCY010-VTXC",
-          "path": "serviceGroups[0].deployableObjects[9].ref"
-        },
-        {
-          "target": "01M7GWTG2S-AC3R",
-          "path": "serviceGroups[1].substrate"
-        },
-        {
-          "target": "01M7GWXKXW-7W49",
-          "path": "serviceGroups[1].deployableObjects[0].ref"
-        },
-        {
-          "target": "01M7GWXKXW-BPBV",
-          "path": "serviceGroups[1].deployableObjects[1].ref"
-        },
-        {
-          "target": "01M7QCY010-M2ZX",
-          "path": "serviceGroups[1].deployableObjects[2].ref"
-        },
-        {
-          "target": "01M7GWTG2S-AC3R",
-          "path": "serviceGroups[2].substrate"
-        },
-        {
-          "target": "01M7GTBMQS-YRGF",
-          "path": "serviceGroups[2].exposedThrough[0]"
-        },
-        {
-          "target": "01M7GWTG2T-M2Q0",
-          "path": "serviceGroups[2].exposedThrough[1]"
-        },
-        {
-          "target": "01M7GWXKXW-VPCD",
-          "path": "serviceGroups[2].deployableObjects[0].ref"
-        },
-        {
-          "target": "01M7GWTG2S-AC3R",
-          "path": "serviceGroups[3].substrate"
-        },
-        {
-          "target": "01M7GWXKXW-4ZJF",
-          "path": "serviceGroups[3].deployableObjects[0].ref"
-        },
-        {
-          "target": "01M7QCY010-83KN",
-          "path": "serviceGroups[3].deployableObjects[1].ref"
-        },
-        {
-          "target": "01M7QAES9Q-MX3M",
-          "path": "serviceGroups[3].deployableObjects[2].ref"
-        },
-        {
-          "target": "01M7QAES9Q-10ZE",
-          "path": "serviceGroups[4].deployableObjects[0].ref"
-        },
-        {
-          "target": "01M7QAES9Q-M4R9",
-          "path": "serviceGroups[4].deployableObjects[1].ref"
-        },
-        {
-          "target": "01M7QCKQX8-5W8P",
-          "path": "serviceGroups[4].deployableObjects[2].ref"
-        },
-        {
-          "target": "01M7QCKQX8-W76J",
-          "path": "serviceGroups[4].deployableObjects[3].ref"
-        },
-        {
-          "target": "01M7QAES9Q-FFCP",
-          "path": "serviceGroups[4].deployableObjects[4].ref"
-        },
-        {
-          "target": "01M8NH524D-9QMP",
-          "path": "serviceGroups[4].deployableObjects[5].ref"
-        },
-        {
-          "target": "01M8NAJG0S-K39E",
-          "path": "serviceGroups[5].substrate"
-        },
-        {
-          "target": "01M7KQAQCD-01CD",
-          "path": "serviceGroups[5].deployableObjects[0].ref"
-        },
-        {
-          "target": "01M7QCY010-ZX4T",
-          "path": "serviceGroups[5].deployableObjects[1].ref"
-        },
-        {
-          "target": "01M7GTBMQS-SZBH",
-          "path": "decisionRecords[0].ref"
-        },
-        {
-          "target": "01M7GYV3B6-K9CZ",
-          "path": "decisionRecords[1].ref"
-        },
-        {
-          "target": "01M7GYV3B6-K9CZ",
-          "path": "decisionRecords[2].ref"
-        },
-        {
-          "target": "01M7GYV3B6-8VN0",
-          "path": "decisionRecords[3].ref"
-        },
-        {
-          "target": "01M7GYV3B6-8VN0",
-          "path": "decisionRecords[4].ref"
-        },
-        {
-          "target": "01M7GYV3B6-EEZ3",
-          "path": "decisionRecords[5].ref"
-        },
-        {
-          "target": "01M7GYV3B6-YE24",
-          "path": "decisionRecords[6].ref"
-        },
-        {
-          "target": "01M7GYV3B6-FASW",
-          "path": "decisionRecords[7].ref"
-        },
-        {
-          "target": "01M7GYV3B6-FASW",
-          "path": "decisionRecords[8].ref"
-        },
-        {
-          "target": "01M7GYV3B6-083M",
-          "path": "decisionRecords[9].ref"
-        },
-        {
-          "target": "01M7GYV3B6-RYSP",
-          "path": "decisionRecords[10].ref"
-        },
-        {
-          "target": "01M7GYV3B6-RYSP",
-          "path": "decisionRecords[11].ref"
-        },
-        {
-          "target": "01M7GYV3B6-KB8Q",
-          "path": "decisionRecords[12].ref"
-        },
-        {
-          "target": "01M7GYV3B6-Q5NV",
-          "path": "decisionRecords[13].ref"
-        },
-        {
-          "target": "01M7GYV3B6-Q5NV",
-          "path": "decisionRecords[14].ref"
-        },
-        {
-          "target": "01M7GYV3B6-H03D",
-          "path": "decisionRecords[15].ref"
-        },
-        {
-          "target": "01M7GYV3B6-H03D",
-          "path": "decisionRecords[16].ref"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[0].requirementGroup"
-        },
-        {
-          "target": "01M15XYZXT-KTJA",
-          "path": "requirementImplementations[1].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[2].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[3].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[4].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[5].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[6].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[7].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[8].requirementGroup"
-        },
-        {
-          "target": "01M15WPEFV-ZMA9",
-          "path": "requirementImplementations[9].requirementGroup"
-        },
-        {
-          "target": "01M15XYZXT-KTJA",
-          "path": "requirementImplementations[10].requirementGroup"
-        }
-      ],
-      "referencedBy": [
-        {
-          "source": "01M7GYV3B6-K9CZ",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-083M",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-FASW",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-Q5NV",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-EEZ3",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-H03D",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-8VN0",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-KB8Q",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-RYSP",
-          "path": "linkedObject"
-        },
-        {
-          "source": "01M7GYV3B6-YE24",
-          "path": "linkedObject"
-        }
-      ],
-      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M15NEKT7-S14J\",\n  \"type\": \"software_deployment_pattern\",\n  \"name\": \"BeerCanLabs Agent Factory Deployment Pattern\",\n  \"aliases\": [\n    \"Skippy's Submind Agent Factory Deployment Pattern\",\n    \"BeerCanLabs Agent Factory\"\n  ],\n  \"description\": \"Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).\",\n  \"version\": \"2.1.0\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"software-deployment-pattern\",\n    \"agent-factory\",\n    \"aws\",\n    \"ecs-fargate\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"networkZones\": [\n    {\n      \"id\": \"edge\",\n      \"name\": \"Edge & Identity-Aware Ingress\",\n      \"tier\": \"frontend\",\n      \"description\": \"Cloudflare edge proxy and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs. Public front-door hosts are factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck), plus the legacy alias factory-dashboard.dalesackrider.com. Cloudflare Access still fronts garrison.dalesackrider.com and agent-factory.beercanlabs.com (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"mailbox\",\n      \"name\": \"Mailbox, Headless Neck & Console Services\",\n      \"tier\": \"application\",\n      \"description\": \"Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal).\"\n    },\n    {\n      \"id\": \"agents\",\n      \"name\": \"Zero-Egress Agent Cartridge Compute\",\n      \"tier\": \"application\",\n      \"description\": \"Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \\u2014 see decision record 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"data\",\n      \"name\": \"Durable Mind, WORM Ledger, Config & Skill Storage\",\n      \"tier\": \"data\",\n      \"description\": \"Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds.\"\n    },\n    {\n      \"id\": \"operator\",\n      \"name\": \"Operator workstations\",\n      \"description\": \"Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone.\"\n    }\n  ],\n  \"serviceGroups\": [\n    {\n      \"name\": \"Control Plane & Cast kernel\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"exposedThrough\": [\n        \"01M7GTBMQS-YRGF\",\n        \"01M7GWTG2T-M2Q0\"\n      ],\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-EJWB\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZYH3\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-1NAQ\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-KSCT\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-PF3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-YM3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-8E7R\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-CDPG\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-HVC7\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-VTXC\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Gatekeeper zero-trust perimeter\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-7W49\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7GWXKXW-BPBV\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-M2ZX\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory web console (factory, auth, api)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"exposedThrough\": [\n        \"01M7GTBMQS-YRGF\",\n        \"01M7GWTG2T-M2Q0\"\n      ],\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-VPCD\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"presentation\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-4ZJF\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-83KN\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-MX3M\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory durable stores\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7QAES9Q-10ZE\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-M4R9\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-5W8P\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-W76J\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-FFCP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M8NH524D-9QMP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Operator & benchmark clients\",\n      \"deploymentTarget\": \"operator-workstation\",\n      \"substrate\": \"01M8NAJG0S-K39E\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7KQAQCD-01CD\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"presentation\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZX4T\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"utility\"\n        }\n      ]\n    }\n  ],\n  \"tierVariants\": [\n    {\n      \"tier\": \"01M7KQAQCC-T9DS\",\n      \"deploymentTarget\": {\n        \"provider\": \"aws\",\n        \"region\": \"us-east-1\"\n      },\n      \"serviceGroupVariants\": [\n        {\n          \"serviceGroup\": \"Control Plane & Cast kernel\",\n          \"replicaCount\": 1,\n          \"notes\": \"Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1).\"\n        },\n        {\n          \"serviceGroup\": \"Gatekeeper zero-trust perimeter\",\n          \"replicaCount\": 1,\n          \"notes\": \"Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1.\"\n        },\n        {\n          \"serviceGroup\": \"Factory web console (factory, auth, api)\",\n          \"replicaCount\": 1,\n          \"notes\": \"Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com.\"\n        },\n        {\n          \"serviceGroup\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n          \"autoscaling\": {\n            \"enabled\": true,\n            \"min\": 0,\n            \"max\": 50\n          },\n          \"notes\": \"Disposable scale-to-zero ECS Fargate RunTask execution per wake.\"\n        }\n      ]\n    },\n    {\n      \"tier\": \"01M7KQAQCC-EG06\",\n      \"deploymentTarget\": {\n        \"provider\": \"other\"\n      },\n      \"notes\": \"Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification.\"\n    }\n  ],\n  \"decisionRecords\": [\n    {\n      \"ref\": \"01M7GTBMQS-SZBH\",\n      \"key\": \"edgeProxyDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"deploymentTargets\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"patternDeviations\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"interServiceConnections\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"externalDependencies\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-EEZ3\",\n      \"key\": \"accessControlModelDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-YE24\",\n      \"key\": \"secretsManagementDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"dataClassification\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"queryParameterizationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-083M\",\n      \"key\": \"cryptographyStandardDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"availabilityRequirement\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"failureDomain\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-KB8Q\",\n      \"key\": \"errorHandlingLoggingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"iacAutomationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"productRegistrationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"aiGatewayRoutingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"modelInferenceSpecDecision\"\n    }\n  ],\n  \"requirementImplementations\": [\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-expand-contract-migrations\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-parameterized-queries\",\n      \"status\": \"satisfied\",\n      \"notes\": \"Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-no-gate-suppressions\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-rollback-mechanism\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-composable-iac\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-ephemeral-preview-environments\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-json-structured-logging\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-slo-error-budget\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-zero-downtime-deployment\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-automated-security-gates\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-third-party-component-security\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only on 2026-11-15, 2026-11-18, and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory kernel and console images are tagged 0198d34 (control-plane:243 and gatekeeper-egress:158 registered 2026-11-30 3:28 PM America/Phoenix; console:165 and gatekeeper-ingress:155 registered 2026-11-30 1:24 PM America/Phoenix). garrison remains factory-prod-garrison:45 (registered 2026-11-16 1:33 PM America/Phoenix). agent-factory main (ae514b532876) is ahead of the running image.\",\n    \"deploymentTargets\": \"AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).\",\n    \"availabilityRequirement\": \"Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.\",\n    \"dataClassification\": \"Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).\",\n    \"failureDomain\": {\n      \"scope\": \"platform-wide\",\n      \"description\": \"Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory.\"\n    },\n    \"externalDependencies\": \"Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); CodeBuild platform CI and deploy fallback (01M8ZY05PM-S5FQ); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR); Buzz relay at buzz.dalesackrider.com (01M8ZY05PK-YSRA) on Lightsail host buzz-relay. The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.\",\n    \"interServiceConnections\": \"The ALB host rules are the public front door: factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) share priority 12 to the Web Console; factory-dashboard.dalesackrider.com is the legacy alias at priority 10, still FACTORY_LOGIN_BASE_URL until agent-factory #669; garrison.dalesackrider.com goes to Agent Garrison (priority 20, still Cloudflare Access); cc.dalesackrider.com goes to Closing Climb (priority 30); the default host, including agent-factory.beercanlabs.com, goes to the Control Plane (still Cloudflare Access). The Web Console proxies /api/v1, /login, OAuth, and MCP to the Control Plane and /garrison to garrison.factory.internal:3000. Gatekeeper Ingress holds a WebSocket to the self-hosted Buzz relay at wss://buzz.dalesackrider.com. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.\",\n    \"secretsManagement\": \"AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).\",\n    \"iacAutomation\": \"Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).\",\n    \"loginAndIdentity\": \"Running control-plane task factory-prod-control-plane:243 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET probes on 2026-12-04 (America/Phoenix): the four factory shell hosts return 302 to /login; auth.dalesackrider.com serves /login, /.well-known/openid-configuration, and /jwks with 200; knowledge.dalesackrider.com returns 302 to https://auth.dalesackrider.com/authorize; garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task.\",\n    \"observability\": \"CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.\",\n    \"patternDeviations\": \"Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).\",\n    \"productRegistration\": \"Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).\",\n    \"incomplete\": \"Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. The running console task (factory-prod-console:165, image 0198d34) has no FACTORY_HEADS environment variable; Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. agent-factory main (ae514b532876) is ahead of the running image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are now authored for the Web Console front door, Control Plane /api/v1, /mcp, and OIDC discovery, and Garrison. Gatekeeper Ingress and Egress still need listener objects. FACTORY_DEFAULT_MODEL is empty on the running control-plane and gatekeeper-egress tasks; the live FACTORY_MODEL_CATALOG is Bedrock Converse only (including claude-haiku-4-5-bedrock and claude-sonnet-4-6-bedrock). Which catalog entry is the factory default was not determined from the task environment. Public DNS records were not read (Route53 in this account has only the private zone factory.internal).\"\n  },\n  \"_source\": \"catalog/engineering/software-deployment-patterns/sdp-agent-factory.yaml\"\n}",
+      "outboundRefs": [],
+      "referencedBy": [],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M9HEAY4A-Z9DR\",\n  \"type\": \"product_registration\",\n  \"name\": \"BeerCanLabs Agent Factory\",\n  \"status\": \"active\",\n  \"description\": \"BeerCanLabs/submind-aws, the AWS operational deployment repository for BeerCanLabs Agent Factory. It owns and syncs SDP 01M15NEKT7-S14J (factory-prod, us-east-1).\",\n  \"catalogStatus\": \"complete\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"repository\": {\n    \"provider\": \"github\",\n    \"url\": \"https://github.com/BeerCanLabs/submind-aws\",\n    \"defaultBranch\": \"main\",\n    \"id\": 1379138059,\n    \"ownerId\": 322817699\n  },\n  \"sdpManifest\": {\n    \"mode\": \"git\",\n    \"path\": \".draft/sdp.yaml\",\n    \"branch\": \"main\"\n  },\n  \"_source\": \"catalog/engineering/product-registrations/product-reg-submind-aws.yaml\"\n}",
       "existsInCatalog": true,
       "outboundRelationships": [],
-      "inboundRelationships": [],
-      "diagramPage": "diagrams/beercanlabs-agent-factory-deployment-pattern.html"
+      "inboundRelationships": []
     },
     "01M7GTBMQR-GB2Z": {
       "id": "01M7GTBMQR-GB2Z",
@@ -66914,11 +65892,11 @@ window.DRAFT_BROWSER_DATA = {
       "outboundRefs": [],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
+          "source": "01M7GTBMQS-YRGF",
           "path": "decisionRecords[0].ref"
         },
         {
-          "source": "01M7GTBMQS-YRGF",
+          "source": "01M15NEKT7-S14J",
           "path": "decisionRecords[0].ref"
         }
       ],
@@ -75146,14 +74124,6 @@ window.DRAFT_BROWSER_DATA = {
       ],
       "referencedBy": [
         {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[0].exposedThrough[1]"
-        },
-        {
-          "source": "01M15NEKT7-S14J",
-          "path": "serviceGroups[2].exposedThrough[1]"
-        },
-        {
           "source": "01M8ZY05PH-M0NW",
           "path": "source"
         },
@@ -75176,6 +74146,14 @@ window.DRAFT_BROWSER_DATA = {
         {
           "source": "01M7KQAQCD-9JK7",
           "path": "source"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[0].exposedThrough[1]"
+        },
+        {
+          "source": "01M15NEKT7-S14J",
+          "path": "serviceGroups[2].exposedThrough[1]"
         }
       ],
       "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M7GWTG2T-M2Q0\",\n  \"type\": \"network_service\",\n  \"name\": \"ALB factory-prod (auth, api, factory)\",\n  \"aliases\": [\n    \"AWS Application Load Balancer - factory-prod\",\n    \"factory-prod ALB\"\n  ],\n  \"description\": \"Internet-facing ALB that is the AWS origin behind the Cloudflare edge for Agent Factory and Closing Climb hostnames.\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"aws\",\n    \"alb\",\n    \"load-balancer\",\n    \"ingress\",\n    \"agent-factory\",\n    \"closing-climb\"\n  ],\n  \"deliveryModel\": \"paas\",\n  \"vendor\": \"Amazon Web Services\",\n  \"productName\": \"Elastic Load Balancing Application Load Balancer\",\n  \"productVersion\": \"managed\",\n  \"patchingOwner\": \"aws-managed\",\n  \"authenticationModel\": \"iam\",\n  \"networkFunction\": \"Layer 7 host-based routing and TLS termination for the factory-prod ECS services.\",\n  \"protocols\": [\n    \"HTTPS\",\n    \"HTTP\"\n  ],\n  \"capabilities\": [\n    \"01KSWVZSZ5-M0FR\",\n    \"01KT0XNZEY-RVTG\"\n  ],\n  \"provisioningModel\": \"reference-only\",\n  \"listeners\": [\n    {\n      \"name\": \"factory.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Browser console and UX heads. Host-header rule priority 12 forwards to the Web Console.\"\n    },\n    {\n      \"name\": \"auth.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Factory sign-in and OAuth 2.1 / OIDC front door. Host-header rule priority 12 forwards to the Web Console, which proxies login and OIDC to the Control Plane.\"\n    },\n    {\n      \"name\": \"api.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Public API and MCP neck (FACTORY_PUBLIC_BASE_URL). Host-header rule priority 12 forwards to the Web Console, which proxies /api/v1, /mcp, OAuth, and webhooks to the Control Plane.\"\n    },\n    {\n      \"name\": \"factory-dashboard.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Legacy console alias and current FACTORY_LOGIN_BASE_URL until agent-factory\"\n    },\n    {\n      \"name\": \"garrison.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Agent Garrison UI. Host-header rule priority 20 forwards to the garrison target group.\"\n    },\n    {\n      \"name\": \"cc.dalesackrider.com\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Closing Climb. Host-header rule priority 30 forwards to the closing-climb-prod target group.\"\n    },\n    {\n      \"name\": \"default HTTPS\",\n      \"protocol\": \"HTTPS\",\n      \"port\": 443,\n      \"description\": \"Default action (and a dummy ECS-validation path at priority 99) forwards to the control-plane target group, including agent-factory.beercanlabs.com.\"\n    },\n    {\n      \"name\": \"HTTP to HTTPS redirect\",\n      \"protocol\": \"HTTP\",\n      \"port\": 80,\n      \"description\": \"Default action redirects to HTTPS 443.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only from AWS account ending 2296 (us-east-1) on 2026-11-15 and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix).\",\n    \"listeners\": \"HTTP 80 (default action 301 redirect to HTTPS 443, verified 2026-11-29) and HTTPS 443.\",\n    \"routing\": \"Host rules on the HTTPS listener: prio 10 factory-dashboard.dalesackrider.com -> console; prio 12 factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com -> console; prio 20 garrison.dalesackrider.com -> garrison; prio 30 cc.dalesackrider.com -> closing-climb-prod; default and a dummy ECS-validation path -> control-plane (factory-prod-cp).\",\n    \"certificates\": \"ACM certificates attached to the HTTPS listener, re-read on 2026-12-04 \\u2014 *.dalesackrider.com, submind-aws.dalesackrider.com, and agent-factory.beercanlabs.com (default).\",\n    \"edge\": \"factory-dashboard, factory, auth, api, garrison, and agent-factory.beercanlabs.com answered through Cloudflare (server: cloudflare) on 2026-12-04. Public DNS was not read from Route53 (this account has only the private zone factory.internal); origin records were not read from Cloudflare.\",\n    \"provisioning\": \"Provisioned by Terraform in BeerCanLabs/agent-factory landing-zones/aws (S3 backend); module not yet packaged as a DRAFT deployablePackage.\",\n    \"incomplete\": \"Other factory services behind this ALB (Garrison, Closing Climb, default-to-control-plane) are documented on the SDP deployment view, not the focused network view.\",\n    \"networkView\": \"docs/diagrams/factory-prod-network.html and docs/factory-prod-network.md, verified 2026-12-06 evening America/Phoenix. Security group factory-prod-alb allows TCP 80/443 only from Cloudflare's official IPv4 ranges (15 CIDRs). No IPv6. No AWS WAF is associated with the ALB. There is no NAT gateway in the VPC.\"\n  },\n  \"_source\": \"catalog/shared-services/network-services/network-service-aws-alb-factory-prod.yaml\"\n}",
@@ -75475,16 +74453,16 @@ window.DRAFT_BROWSER_DATA = {
           "path": "runtimeSpec.dependencies[0].ref"
         },
         {
+          "source": "01M7QAES9Q-RHA3",
+          "path": "source"
+        },
+        {
           "source": "01M15NEKT7-S14J",
           "path": "serviceGroups[0].exposedThrough[0]"
         },
         {
           "source": "01M15NEKT7-S14J",
           "path": "serviceGroups[2].exposedThrough[0]"
-        },
-        {
-          "source": "01M7QAES9Q-RHA3",
-          "path": "source"
         },
         {
           "source": "0C2JQD5S29-RJNY",
@@ -78341,6 +77319,1216 @@ window.DRAFT_BROWSER_DATA = {
       "existsInCatalog": true,
       "outboundRelationships": [],
       "inboundRelationships": []
+    },
+    "01M15NEKT7-S14J": {
+      "id": "01M15NEKT7-S14J",
+      "uid": "01M15NEKT7-S14J",
+      "name": "BeerCanLabs Agent Factory Deployment Pattern",
+      "aliases": [
+        "Skippy's Submind Agent Factory Deployment Pattern",
+        "BeerCanLabs Agent Factory"
+      ],
+      "type": "software_deployment_pattern",
+      "typeLabel": "SoftwareDeploymentPattern",
+      "filterType": "software_deployment_pattern",
+      "category": "",
+      "deliveryModel": "",
+      "domain": "",
+      "description": "Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).",
+      "icon": "",
+      "version": "2.1.0",
+      "catalogStatus": "incomplete",
+      "lifecycleStatus": "preferred",
+      "status": "",
+      "businessContext": {
+        "productFamily": "Skippy / Agent Factory"
+      },
+      "product": "",
+      "runsOn": "",
+      "subtype": "",
+      "vendor": "",
+      "productName": "",
+      "productVersion": "",
+      "classification": "",
+      "platformDependency": "",
+      "capabilities": [],
+      "configurations": [],
+      "networkPlacement": "",
+      "patchingOwner": "",
+      "complianceCerts": [],
+      "requirementGroups": [],
+      "requirementImplementations": [
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-expand-contract-migrations",
+          "status": "not-compliant",
+          "notes": "The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW."
+        },
+        {
+          "requirementGroup": "01M15XYZXT-KTJA",
+          "requirementId": "req-asvs-parameterized-queries",
+          "status": "satisfied",
+          "notes": "Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-no-gate-suppressions",
+          "status": "not-compliant",
+          "notes": "packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-rollback-mechanism",
+          "status": "not-compliant",
+          "notes": "Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-l3-composable-iac",
+          "status": "not-compliant",
+          "notes": "Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-l3-ephemeral-preview-environments",
+          "status": "not-compliant",
+          "notes": "No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-l3-json-structured-logging",
+          "status": "not-compliant",
+          "notes": "Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-l3-slo-error-budget",
+          "status": "not-compliant",
+          "notes": "No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-l3-zero-downtime-deployment",
+          "status": "not-compliant",
+          "notes": "Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV."
+        },
+        {
+          "requirementGroup": "01M15WPEFV-ZMA9",
+          "requirementId": "req-l3-automated-security-gates",
+          "status": "not-compliant",
+          "notes": "No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV."
+        },
+        {
+          "requirementGroup": "01M15XYZXT-KTJA",
+          "requirementId": "req-asvs-third-party-component-security",
+          "status": "not-compliant",
+          "notes": "No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV."
+        }
+      ],
+      "dataLeavesInfrastructure": null,
+      "dataResidencyCommitment": "",
+      "dpaNotes": "",
+      "vendorSLA": "",
+      "authenticationModel": "",
+      "incidentNotificationProcess": "",
+      "owner": {
+        "team": "platform-ai-team",
+        "contact": "platform-ai@example.com"
+      },
+      "definitionOwner": {},
+      "provider": {},
+      "authority": {},
+      "shape": "star",
+      "color": "#1f8a5b",
+      "source": "external_sdps/beercanlabs__submind-aws/sdp.yaml",
+      "tags": [
+        "software-deployment-pattern",
+        "agent-factory",
+        "aws",
+        "ecs-fargate",
+        "headless-neck",
+        "mcp",
+        "oauth21"
+      ],
+      "ardCategory": "",
+      "internalComponents": [],
+      "notes": {
+        "verification": "Verified read-only on 2026-11-15, 2026-11-18, and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory kernel and console images are tagged 0198d34 (control-plane:243 and gatekeeper-egress:158 registered 2026-11-30 3:28 PM America/Phoenix; console:165 and gatekeeper-ingress:155 registered 2026-11-30 1:24 PM America/Phoenix). garrison remains factory-prod-garrison:45 (registered 2026-11-16 1:33 PM America/Phoenix). agent-factory main (ae514b532876) is ahead of the running image.",
+        "deploymentTargets": "AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).",
+        "availabilityRequirement": "Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.",
+        "dataClassification": "Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).",
+        "failureDomain": {
+          "scope": "platform-wide",
+          "description": "Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory."
+        },
+        "externalDependencies": "Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); CodeBuild platform CI and deploy fallback (01M8ZY05PM-S5FQ); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR); Buzz relay at buzz.dalesackrider.com (01M8ZY05PK-YSRA) on Lightsail host buzz-relay. The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.",
+        "interServiceConnections": "The ALB host rules are the public front door: factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) share priority 12 to the Web Console; factory-dashboard.dalesackrider.com is the legacy alias at priority 10, still FACTORY_LOGIN_BASE_URL until agent-factory #669; garrison.dalesackrider.com goes to Agent Garrison (priority 20, still Cloudflare Access); cc.dalesackrider.com goes to Closing Climb (priority 30); the default host, including agent-factory.beercanlabs.com, goes to the Control Plane (still Cloudflare Access). The Web Console proxies /api/v1, /login, OAuth, and MCP to the Control Plane and /garrison to garrison.factory.internal:3000. Gatekeeper Ingress holds a WebSocket to the self-hosted Buzz relay at wss://buzz.dalesackrider.com. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.",
+        "secretsManagement": "AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).",
+        "iacAutomation": "Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).",
+        "loginAndIdentity": "Running control-plane task factory-prod-control-plane:243 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET probes on 2026-12-04 (America/Phoenix): the four factory shell hosts return 302 to /login; auth.dalesackrider.com serves /login, /.well-known/openid-configuration, and /jwks with 200; knowledge.dalesackrider.com returns 302 to https://auth.dalesackrider.com/authorize; garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task.",
+        "observability": "CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.",
+        "patternDeviations": "Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).",
+        "productRegistration": "Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).",
+        "incomplete": "Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. The running console task (factory-prod-console:165, image 0198d34) has no FACTORY_HEADS environment variable; Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. agent-factory main (ae514b532876) is ahead of the running image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are now authored for the Web Console front door, Control Plane /api/v1, /mcp, and OIDC discovery, and Garrison. Gatekeeper Ingress and Egress still need listener objects. FACTORY_DEFAULT_MODEL is empty on the running control-plane and gatekeeper-egress tasks; the live FACTORY_MODEL_CATALOG is Bedrock Converse only (including claude-haiku-4-5-bedrock and claude-sonnet-4-6-bedrock). Which catalog entry is the factory default was not determined from the task environment. Public DNS records were not read (Route53 in this account has only the private zone factory.internal)."
+      },
+      "requirements": [],
+      "implementations": [],
+      "appliesTo": {},
+      "inherits": "",
+      "scalingUnits": [],
+      "networkZones": [
+        {
+          "id": "edge",
+          "name": "Edge & Identity-Aware Ingress",
+          "tier": "frontend",
+          "description": "Cloudflare edge proxy and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs. Public front-door hosts are factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck), plus the legacy alias factory-dashboard.dalesackrider.com. Cloudflare Access still fronts garrison.dalesackrider.com and agent-factory.beercanlabs.com (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0)."
+        },
+        {
+          "id": "mailbox",
+          "name": "Mailbox, Headless Neck & Console Services",
+          "tier": "application",
+          "description": "Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal)."
+        },
+        {
+          "id": "agents",
+          "name": "Zero-Egress Agent Cartridge Compute",
+          "tier": "application",
+          "description": "Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \u2014 see decision record 01M7GYV3B6-8VN0)."
+        },
+        {
+          "id": "data",
+          "name": "Durable Mind, WORM Ledger, Config & Skill Storage",
+          "tier": "data",
+          "description": "Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds."
+        },
+        {
+          "id": "operator",
+          "name": "Operator workstations",
+          "description": "Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone."
+        }
+      ],
+      "ownedListeners": [],
+      "sdpConnections": [
+        {
+          "from": "01M7QCY010-KSCT",
+          "to": "01M8NH524D-9QMP",
+          "protocol": "S3 (:443)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "reads cost and usage exports from",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": "AWS Data Exports S3 prefix (S3 443 /exports)"
+        },
+        {
+          "from": "01M7QCY010-ZX4T",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "HTTPS (/api/v1/*)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "runs bench.yaml evaluations via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-VPCD",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "Headless Neck REST & OpenAPI 3.1",
+          "targetListener": "Headless Neck REST /api/v1 (REST 8088 /api/v1)"
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7QCY010-CDPG",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "admits cartridges & skills via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7QCY010-1NAQ",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "checks privileges & holds via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7QCY010-YM3F",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "records attested events in",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7GWXKXW-BPBV",
+          "protocol": "HTTP (:8081)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7QCY010-PF3F",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "brokers OAuth & App credentials via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7QCY010-KSCT",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "tracks & enforces spend via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7GWXKXW-7W49",
+          "protocol": "HTTP (:8090)",
+          "direction": "asynchronous",
+          "port": "",
+          "label": "sends events to",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7QCY010-8E7R",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "orchestrates wakes & lifecycle via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-EJWB",
+          "to": "01M7QCY010-ZYH3",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "verifies identity & mints tokens via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-BPBV",
+          "to": "01M7QCY010-1NAQ",
+          "protocol": "In-Process / HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "enforces outbound holds via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-BPBV",
+          "to": "01M7QCY010-KSCT",
+          "protocol": "In-Process / HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "enforces spend limits via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-BPBV",
+          "to": "01M7QCY010-PF3F",
+          "protocol": "In-Process / HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "resolves OAuth & App tokens via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-BPBV",
+          "to": "01M7QCY010-M2ZX",
+          "protocol": "In-Process TypeScript Module",
+          "direction": "synchronous",
+          "port": "",
+          "label": "routes model inference via",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-BPBV",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-7W49",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QAES9Q-MX3M",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QAES9Q-MX3M",
+          "to": "01M7GWXKXW-BPBV",
+          "protocol": "HTTP Reverse Proxy & CONNECT (:8081)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-83KN",
+          "to": "01M7QAES9Q-MX3M",
+          "protocol": "In-Container Process Supervision (PID 1)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "wraps & hydrates $MEMORY_DIR for",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-83KN",
+          "to": "01M7GWXKXW-4ZJF",
+          "protocol": "In-Container Process Supervision (PID 1)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "wraps & hydrates $MEMORY_DIR for",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-83KN",
+          "to": "01M7QAES9Q-FFCP",
+          "protocol": "HTTPS via S3 Gateway VPC Endpoint (:443)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "hydrates & pushes mind in",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-VTXC",
+          "to": "01M7QCY010-YM3F",
+          "protocol": "In-Process Stream Tap",
+          "direction": "event",
+          "port": "",
+          "label": "taps committed rows from",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-YM3F",
+          "to": "01M7QAES9Q-M4R9",
+          "protocol": "HTTPS (:443)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "checkpoints ledger to",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-YM3F",
+          "to": "01M7QAES9Q-10ZE",
+          "protocol": "NFSv4.1 over TLS (:2049)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "appends hash-chain to",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-8E7R",
+          "to": "01M7QAES9Q-MX3M",
+          "protocol": "AWS ECS RunTask API (:443)",
+          "direction": "asynchronous",
+          "port": "",
+          "label": "launches ECS RunTask for",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-8E7R",
+          "to": "01M7GWXKXW-4ZJF",
+          "protocol": "AWS ECS RunTask API (:443)",
+          "direction": "asynchronous",
+          "port": "",
+          "label": "launches ECS RunTask for",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-CDPG",
+          "to": "01M7QCKQX8-5W8P",
+          "protocol": "HTTPS (:443)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "reads & versions configs in",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-CDPG",
+          "to": "01M7QCKQX8-W76J",
+          "protocol": "HTTPS (:443)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "stores & resolves skills in",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-4ZJF",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "HTTP (:8088)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7GWXKXW-4ZJF",
+          "to": "01M7GWXKXW-BPBV",
+          "protocol": "HTTP Reverse Proxy & CONNECT (:8081)",
+          "direction": "synchronous",
+          "port": "",
+          "label": "calls",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7QCY010-HVC7",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "In-Process Callback",
+          "direction": "event",
+          "port": "",
+          "label": "fires scheduled wakes in",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        },
+        {
+          "from": "01M7KQAQCD-01CD",
+          "to": "01M7GWXKXW-EJWB",
+          "protocol": "",
+          "direction": "outbound",
+          "port": "",
+          "label": "/api/v1/* and /mcp",
+          "serviceGroup": "",
+          "targetInterface": "",
+          "targetListener": ""
+        }
+      ],
+      "serviceGroups": [
+        {
+          "name": "Control Plane & Cast kernel",
+          "deploymentTarget": "aws-us-east-1",
+          "substrate": "01M7GWTG2S-AC3R",
+          "exposedThrough": [
+            "01M7GTBMQS-YRGF",
+            "01M7GWTG2T-M2Q0"
+          ],
+          "deployableObjects": [
+            {
+              "ref": "01M7GWXKXW-EJWB",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-ZYH3",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-1NAQ",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-KSCT",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-PF3F",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-YM3F",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-8E7R",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-CDPG",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-HVC7",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-VTXC",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            }
+          ]
+        },
+        {
+          "name": "Gatekeeper zero-trust perimeter",
+          "deploymentTarget": "aws-us-east-1",
+          "substrate": "01M7GWTG2S-AC3R",
+          "deployableObjects": [
+            {
+              "ref": "01M7GWXKXW-7W49",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7GWXKXW-BPBV",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-M2ZX",
+              "networkZone": "mailbox",
+              "diagramTier": "application"
+            }
+          ]
+        },
+        {
+          "name": "Factory web console (factory, auth, api)",
+          "deploymentTarget": "aws-us-east-1",
+          "substrate": "01M7GWTG2S-AC3R",
+          "exposedThrough": [
+            "01M7GTBMQS-YRGF",
+            "01M7GWTG2T-M2Q0"
+          ],
+          "deployableObjects": [
+            {
+              "ref": "01M7GWXKXW-VPCD",
+              "networkZone": "mailbox",
+              "diagramTier": "presentation"
+            }
+          ]
+        },
+        {
+          "name": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
+          "deploymentTarget": "aws-us-east-1",
+          "substrate": "01M7GWTG2S-AC3R",
+          "deployableObjects": [
+            {
+              "ref": "01M7GWXKXW-4ZJF",
+              "networkZone": "agents",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QCY010-83KN",
+              "networkZone": "agents",
+              "diagramTier": "application"
+            },
+            {
+              "ref": "01M7QAES9Q-MX3M",
+              "networkZone": "agents",
+              "diagramTier": "application"
+            }
+          ]
+        },
+        {
+          "name": "Factory durable stores",
+          "deploymentTarget": "aws-us-east-1",
+          "deployableObjects": [
+            {
+              "ref": "01M7QAES9Q-10ZE",
+              "networkZone": "data",
+              "diagramTier": "data"
+            },
+            {
+              "ref": "01M7QAES9Q-M4R9",
+              "networkZone": "data",
+              "diagramTier": "data"
+            },
+            {
+              "ref": "01M7QCKQX8-5W8P",
+              "networkZone": "data",
+              "diagramTier": "data"
+            },
+            {
+              "ref": "01M7QCKQX8-W76J",
+              "networkZone": "data",
+              "diagramTier": "data"
+            },
+            {
+              "ref": "01M7QAES9Q-FFCP",
+              "networkZone": "data",
+              "diagramTier": "data"
+            },
+            {
+              "ref": "01M8NH524D-9QMP",
+              "networkZone": "data",
+              "diagramTier": "data"
+            }
+          ]
+        },
+        {
+          "name": "Operator & benchmark clients",
+          "deploymentTarget": "operator-workstation",
+          "substrate": "01M8NAJG0S-K39E",
+          "deployableObjects": [
+            {
+              "ref": "01M7KQAQCD-01CD",
+              "networkZone": "operator",
+              "diagramTier": "presentation"
+            },
+            {
+              "ref": "01M7QCY010-ZX4T",
+              "networkZone": "operator",
+              "diagramTier": "utility"
+            }
+          ]
+        }
+      ],
+      "groupExposure": [
+        {
+          "name": "Control Plane & Cast kernel",
+          "state": "devices",
+          "devices": [
+            "Cloudflare Global Anycast Edge Proxy Service",
+            "ALB factory-prod (auth, api, factory)"
+          ]
+        },
+        {
+          "name": "Gatekeeper zero-trust perimeter",
+          "state": "",
+          "devices": []
+        },
+        {
+          "name": "Factory web console (factory, auth, api)",
+          "state": "devices",
+          "devices": [
+            "Cloudflare Global Anycast Edge Proxy Service",
+            "ALB factory-prod (auth, api, factory)"
+          ]
+        },
+        {
+          "name": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
+          "state": "",
+          "devices": []
+        },
+        {
+          "name": "Factory durable stores",
+          "state": "",
+          "devices": []
+        },
+        {
+          "name": "Operator & benchmark clients",
+          "state": "",
+          "devices": []
+        }
+      ],
+      "tierVariants": [
+        {
+          "tier": "01M7KQAQCC-T9DS",
+          "deploymentTarget": {
+            "provider": "aws",
+            "region": "us-east-1"
+          },
+          "serviceGroupVariants": [
+            {
+              "serviceGroup": "Control Plane & Cast kernel",
+              "replicaCount": 1,
+              "notes": "Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1)."
+            },
+            {
+              "serviceGroup": "Gatekeeper zero-trust perimeter",
+              "replicaCount": 1,
+              "notes": "Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1."
+            },
+            {
+              "serviceGroup": "Factory web console (factory, auth, api)",
+              "replicaCount": 1,
+              "notes": "Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com."
+            },
+            {
+              "serviceGroup": "Cartridge runtimes, Hydrate shim & House Staff (on-demand)",
+              "autoscaling": {
+                "enabled": true,
+                "min": 0,
+                "max": 50
+              },
+              "notes": "Disposable scale-to-zero ECS Fargate RunTask execution per wake."
+            }
+          ]
+        },
+        {
+          "tier": "01M7KQAQCC-EG06",
+          "deploymentTarget": {
+            "provider": "other"
+          },
+          "notes": "Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification."
+        }
+      ],
+      "tierId": "",
+      "purpose": "",
+      "availabilityExpectation": "",
+      "costPosture": "",
+      "complianceScope": [],
+      "parameterSurface": [],
+      "followsReferenceArchitecture": "",
+      "decisionRecords": [
+        {
+          "ref": "01M7GTBMQS-SZBH",
+          "key": "edgeProxyDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-K9CZ",
+          "key": "deploymentTargets"
+        },
+        {
+          "ref": "01M7GYV3B6-K9CZ",
+          "key": "patternDeviations"
+        },
+        {
+          "ref": "01M7GYV3B6-8VN0",
+          "key": "interServiceConnections"
+        },
+        {
+          "ref": "01M7GYV3B6-8VN0",
+          "key": "externalDependencies"
+        },
+        {
+          "ref": "01M7GYV3B6-EEZ3",
+          "key": "accessControlModelDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-YE24",
+          "key": "secretsManagementDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-FASW",
+          "key": "dataClassification"
+        },
+        {
+          "ref": "01M7GYV3B6-FASW",
+          "key": "queryParameterizationDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-083M",
+          "key": "cryptographyStandardDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-RYSP",
+          "key": "availabilityRequirement"
+        },
+        {
+          "ref": "01M7GYV3B6-RYSP",
+          "key": "failureDomain"
+        },
+        {
+          "ref": "01M7GYV3B6-KB8Q",
+          "key": "errorHandlingLoggingDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-Q5NV",
+          "key": "iacAutomationDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-Q5NV",
+          "key": "productRegistrationDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-H03D",
+          "key": "aiGatewayRoutingDecision"
+        },
+        {
+          "ref": "01M7GYV3B6-H03D",
+          "key": "modelInferenceSpecDecision"
+        }
+      ],
+      "affectedComponent": "",
+      "impact": "",
+      "mitigationPath": "",
+      "decisionRationale": "",
+      "relatedDecisionRecords": [],
+      "linkedObject": "",
+      "primaryObjectType": "",
+      "primaryObjectUid": "",
+      "generatedObjects": [],
+      "unresolvedQuestions": [],
+      "assumptions": [],
+      "nextSteps": [],
+      "defaultSelection": false,
+      "requirementCount": 0,
+      "hasRiskRef": false,
+      "outboundRefs": [
+        {
+          "target": "01M7GWTG2S-AC3R",
+          "path": "serviceGroups[0].substrate"
+        },
+        {
+          "target": "01M7GTBMQS-YRGF",
+          "path": "serviceGroups[0].exposedThrough[0]"
+        },
+        {
+          "target": "01M7GWTG2T-M2Q0",
+          "path": "serviceGroups[0].exposedThrough[1]"
+        },
+        {
+          "target": "01M7GWXKXW-EJWB",
+          "path": "serviceGroups[0].deployableObjects[0].ref"
+        },
+        {
+          "target": "01M7QCY010-ZYH3",
+          "path": "serviceGroups[0].deployableObjects[1].ref"
+        },
+        {
+          "target": "01M7QCY010-1NAQ",
+          "path": "serviceGroups[0].deployableObjects[2].ref"
+        },
+        {
+          "target": "01M7QCY010-KSCT",
+          "path": "serviceGroups[0].deployableObjects[3].ref"
+        },
+        {
+          "target": "01M7QCY010-PF3F",
+          "path": "serviceGroups[0].deployableObjects[4].ref"
+        },
+        {
+          "target": "01M7QCY010-YM3F",
+          "path": "serviceGroups[0].deployableObjects[5].ref"
+        },
+        {
+          "target": "01M7QCY010-8E7R",
+          "path": "serviceGroups[0].deployableObjects[6].ref"
+        },
+        {
+          "target": "01M7QCY010-CDPG",
+          "path": "serviceGroups[0].deployableObjects[7].ref"
+        },
+        {
+          "target": "01M7QCY010-HVC7",
+          "path": "serviceGroups[0].deployableObjects[8].ref"
+        },
+        {
+          "target": "01M7QCY010-VTXC",
+          "path": "serviceGroups[0].deployableObjects[9].ref"
+        },
+        {
+          "target": "01M7GWTG2S-AC3R",
+          "path": "serviceGroups[1].substrate"
+        },
+        {
+          "target": "01M7GWXKXW-7W49",
+          "path": "serviceGroups[1].deployableObjects[0].ref"
+        },
+        {
+          "target": "01M7GWXKXW-BPBV",
+          "path": "serviceGroups[1].deployableObjects[1].ref"
+        },
+        {
+          "target": "01M7QCY010-M2ZX",
+          "path": "serviceGroups[1].deployableObjects[2].ref"
+        },
+        {
+          "target": "01M7GWTG2S-AC3R",
+          "path": "serviceGroups[2].substrate"
+        },
+        {
+          "target": "01M7GTBMQS-YRGF",
+          "path": "serviceGroups[2].exposedThrough[0]"
+        },
+        {
+          "target": "01M7GWTG2T-M2Q0",
+          "path": "serviceGroups[2].exposedThrough[1]"
+        },
+        {
+          "target": "01M7GWXKXW-VPCD",
+          "path": "serviceGroups[2].deployableObjects[0].ref"
+        },
+        {
+          "target": "01M7GWTG2S-AC3R",
+          "path": "serviceGroups[3].substrate"
+        },
+        {
+          "target": "01M7GWXKXW-4ZJF",
+          "path": "serviceGroups[3].deployableObjects[0].ref"
+        },
+        {
+          "target": "01M7QCY010-83KN",
+          "path": "serviceGroups[3].deployableObjects[1].ref"
+        },
+        {
+          "target": "01M7QAES9Q-MX3M",
+          "path": "serviceGroups[3].deployableObjects[2].ref"
+        },
+        {
+          "target": "01M7QAES9Q-10ZE",
+          "path": "serviceGroups[4].deployableObjects[0].ref"
+        },
+        {
+          "target": "01M7QAES9Q-M4R9",
+          "path": "serviceGroups[4].deployableObjects[1].ref"
+        },
+        {
+          "target": "01M7QCKQX8-5W8P",
+          "path": "serviceGroups[4].deployableObjects[2].ref"
+        },
+        {
+          "target": "01M7QCKQX8-W76J",
+          "path": "serviceGroups[4].deployableObjects[3].ref"
+        },
+        {
+          "target": "01M7QAES9Q-FFCP",
+          "path": "serviceGroups[4].deployableObjects[4].ref"
+        },
+        {
+          "target": "01M8NH524D-9QMP",
+          "path": "serviceGroups[4].deployableObjects[5].ref"
+        },
+        {
+          "target": "01M8NAJG0S-K39E",
+          "path": "serviceGroups[5].substrate"
+        },
+        {
+          "target": "01M7KQAQCD-01CD",
+          "path": "serviceGroups[5].deployableObjects[0].ref"
+        },
+        {
+          "target": "01M7QCY010-ZX4T",
+          "path": "serviceGroups[5].deployableObjects[1].ref"
+        },
+        {
+          "target": "01M7GTBMQS-SZBH",
+          "path": "decisionRecords[0].ref"
+        },
+        {
+          "target": "01M7GYV3B6-K9CZ",
+          "path": "decisionRecords[1].ref"
+        },
+        {
+          "target": "01M7GYV3B6-K9CZ",
+          "path": "decisionRecords[2].ref"
+        },
+        {
+          "target": "01M7GYV3B6-8VN0",
+          "path": "decisionRecords[3].ref"
+        },
+        {
+          "target": "01M7GYV3B6-8VN0",
+          "path": "decisionRecords[4].ref"
+        },
+        {
+          "target": "01M7GYV3B6-EEZ3",
+          "path": "decisionRecords[5].ref"
+        },
+        {
+          "target": "01M7GYV3B6-YE24",
+          "path": "decisionRecords[6].ref"
+        },
+        {
+          "target": "01M7GYV3B6-FASW",
+          "path": "decisionRecords[7].ref"
+        },
+        {
+          "target": "01M7GYV3B6-FASW",
+          "path": "decisionRecords[8].ref"
+        },
+        {
+          "target": "01M7GYV3B6-083M",
+          "path": "decisionRecords[9].ref"
+        },
+        {
+          "target": "01M7GYV3B6-RYSP",
+          "path": "decisionRecords[10].ref"
+        },
+        {
+          "target": "01M7GYV3B6-RYSP",
+          "path": "decisionRecords[11].ref"
+        },
+        {
+          "target": "01M7GYV3B6-KB8Q",
+          "path": "decisionRecords[12].ref"
+        },
+        {
+          "target": "01M7GYV3B6-Q5NV",
+          "path": "decisionRecords[13].ref"
+        },
+        {
+          "target": "01M7GYV3B6-Q5NV",
+          "path": "decisionRecords[14].ref"
+        },
+        {
+          "target": "01M7GYV3B6-H03D",
+          "path": "decisionRecords[15].ref"
+        },
+        {
+          "target": "01M7GYV3B6-H03D",
+          "path": "decisionRecords[16].ref"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[0].requirementGroup"
+        },
+        {
+          "target": "01M15XYZXT-KTJA",
+          "path": "requirementImplementations[1].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[2].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[3].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[4].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[5].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[6].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[7].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[8].requirementGroup"
+        },
+        {
+          "target": "01M15WPEFV-ZMA9",
+          "path": "requirementImplementations[9].requirementGroup"
+        },
+        {
+          "target": "01M15XYZXT-KTJA",
+          "path": "requirementImplementations[10].requirementGroup"
+        }
+      ],
+      "referencedBy": [
+        {
+          "source": "01M7GYV3B6-K9CZ",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-083M",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-FASW",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-Q5NV",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-EEZ3",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-H03D",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-8VN0",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-KB8Q",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-RYSP",
+          "path": "linkedObject"
+        },
+        {
+          "source": "01M7GYV3B6-YE24",
+          "path": "linkedObject"
+        }
+      ],
+      "detail": "{\n  \"schemaVersion\": \"1.0\",\n  \"uid\": \"01M15NEKT7-S14J\",\n  \"type\": \"software_deployment_pattern\",\n  \"name\": \"BeerCanLabs Agent Factory Deployment Pattern\",\n  \"aliases\": [\n    \"Skippy's Submind Agent Factory Deployment Pattern\",\n    \"BeerCanLabs Agent Factory\"\n  ],\n  \"description\": \"Production AWS ECS Fargate deployment pattern for BeerCanLabs Agent Factory (cluster factory-prod, us-east-1): Headless Neck & Cast kernel mailboxes, zero-secret Web Console and Factory CLI heads, scale-to-zero Shared Cartridge Runtime and House Staff tasks in zero-egress agent subnets, and five first-party durable data components across encrypted EFS and four S3 stores (WORM Object Lock Ledger, Deployment Configs, Skill Packages, and Agent Mind Safe).\",\n  \"version\": \"2.1.0\",\n  \"catalogStatus\": \"incomplete\",\n  \"lifecycleStatus\": \"preferred\",\n  \"owner\": {\n    \"team\": \"platform-ai-team\",\n    \"contact\": \"platform-ai@example.com\"\n  },\n  \"tags\": [\n    \"software-deployment-pattern\",\n    \"agent-factory\",\n    \"aws\",\n    \"ecs-fargate\",\n    \"headless-neck\",\n    \"mcp\",\n    \"oauth21\"\n  ],\n  \"businessContext\": {\n    \"productFamily\": \"Skippy / Agent Factory\"\n  },\n  \"networkZones\": [\n    {\n      \"id\": \"edge\",\n      \"name\": \"Edge & Identity-Aware Ingress\",\n      \"tier\": \"frontend\",\n      \"description\": \"Cloudflare edge proxy and HTTPS AWS ALB restricted to Cloudflare IPv4 ingress CIDRs. Public front-door hosts are factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck), plus the legacy alias factory-dashboard.dalesackrider.com. Cloudflare Access still fronts garrison.dalesackrider.com and agent-factory.beercanlabs.com (see decision records 01M7GTBMQS-SZBH and 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"mailbox\",\n      \"name\": \"Mailbox, Headless Neck & Console Services\",\n      \"tier\": \"application\",\n      \"description\": \"Public service subnets hosting Control Plane (:8088/:8089), Gatekeeper Ingress (:8090), Gatekeeper Egress (:8081), and Web Console (:3000) under Cloud Map DNS (factory.internal).\"\n    },\n    {\n      \"id\": \"agents\",\n      \"name\": \"Zero-Egress Agent Cartridge Compute\",\n      \"tier\": \"application\",\n      \"description\": \"Private agent subnets with zero direct internet egress (factory-prod-agents-no-egress has only local VPC and S3 Gateway endpoint routes; security group factory-prod-agents permits egress only to Control Plane :8088, Gatekeeper Egress :8081, VPC endpoints :443, VPC DNS :53, and ECS metadata :80; assignPublicIp=false \\u2014 see decision record 01M7GYV3B6-8VN0).\"\n    },\n    {\n      \"id\": \"data\",\n      \"name\": \"Durable Mind, WORM Ledger, Config & Skill Storage\",\n      \"tier\": \"data\",\n      \"description\": \"Encrypted EFS single-writer hot ledger volume (:2049) and four dedicated S3 buckets for COMPLIANCE WORM ledger checkpoints, versioned agent configs, skill packages, and agent minds.\"\n    },\n    {\n      \"id\": \"operator\",\n      \"name\": \"Operator workstations\",\n      \"description\": \"Local operator machines running Factory CLI and Benchmark Harness. This is not a factory VPC zone.\"\n    }\n  ],\n  \"serviceGroups\": [\n    {\n      \"name\": \"Control Plane & Cast kernel\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"exposedThrough\": [\n        \"01M7GTBMQS-YRGF\",\n        \"01M7GWTG2T-M2Q0\"\n      ],\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-EJWB\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZYH3\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-1NAQ\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-KSCT\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-PF3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-YM3F\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-8E7R\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-CDPG\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-HVC7\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-VTXC\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Gatekeeper zero-trust perimeter\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-7W49\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7GWXKXW-BPBV\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-M2ZX\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory web console (factory, auth, api)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"exposedThrough\": [\n        \"01M7GTBMQS-YRGF\",\n        \"01M7GWTG2T-M2Q0\"\n      ],\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-VPCD\",\n          \"networkZone\": \"mailbox\",\n          \"diagramTier\": \"presentation\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"substrate\": \"01M7GWTG2S-AC3R\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7GWXKXW-4ZJF\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QCY010-83KN\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-MX3M\",\n          \"networkZone\": \"agents\",\n          \"diagramTier\": \"application\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Factory durable stores\",\n      \"deploymentTarget\": \"aws-us-east-1\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7QAES9Q-10ZE\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-M4R9\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-5W8P\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QCKQX8-W76J\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M7QAES9Q-FFCP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        },\n        {\n          \"ref\": \"01M8NH524D-9QMP\",\n          \"networkZone\": \"data\",\n          \"diagramTier\": \"data\"\n        }\n      ]\n    },\n    {\n      \"name\": \"Operator & benchmark clients\",\n      \"deploymentTarget\": \"operator-workstation\",\n      \"substrate\": \"01M8NAJG0S-K39E\",\n      \"deployableObjects\": [\n        {\n          \"ref\": \"01M7KQAQCD-01CD\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"presentation\"\n        },\n        {\n          \"ref\": \"01M7QCY010-ZX4T\",\n          \"networkZone\": \"operator\",\n          \"diagramTier\": \"utility\"\n        }\n      ]\n    }\n  ],\n  \"tierVariants\": [\n    {\n      \"tier\": \"01M7KQAQCC-T9DS\",\n      \"deploymentTarget\": {\n        \"provider\": \"aws\",\n        \"region\": \"us-east-1\"\n      },\n      \"serviceGroupVariants\": [\n        {\n          \"serviceGroup\": \"Control Plane & Cast kernel\",\n          \"replicaCount\": 1,\n          \"notes\": \"Single-writer Control Plane hosting the Cast packages in-process (stop-then-start deployment per LG1).\"\n        },\n        {\n          \"serviceGroup\": \"Gatekeeper zero-trust perimeter\",\n          \"replicaCount\": 1,\n          \"notes\": \"Gatekeeper Ingress (FARGATE) and Gatekeeper Egress + Executive (FARGATE_SPOT) each run desiredCount=1.\"\n        },\n        {\n          \"serviceGroup\": \"Factory web console (factory, auth, api)\",\n          \"replicaCount\": 1,\n          \"notes\": \"Stateless Web Console runs desiredCount=1 behind ALB host rules for factory-dashboard.dalesackrider.com, factory.dalesackrider.com, auth.dalesackrider.com, and api.dalesackrider.com.\"\n        },\n        {\n          \"serviceGroup\": \"Cartridge runtimes, Hydrate shim & House Staff (on-demand)\",\n          \"autoscaling\": {\n            \"enabled\": true,\n            \"min\": 0,\n            \"max\": 50\n          },\n          \"notes\": \"Disposable scale-to-zero ECS Fargate RunTask execution per wake.\"\n        }\n      ]\n    },\n    {\n      \"tier\": \"01M7KQAQCC-EG06\",\n      \"deploymentTarget\": {\n        \"provider\": \"other\"\n      },\n      \"notes\": \"Ephemeral single-host Docker Compose stack (landing-zones/compose) used for inner-loop local development and CI compose-proof verification.\"\n    }\n  ],\n  \"decisionRecords\": [\n    {\n      \"ref\": \"01M7GTBMQS-SZBH\",\n      \"key\": \"edgeProxyDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"deploymentTargets\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-K9CZ\",\n      \"key\": \"patternDeviations\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"interServiceConnections\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-8VN0\",\n      \"key\": \"externalDependencies\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-EEZ3\",\n      \"key\": \"accessControlModelDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-YE24\",\n      \"key\": \"secretsManagementDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"dataClassification\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-FASW\",\n      \"key\": \"queryParameterizationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-083M\",\n      \"key\": \"cryptographyStandardDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"availabilityRequirement\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-RYSP\",\n      \"key\": \"failureDomain\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-KB8Q\",\n      \"key\": \"errorHandlingLoggingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"iacAutomationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-Q5NV\",\n      \"key\": \"productRegistrationDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"aiGatewayRoutingDecision\"\n    },\n    {\n      \"ref\": \"01M7GYV3B6-H03D\",\n      \"key\": \"modelInferenceSpecDecision\"\n    }\n  ],\n  \"requirementImplementations\": [\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-expand-contract-migrations\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"The placed agent-runtime (01M7GWXKXW-4ZJF) has a SQLite schema created in application code (CREATE TABLE IF NOT EXISTS in memory/episodic.py, notebook.py and workspace.py) that ships with the runtime. There is no expand-and-contract migration decoupled from a code deploy. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-parameterized-queries\",\n      \"status\": \"satisfied\",\n      \"notes\": \"Agent-runtime SQLite binds query values with parameterized placeholders. The only string-built SQL is notebook.py interpolating table identifiers from carry_tables; the runtime caller does not pass that argument. See decision record 01M7GYV3B6-FASW.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-no-gate-suppressions\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"packages/conformance/baseline.json holds 4 approved baseline entries (GAP-031, GAP-050). See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-rollback-mechanism\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Rollback is a manual redeploy of a recorded pin; ECS deployment circuit breakers are disabled. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-composable-iac\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Single Terraform root configuration plus one documented hand-set Cloudflare Access bypass. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-ephemeral-preview-environments\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No per-branch cloud preview environments; CI runs an ephemeral Docker Compose proof only. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-json-structured-logging\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Application logs are plain text; the ledger is the structured audit trail. See decision record 01M7GYV3B6-KB8Q.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-slo-error-budget\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SLO or error-budget policy is defined. See decision record 01M7GYV3B6-RYSP.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-zero-downtime-deployment\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"Control plane deploys stop-then-start (LG1, accepted 2026-09-28); no auto-rollback. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15WPEFV-ZMA9\",\n      \"requirementId\": \"req-l3-automated-security-gates\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No SAST, secret scanning, SCA or IaC policy linting in CI. See decision record 01M7GYV3B6-Q5NV.\"\n    },\n    {\n      \"requirementGroup\": \"01M15XYZXT-KTJA\",\n      \"requirementId\": \"req-asvs-third-party-component-security\",\n      \"status\": \"not-compliant\",\n      \"notes\": \"No automated SCA in CI and no Dependabot configuration. See decision record 01M7GYV3B6-Q5NV.\"\n    }\n  ],\n  \"notes\": {\n    \"verification\": \"Verified read-only on 2026-11-15, 2026-11-18, and 2026-11-29, and re-verified on 2026-12-04 (America/Phoenix) against AWS account 566332862296, us-east-1. Running factory kernel and console images are tagged 0198d34 (control-plane:243 and gatekeeper-egress:158 registered 2026-11-30 3:28 PM America/Phoenix; console:165 and gatekeeper-ingress:155 registered 2026-11-30 1:24 PM America/Phoenix). garrison remains factory-prod-garrison:45 (registered 2026-11-16 1:33 PM America/Phoenix). agent-factory main (ae514b532876) is ahead of the running image.\",\n    \"deploymentTargets\": \"AWS us-east-1, ECS cluster factory-prod on Fargate/Fargate Spot (01M7GWTG2S-X9V8), plus operator-workstation for the Factory CLI & Benchmark Harness (01M7KQAQCD-01CD).\",\n    \"availabilityRequirement\": \"Each Factory kernel and console service runs desired 1 / running 1. Agent compute is zero when idle. gatekeeper-egress and garrison use FARGATE_SPOT. Availability target not yet set.\",\n    \"dataClassification\": \"Confidential (agent-factory .draft/sdp.yaml says the ledger holds metadata plus hashes and the mind holds adopter data).\",\n    \"failureDomain\": {\n      \"scope\": \"platform-wide\",\n      \"description\": \"Single region, single cluster. Losing the control plane blocks wakes and MCP. Losing one agent task does not take down the factory.\"\n    },\n    \"externalDependencies\": \"Cloudflare edge proxy (01M7GTBMQS-YRGF) and Cloudflare Access (01M7GWTG2T-VA2G); ALB factory-prod (01M7GWTG2T-M2Q0); Cloud Map factory.internal (01M7GWTG2T-8A54); Secrets Manager (01M7GWTG2T-3PQY); S3 mind bucket (01M7GWTG2T-GYW1); S3 WORM ledger bucket (01M7GWTG2T-F1WG); S3 config bucket (01M7QCKQX8-9J6P); S3 skill packages bucket (01M7QCKQX8-V947); S3 data-exports bucket (01M8NH524D-69TE); EFS ledger (01M7GWTG2T-KR1Y); ECR (01M7GWTG2T-0NKZ); CodeBuild admission/skill builders (01M7KQAQCD-WD0R); CodeBuild platform CI and deploy fallback (01M8ZY05PM-S5FQ); EventBridge factory event bus (01M7KQAQCD-GHF4); CloudWatch (01M7GWTG2T-TQEB); KMS AWS-managed keys (01M7GWTG2T-JHTR); Buzz relay at buzz.dalesackrider.com (01M8ZY05PK-YSRA) on Lightsail host buzz-relay. The landing-zone Terraform state bucket (01M8NH524D-YQVG) is an IaC backend, not a product store.\",\n    \"interServiceConnections\": \"The ALB host rules are the public front door: factory.dalesackrider.com (console and UX heads), auth.dalesackrider.com (login and OIDC), and api.dalesackrider.com (API and MCP neck) share priority 12 to the Web Console; factory-dashboard.dalesackrider.com is the legacy alias at priority 10, still FACTORY_LOGIN_BASE_URL until agent-factory #669; garrison.dalesackrider.com goes to Agent Garrison (priority 20, still Cloudflare Access); cc.dalesackrider.com goes to Closing Climb (priority 30); the default host, including agent-factory.beercanlabs.com, goes to the Control Plane (still Cloudflare Access). The Web Console proxies /api/v1, /login, OAuth, and MCP to the Control Plane and /garrison to garrison.factory.internal:3000. Gatekeeper Ingress holds a WebSocket to the self-hosted Buzz relay at wss://buzz.dalesackrider.com. Kernel services find each other through Cloud Map factory.internal. Co-tenanted client/product workloads (Agent Garrison 01M7QCKQX8-V20K, Closing Climb 01M1N137Q4-BNT8) are registered separately.\",\n    \"secretsManagement\": \"AWS Secrets Manager referenced as ECS container secrets (control-plane 6, gatekeeper-ingress 2, gatekeeper-egress 2, console 0) and queried via AWS SDK by packages/secrets-bind. The gatekeepers inject credentials so agent tasks hold only their run token, except the registered gap GAP-031 (see decision record 01M7GYV3B6-YE24).\",\n    \"iacAutomation\": \"Terraform in BeerCanLabs/agent-factory landing-zones/aws with an S3 backend on bucket agent-factory-tfstate-566332862296 (01M8NH524D-YQVG).\",\n    \"loginAndIdentity\": \"Running control-plane task factory-prod-control-plane:243 sets FACTORY_LOGIN_BASE_URL=https://factory-dashboard.dalesackrider.com, FACTORY_LOGIN_ALLOWED_ORIGINS=https://factory.dalesackrider.com,https://auth.dalesackrider.com, and FACTORY_PUBLIC_BASE_URL=https://api.dalesackrider.com. HTTPS GET probes on 2026-12-04 (America/Phoenix): the four factory shell hosts return 302 to /login; auth.dalesackrider.com serves /login, /.well-known/openid-configuration, and /jwks with 200; knowledge.dalesackrider.com returns 302 to https://auth.dalesackrider.com/authorize; garrison.dalesackrider.com, agent-factory.beercanlabs.com, and knowledge.beercanlabs.ai return 302 to the beercanlabs Cloudflare Access login. FACTORY_OIDC_ISSUER and FACTORY_OIDC_AUDIENCE are empty on the running task.\",\n    \"observability\": \"CloudWatch Logs /ecs/factory-prod (30 days), Container Insights, ADOT collector sidecar on control-plane and gatekeeper-egress. No factory alarms or dashboards found.\",\n    \"patternDeviations\": \"Live ECS, the control plane, gatekeeper-ingress and gatekeeper-egress are always-on services; agents scale to zero (see decision record 01M7GYV3B6-K9CZ).\",\n    \"productRegistration\": \"Registered in drafting-table as BeerCanLabs Agent Factory (01M1N137Q5-AFAC).\",\n    \"incomplete\": \"Requirements are answered by the AWS decision records listed above. Known gaps are recorded as not-compliant requirementImplementations. Still open: synthetic test data, local DRAFT validation of the repo SDP, session/JWT hardening (MFA, rate limiting), and reference-architecture conformance: the agent-factory repo SDP maps the orchestrated-tasks pattern to RA 01KV0REFAR-CMSV, but declaring it needs the community RA vendored/adopted and its ingress, orchestration, mesh, data-store and logs slots bound first. Autoscaling policies and standalone security group objects are not yet modeled. The running console task (factory-prod-console:165, image 0198d34) has no FACTORY_HEADS environment variable; Overworld (01M8NH524D-ZM6Y) was not confirmed as a served factory-prod head, so it is not placed here. Web Chat and Connect are mentioned only as future head-switcher types; no packages were found. agent-factory main (ae514b532876) is ahead of the running image 0198d34 (commit 0198d34e9c6998c1d413effc7387b1c6d5bafcdb). Inactive ECS task-definition families factory-prod-doorman (port 8090) and factory-prod-gateway (port 8081), last registered 2026-09-27, are leftover predecessors of gatekeeper-ingress/egress and are not running services. Listener objects are now authored for the Web Console front door, Control Plane /api/v1, /mcp, and OIDC discovery, and Garrison. Gatekeeper Ingress and Egress still need listener objects. FACTORY_DEFAULT_MODEL is empty on the running control-plane and gatekeeper-egress tasks; the live FACTORY_MODEL_CATALOG is Bedrock Converse only (including claude-haiku-4-5-bedrock and claude-sonnet-4-6-bedrock). Which catalog entry is the factory default was not determined from the task environment. Public DNS records were not read (Route53 in this account has only the private zone factory.internal).\"\n  },\n  \"_source\": \"external_sdps/beercanlabs__submind-aws/sdp.yaml\"\n}",
+      "existsInCatalog": true,
+      "outboundRelationships": [],
+      "inboundRelationships": [],
+      "diagramPage": "diagrams/beercanlabs-agent-factory-deployment-pattern.html"
     },
     "1MGD05YPYX-39QQ": {
       "id": "1MGD05YPYX-39QQ",
@@ -82392,6 +82580,13 @@ window.DRAFT_BROWSER_DATA = {
         "type": "product_registration",
         "catalogStatus": "complete",
         "description": "Central product registration for the BeerCanLabs Agent Factory headless autonomous agent hosting platform (Headless Neck REST/MCP + OAuth 2.1 AS, Hot-Swappable Heads, 10 Cast kernel services, Dual-Mode Cartridge & Shared Runtime hosting, and Zero-Trust Gatekeeper perimeter)."
+      },
+      {
+        "uid": "01M9HEAY4A-Z9DR",
+        "name": "BeerCanLabs Agent Factory",
+        "type": "product_registration",
+        "catalogStatus": "complete",
+        "description": "BeerCanLabs/submind-aws, the AWS operational deployment repository for BeerCanLabs Agent Factory. It owns and syncs SDP 01M15NEKT7-S14J (factory-prod, us-east-1)."
       },
       {
         "uid": "01M7GWXKXW-70GF",
