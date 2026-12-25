@@ -2,7 +2,7 @@
 name: draftsman-update
 description: Use when a Draft Admin wants to check for a newer DRAFT framework version and upgrade the vendored copy safely through a branch, validation and a pull request. Needs the Author profile.
 generated: true
-source_sha256: "83ee7f153dba31b46e754a35cb1fdc405b6becf04e826a7c66943bd600e9bb20"
+source_sha256: "06e56d5b6500a00b49cc0db2b2a47892aafeb960a9ffd5ff8eb423cbdad79188"
 ---
 
 # Draftsman Update

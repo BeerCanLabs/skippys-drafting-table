@@ -1,9 +1,9 @@
 schemaVersion: '1.0'
 framework:
-  source: https://github.com/getdraft/draftsman.git
+  source: https://github.com/BeerCanLabs/draftsman.git
   vendoredPath: .draft/framework
   updatePolicy: explicit
-  syncedRef: v1.27.2
-  syncedCommit: 9ed01f0916352ff1cb176bd604622cd98cb51ac6
-  version: 1.27.2
-  syncedTag: v1.27.2
+  syncedRef: v1.28.0
+  syncedCommit: 0689aa47a49e0de9c4403f5078f1427538871e8a
+  version: 1.28.0
+  syncedTag: v1.28.0
